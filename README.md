@@ -20,7 +20,7 @@
 
 <div align="center">
 
-**[下载 ARM64 APK · 0.5-rc.2](https://github.com/KivotosRigStudio/android/releases/download/v0.5-rc.2/Kivotos-Rig-Studio-0.5-rc.2-arm64-v8a.apk)**　·　[Hugging Face · RC.1](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://github.com/KivotosRigStudio/web)
+**[下载 ARM64 APK · 0.5-rc.2](https://github.com/KivotosRigStudio/android/releases/download/v0.5-rc.2/Kivotos-Rig-Studio-0.5-rc.2-arm64-v8a.apk)**　·　[GitHub Releases](https://github.com/KivotosRigStudio/android/releases)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://kivotosrigstudio.github.io/web/)
 
 </div>
 
@@ -30,7 +30,7 @@
 | --- | --- |
 | 播放本机游戏动作或 EX | 安装国服或日服客户端，下载相关资源，启动并授权 Shizuku |
 | 查看自己的模型 | 导入本地 GLB 文件即可。仅查看 GLB 无需授权读取游戏目录 |
-| 在浏览器体验换人 | [打开网页版](https://8cx4sqbvjjyvlt-kivotos-studio.static.hf.space/kivotos-rig-studio/index.html)，无需安装 APK |
+| 在浏览器体验换人 | [打开网页版](https://kivotosrigstudio.github.io/web/)，无需安装 APK |
 
 ## 从选角到第一段视频
 
