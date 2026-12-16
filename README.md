@@ -1,21 +1,97 @@
-# Kivotos Rig Studio Android
+<div align="center">
 
-**0.5-rc.1 · Android ARM64 早期测试版**
+<img src="https://raw.githubusercontent.com/KivotosRigStudio/web/main/public/halo.svg" width="56" alt="">
 
-[公开下载与源码](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android) · Android 11 及以上。RC 沿用 Repair1216 测试签名，构建时在下方独立包参数中加 `-PstudioRc -PstudioAbi=arm64-v8a -PstudioPackaging=compact`，校验使用 `--validation-slot repair1216 --qa-tag rc.1`。
+# Kivotos Rig Studio · Android
 
-保留 C11 剧情时钟与布景。Android 和 Unity 源码配套使用，包含本机演出依赖读取、内层时间轴换角、咖啡厅粒子和贴纸采样。仓库使用占位图和可选相机目录。游戏资源、签名和设备记录保留在本机。
+在手机上预览《蔚蓝档案》的 3D 动作，替换 EX 演员，调整镜头并导出片段。
 
-- 国服与日服 EX 从本机目录选择一个出演角色。动作取自原始 Timeline 或子导演的角色骨骼，同一角色在多个分镜中的实例共用选择。独立头发、服装蒙皮和光环按预制体路径读取，重播与拖动保留子导演实例。
-- 两台 MuMu 分别跑通国服 73 的 260 段、日服 479435-r98-25 的 291 段带镜头 EX 换人播放，每段以一名替换角色播至末帧。两服的旧版 Reizyo_Original_EX1_CutIn 均为空镜头，工作台可播放动作。播放器使用工作室标准 URP，部分游戏脚本和特效依赖仍有差异。
-- 工作台支持同一角色的 EX 特写接战斗动作。两端共用演员和时间轴。Android 17 ARM64 已验证两服换人播放及 GIF、PNG 序列、WebM、MP4 和透明贴纸导出。
-- `qa/ch0069` 包含主机检查源码。Gradle 通过 `-I ../qa/ch0069/validation.gradle` 选择并行安装包名（在 android 目录执行），调试签名由本地环境提供。
+**Android 11+**　·　**ARM64**　·　**0.5-rc.1 早期测试版**
 
-- 按本机原始时间轴和所属资源确认布景；遇到同名候选、晚到或无法确认的资源，不让它替换正在播放的演员、镜头或场景。透明导出不会烘进恢复的布景。
-- 切换剧情背景不当作重新播放。已经暂停的同一段演出保留播放时间；明确重新播放或切换到不同动作仍会重置。主机回归包括过期布景加载、混合动作以及同一 EX 片段接续战斗和单独切换技能的差别。
-- 完整 C11 验收主包在国服 MuMu 的控制室前段实测：停在 **7.05 秒**，不拖时间轴，直接关闭又开启背景。时间始终是 7.05 秒；关闭只移除布景，角色、道具和镜头保持，重新开启后的画面与切换前一致。该暂停位置的验证仅覆盖控制室前段。
+</div>
 
-## 构建边界
+> [!WARNING]
+> **账号风险与免责声明**　本应用通过 [Shizuku](https://github.com/RikkaApps/Shizuku) 读取本机国服或日服客户端已下载的模型、贴图、动作和演出数据。使用第三方工具可能导致账号限制甚至封号。请先了解所在服务器的规则。因使用本工具导致的封号、数据丢失及其他损失由使用者自行承担，作者概不负责。无法接受风险请勿使用。
+>
+> **非官方粉丝同人作品**　本项目与游戏开发商、发行商及各地区运营方无隶属或合作关系。原作角色、模型、美术、动画、音乐及商标等权利归各自权利人所有。公开源码及 APK 不附带游戏资源。分享作品前请确认相关使用规则。
+
+> [!IMPORTANT]
+> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。公开的 ARM64 RC.1 安装包尚未完成真机验证。
+
+<div align="center">
+
+**[下载 ARM64 APK · 0.5-rc.1](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android/resolve/main/Kivotos-Rig-Studio-0.5-rc.1-arm64-v8a.apk?download=true)**　·　[Hugging Face](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://github.com/KivotosRigStudio/web)
+
+</div>
+
+## 先选资源来源
+
+| 想做什么 | 需要准备什么 |
+| --- | --- |
+| 播放本机游戏动作或 EX | 安装国服或日服客户端，下载相关资源，启动并授权 Shizuku |
+| 查看自己的模型 | 导入本地 GLB 文件即可。仅查看 GLB 无需授权读取游戏目录 |
+| 在浏览器体验换人 | [打开网页版](https://8cx4sqbvjjyvlt-kivotos-studio.static.hf.space/kivotos-rig-studio/index.html)，无需安装 APK |
+
+## 从选角到第一段视频
+
+1. **启动 Shizuku。** 从 [官方 Releases](https://github.com/RikkaApps/Shizuku/releases) 安装，按[中文使用指南](https://shizuku.rikka.app/zh-hans/guide/setup/)完成启动。确认服务显示正在运行。
+2. **读取目录。** 打开 Kivotos Rig Studio RC，在资源面板连接 Shizuku。核对授权请求来自本应用，允许后等待扫描完成，检查服区和版本。
+3. **换演员。** 先试播一个普通动作。角色 A 决定谁出镜，动作 B 决定播放谁的动作。若要看 EX，在 EX 面板选择演出和一名出演角色。同一角色跨分镜沿用这次选择。
+4. **检查画面。** 拖动时间轴，看看手部、光环和随身道具是否跟得上动作。普通动作可调整自由镜头，带原镜头的 EX 则跟随演出。乐队爱理的背包可在调整面板恢复。
+5. **导出短片。** 先截取 3 秒，选 MP4、长边 720 和 30 FPS，确认宽高后导出。选“保存到本机下载”可在 `Download/KivotosStudio` 查找成品，也可以自行选择保存位置。
+
+### 选哪种格式
+
+| 目标 | 格式 | 提示 |
+| --- | --- | --- |
+| 在手机播放或分享 | MP4 | 选好背景，MP4 不保留透明通道 |
+| 循环表情包 | GIF | 降低长边和帧率可以减小体积 |
+| 逐帧处理、透明合成 | PNG 序列（ZIP） | 支持时可选择透明角色贴纸。长片段需要较多存储空间 |
+| 用于支持 WebM 的播放器 | WebM | 可用宽高和帧率取决于设备编码器 |
+
+**下载包与 main 分支有差异。** 本页下载的是 RC.1。当前源码还包含两项调整，双服均可读取时首次连接优先日服，EX 导出默认使用当前窗口的像素尺寸。视频宽高按编码要求对齐为偶数。使用 RC.1 时请在导出前核对面板显示的尺寸。
+
+## 常见问题
+
+<details>
+<summary>已经安装 Shizuku，为什么角色列表还是空的？</summary>
+
+安装后仍需启动服务并授权本应用。手机重启后先确认服务状态。若只有部分角色缺失，检查服区，在对应客户端完成资源下载后重新扫描。
+
+</details>
+
+<details>
+<summary>为什么 EX 的镜头、光照或特效与游戏不同？</summary>
+
+播放器使用自己的渲染配置，部分游戏脚本和特效无法完整还原。少数旧时间轴缺少可用镜头，可以回到工作台预览动作。角色身材或骨骼差别较大时，也可能出现遮挡。
+
+</details>
+
+<details>
+<summary>预览卡顿，或者视频导出失败怎么办？</summary>
+
+先把片段缩到 3 秒、长边降到 480、帧率调到 24。用相同时间段试导 PNG 序列。如果只有视频失败，请在反馈中注明格式、宽高和帧率。
+
+</details>
+
+## 反馈与贡献
+
+欢迎[提交 Issue](https://github.com/KivotosRigStudio/android/issues/new) 或 [Pull Request](https://github.com/KivotosRigStudio/android/pulls)。请说明复现步骤和验证范围。截图与日志请遮盖账号、UID 和设备标识，请勿上传游戏资源包、密钥或凭据。
+
+```text
+应用版本、机型与 Android 版本
+服区、游戏版本、Shizuku 状态
+角色 A、动作 B、动作或 EX 名称
+操作步骤与出错时间点
+预期结果和实际结果
+导出格式、宽高、帧率与片段范围（如适用）
+```
+
+## 从源码构建
+
+[Android 工作台](android/app/src/main) · [Unity 宿主](android/app/src/unity) · [Unity 播放器](unity-player/Assets) · [验收工具](android/tools)
+
+调试工作台可以单独构建。完整 EX 播放器依赖本地 Unity 导出和渲染输入，无法只凭公开仓库复现完整 Release。
 
 Android 依赖 JDK 17、Gradle 8.14.3、AGP 8.13.0、Kotlin 2.2.20、SDK 36 和 NDK 27.2.12479018，最低 API 30。仓库不附本机 Maven、Unity AAR、Gradle 二进制或 Unity 生成资源。原演出使用与本仓库源码配套的 Unity AAR。应用运行使用本机已存在且有权使用的游戏资源及已获授权的 Shizuku。
 
@@ -28,8 +104,8 @@ gradle -p android -PunityRepo=unity-export/host-maven -I qa/ch0069/validation.gr
 
 `SOURCE-SHA256SUMS.txt` 按 Git 文件原始字节校验，不包括其自身。克隆时可关闭自动换行转换。
 
-
-## 修复分支的离线验收
+<details>
+<summary>离线测试、Unity AAR 和独立测试包</summary>
 
 - 调试工作台允许无 Unity。Release 必须提供本机 Maven 仓库和经确认的 Unity 0.5 AAR 校验值。不匹配、缺库或目标 ABI 不符时拒绝打包。核对实际构建版本时，不能用旧 AAR 代表修改后的 C#。
 - 设置环境变量 STUDIO_SCOPED_CUT_FIXTURES 为含 fulljoin-outer 和 fulljoin-inner 的**合成**夹具目录，可运行两组受校验和约束的宿主测试。未设置时 JUnit 明确跳过；提供了错误的夹具则必须失败。真实游戏素材测试另行配置，不随仓库分发。
@@ -50,3 +126,9 @@ python android/tools/source-manifest.py
 ### 独立修复验收（可选）
 
 在仅供测试的独立 ANDROID_USER_HOME 下，用 `-I qa/ch0069/repair.gradle` 构建已混淆的 Release，签名只取该目录的测试签名，应用 ID 固定为 `io.github.kivotos.studio.repair1216.validation`，不会替换原先的 Studio。必须同时提供与当前 C# 源码匹配的本地 Unity 0.5 AAR 和 SHA-256。以 `--validation-slot repair1216 --qa-tag Repair1216` 运行独立包校验。不作为正式发布签名或发布目标。
+
+构建 ARM64 测试包时，使用 `-I qa/ch0069/repair.gradle` 并添加 `-PstudioRc -PstudioAbi=arm64-v8a -PstudioPackaging=compact`。对应的校验参数为 `--validation-slot repair1216 --qa-tag rc.1`。公开下载包沿用 Repair1216 的包名与测试签名，自行构建时使用本地签名。
+
+</details>
+
+感谢 [RikkaApps / Shizuku](https://github.com/RikkaApps/Shizuku) 和每一位提供复现步骤、设备反馈与代码修复的贡献者。
