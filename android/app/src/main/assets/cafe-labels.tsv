@@ -1,0 +1,68 @@
+只看多人互动	複数人の家具のみ	다인용 가구만	Group interactions only
+多人互动	複数人	다인용	Group
+重置搭档	初期メンバーに戻す	파트너 초기화	Reset partners
+家具同步播放	家具も動きます	가구 애니메이션 포함	Animated furniture
+静态家具	家具は静止表示	고정 가구	Static furniture
+正在核对当前服角色	選択中のサーバーでキャラを確認中	현재 서버의 캐릭터 확인 중	Checking actors on this server
+正在核对当前服家具	選択中のサーバーで家具を確認中	현재 서버의 가구 확인 중	Checking furniture on this server
+当前服目录未匹配此家具	現在のサーバーの一覧で家具が見つかりません	현재 서버 목록에서 이 가구를 찾지 못했습니다	No matching furniture entry on this server
+家具条目缺少主包引用	家具のメインバンドルが指定されていません	가구의 기본 번들 참조가 없습니다	No main bundle listed for this furniture
+目录已收录，本机未找到家具主包	家具は登録済みですが、端末に本体が見つかりません	가구는 등록되어 있지만 이 기기에 기본 번들이 없습니다	Furniture listed, main bundle not found on this device
+家具主包未下载或不完整	家具本体が未ダウンロードか不完全です	가구 기본 번들을 받지 않았거나 파일이 불완전합니다	Main furniture bundle missing or incomplete
+部分家具依赖未就绪	一部の家具関連ファイルがありません	일부 가구 관련 파일이 없습니다	Some furniture files may be missing
+当前服缺少所选学生	選択した生徒はこのサーバーで見つかりません	현재 서버에서 선택한 학생을 찾을 수 없습니다	Selected student unavailable on this server
+当前服缺少动作来源	このサーバーにモーション提供元がありません	현재 서버에 모션 원본이 없습니다	Motion source unavailable on this server
+当前服缺少搭档	このサーバーにパートナーがいません	현재 서버에서 파트너를 찾을 수 없습니다	Partner unavailable on this server
+当前服缺少搭档动作来源	このサーバーにパートナーのモーション提供元がありません	현재 서버에 파트너 모션 원본이 없습니다	Partner motion source unavailable on this server
+请选择当前服演员	選択中のサーバーのキャラを選んでください	현재 서버의 배우를 선택하세요	Choose an actor from this server
+目录预检失败，播放时重试	一覧の確認に失敗しました。再生時に再試行します	목록 확인 실패. 재생할 때 다시 시도합니다	Catalog check failed. Playback will retry.
+重新检查目录	一覧を再確認	목록 다시 확인	Recheck catalog
+目录中未找到	一覧にありません	목록에 없음	Not listed
+搭档不属于当前互动动作	このモーションに該当するパートナーがいません	현재 모션에 해당하는 파트너가 아닙니다	Partner is not part of this interaction
+缺少搭档轨道	パートナーのトラックがありません	파트너 트랙이 없습니다	Partner track missing
+缺少搭档模型	パートナーのモデルがありません	파트너 모델이 없습니다	Partner model missing
+缺少角色映射	キャラの対応情報がありません	캐릭터 매핑이 없습니다	Actor mapping missing
+缺少角色轨道	キャラのトラックがありません	캐릭터 트랙이 없습니다	Actor track missing
+缺少家具动画	家具のアニメーションがありません	가구 애니메이션이 없습니다	Furniture animation missing
+缺少动作骨架	モーション用の骨格がありません	모션 스켈레톤이 없습니다	Motion skeleton missing
+缺少可见家具网格	表示できる家具メッシュがありません	표시 가능한 가구 메시가 없습니다	No visible furniture mesh
+缺少咖啡厅动作片段	カフェのモーションクリップがありません	카페 모션 클립이 없습니다	Café motion clip missing
+缺少角色或家具动作	キャラまたは家具のモーションがありません	캐릭터 또는 가구 모션이 없습니다	Character or furniture motion missing
+缺少内置家具	内蔵家具がありません	기본 가구가 없습니다	Embedded furniture missing
+缺少家具导演	家具の再生コントローラーがありません	가구 재생 컨트롤러가 없습니다	Furniture director missing
+缺少家具时间轴	家具のタイムラインがありません	가구 타임라인이 없습니다	Furniture timeline missing
+附件节点层次不匹配	付属パーツの階層が一致しません	부속물 노드 계층이 일치하지 않습니다	Attachment hierarchy mismatch
+缺少附件开关	付属パーツの切り替え対象がありません	부속물 전환 대상이 없습니다	Attachment toggle target missing
+缺少轨道片段	トラックのクリップがありません	트랙 클립이 없습니다	Track clip missing
+缺少附件控制片段	付属パーツの制御クリップがありません	부속물 제어 클립이 없습니다	Attachment control clip missing
+未播放外部预制体	外部プレハブは再生されていません	외부 프리팹이 재생되지 않았습니다	External prefab not played
+缺少附件绑定	付属パーツの関連付けがありません	부속물 바인딩이 없습니다	Attachment binding missing
+缺少家具动画绑定	家具のアニメーションが関連付けられていません	가구 애니메이션 바인딩이 없습니다	Furniture animation binding missing
+缺少动画	アニメーションがありません	애니메이션이 없습니다	Animation missing
+蒙皮数据不完整	スキニングデータが不完全です	스키닝 데이터가 불완전합니다	Incomplete skin data
+蒙皮权重与索引不匹配	スキンウェイトとインデックスが一致しません	스킨 가중치와 인덱스가 일치하지 않습니다	Skin weights and indices disagree
+蒙皮骨骼或权重无效	スキンのボーンまたはウェイトが無効です	스킨 본 또는 가중치가 잘못되었습니다	Invalid skin bone or weight
+顶点没有有效蒙皮权重	頂点に有効なスキンウェイトがありません	정점에 유효한 스킨 가중치가 없습니다	Vertex has no usable skin weight
+家具目录未匹配任何地址	家具のアドレスが見つかりません	가구 주소를 찾지 못했습니다	No furniture addresses matched the catalog
+请重新选择演员槽位	出演者のスロットを選び直してください	배우 슬롯을 다시 선택하세요	Select the actor slot again
+槽位不足，请先移除其他演员	スロットが足りません。先にほかの出演者を外してください	슬롯이 부족합니다. 다른 배우를 먼저 제거하세요	Not enough slots. Remove another actor first
+家具包只支持包内的相对文件名	家具パック内の相対パスを指定してください	가구 팩 안의 상대 경로만 지정할 수 있습니다	Use relative paths within the furniture pack
+家具包中存在重名文件	家具パック内のファイル名が重複しています	가구 팩에 중복된 파일 이름이 있습니다	Duplicate file names in the furniture pack
+家具包过大或文件过多	家具パックが大きすぎるかファイル数が多すぎます	가구 팩이 너무 크거나 파일이 너무 많습니다	Furniture pack too large or too many files
+请选择一个家具 ZIP 或一至两个 GLB 和可选的 pack.json	家具 ZIP 1 個、または GLB 1～2 個と任意の pack.json を選んでください	가구 ZIP 하나 또는 GLB 한두 개와 선택 사항인 pack.json을 선택하세요	Choose one furniture ZIP or one or two GLBs and an optional pack.json
+家具 ZIP 不完整或无法读取	家具 ZIP が不完全か、読み取れません	가구 ZIP이 불완전하거나 읽을 수 없습니다	Furniture ZIP is incomplete or unreadable
+家具和学生动作必须使用不同的 GLB	家具と生徒モーションには別々の GLB が必要です	가구와 학생 모션에는 다른 GLB가 필요합니다	Furniture and student motion must use separate GLBs
+家具包参数无效	家具パックの設定が無効です	가구 팩 설정이 잘못되었습니다	Invalid furniture pack settings
+GLB 仅支持内嵌贴图	GLB は埋め込み画像のみ対応しています	GLB에는 내장 텍스처만 사용할 수 있습니다	Only embedded GLB textures are supported
+GLB 数据范围无效或过大	GLB データの範囲が無効か、大きすぎます	GLB 데이터 범위가 잘못되었거나 너무 큽니다	Invalid or oversized GLB data
+GLB 引用了外部缓冲区	GLB が外部バッファを参照しています	GLB가 외부 버퍼를 참조합니다	External GLB buffers are not supported
+乐器与音乐设备	楽器・音響機器	악기 및 음향 장비	Instruments & audio
+桌台	テーブル	테이블	Tables
+座椅	椅子	의자	Seats
+床	ベッド	침대	Beds
+柜子与置物架	収納家具	수납 가구	Storage
+家电与设备	家電・設備	가전 및 설비	Appliances
+墙面装饰	壁飾り	벽 장식	Wall decorations
+摆件与其他设施	置物・その他の設備	소품 및 기타 시설	Props & other fixtures
+已导入的本机模型	読み込み済みのローカルモデル	가져온 로컬 모델	Imported local models
+该本机模型已离场，请重新选择	ローカルモデルがステージにありません。選び直してください	로컬 모델이 무대에 없습니다. 다시 선택하세요	Local model is no longer on the stage. Select it again.

@@ -1,0 +1,8669 @@
+[
+ {
+  "id": "10000",
+  "zh": "爱露",
+  "ja": "アル",
+  "en": "Aru",
+  "dev": "Aru",
+  "studio": "Aru",
+  "file": "10000-6b47ead7657b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP aru_original_ex1_cutin",
+    "source": "aru_original_ex1_cutin",
+    "duration": 3.1666666666666665,
+    "shot": {
+     "id": "10000",
+     "duration": 3.1666666666666665,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Aru_Original_Exs",
+    "source": "Aru_Original_Exs",
+    "duration": 4.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10001",
+  "zh": "艾米",
+  "ja": "エイミ",
+  "en": "Eimi",
+  "dev": "Eimi",
+  "studio": "Eimi",
+  "file": "10001-fda36a6881cd.glb.gz",
+  "cutins": [
+   {
+    "name": "JP eimi_original_ex1_cutin",
+    "source": "eimi_original_ex1_cutin",
+    "duration": 3.0,
+    "shot": {
+     "id": "jp-10001-0",
+     "duration": 3.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Eimi_Original_Exs",
+    "source": "Eimi_Original_Exs",
+    "duration": 5.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10002",
+  "zh": "晴奈",
+  "ja": "ハルナ",
+  "en": "Haruna",
+  "dev": "Haruna",
+  "studio": "Haruna",
+  "file": "10002-bee6ab9c918b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP haruna_original_ex1_cutin",
+    "source": "haruna_original_ex1_cutin",
+    "duration": 3.3333333333333335,
+    "shot": {
+     "id": "10002",
+     "duration": 3.3333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Haruna_Original_Exs",
+    "source": "Haruna_Original_Exs",
+    "duration": 3.9000000953674316
+   }
+  ]
+ },
+ {
+  "id": "10003",
+  "zh": "日富美",
+  "ja": "ヒフミ",
+  "en": "Hifumi",
+  "dev": "Hihumi",
+  "studio": "Hifumi",
+  "file": "10003-ac2838bca5b9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hihumi_original_ex1_cutin",
+    "source": "hihumi_original_ex1_cutin",
+    "duration": 3.333333333333335,
+    "shot": {
+     "id": "10003",
+     "duration": 3.333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hihumi_Original_Exs",
+    "source": "Hihumi_Original_Exs",
+    "duration": 6.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10004",
+  "zh": "日奈",
+  "ja": "ヒナ",
+  "en": "Hina",
+  "dev": "Hina",
+  "studio": "Hina",
+  "file": "10004-662e92aa26b1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hina_original_ex1_cutin",
+    "source": "hina_original_ex1_cutin",
+    "duration": 3.5,
+    "shot": {
+     "id": "jp-10004-0",
+     "duration": 3.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hina_Original_Exs",
+    "source": "Hina_Original_Exs",
+    "duration": 5.733333587646484
+   }
+  ]
+ },
+ {
+  "id": "10005",
+  "zh": "星野",
+  "ja": "ホシノ",
+  "en": "Hoshino",
+  "dev": "Hoshino",
+  "studio": "Hoshino",
+  "file": "10005-201f52523f4b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hoshino_original_ex1_cutin",
+    "source": "hoshino_original_ex1_cutin",
+    "duration": 3.9999999999999996,
+    "shot": {
+     "id": "jp-10005-0",
+     "duration": 3.9999999999999996,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hoshino_Original_Exs",
+    "source": "Hoshino_Original_Exs",
+    "duration": 7.633333683013916
+   }
+  ]
+ },
+ {
+  "id": "10006",
+  "zh": "伊织",
+  "ja": "イオリ",
+  "en": "Iori",
+  "dev": "Iori",
+  "studio": "Iori",
+  "file": "10006-7f1980cdab11.glb.gz",
+  "cutins": [
+   {
+    "name": "JP iori_original_ex1_cutin",
+    "source": "iori_original_ex1_cutin",
+    "duration": 4.166666666666667,
+    "shot": {
+     "id": "jp-10006-0",
+     "duration": 4.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Iori_Original_Exs",
+    "source": "Iori_Original_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10007",
+  "zh": "真纪",
+  "ja": "マキ",
+  "en": "Maki",
+  "dev": "Maki",
+  "studio": "Maki",
+  "file": "10007-ae2dbc979c50.glb.gz",
+  "cutins": [
+   {
+    "name": "JP maki_original_ex1_cutin",
+    "source": "maki_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "10007",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Maki_Original_Exs",
+    "source": "Maki_Original_Exs",
+    "duration": 3.6000001430511475
+   }
+  ]
+ },
+ {
+  "id": "10008",
+  "zh": "妮露",
+  "ja": "ネル",
+  "en": "Neru",
+  "dev": "Neru",
+  "studio": "Neru",
+  "file": "10008-df867ec15576.glb.gz",
+  "cutins": [
+   {
+    "name": "JP neru_original_ex1_cutin",
+    "source": "neru_original_ex1_cutin",
+    "duration": 3.466666666666667,
+    "shot": {
+     "id": "jp-10008-0",
+     "duration": 3.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Neru_Original_Exs",
+    "source": "Neru_Original_Exs",
+    "duration": 4.933333396911621
+   }
+  ]
+ },
+ {
+  "id": "10009",
+  "zh": "泉",
+  "ja": "イズミ",
+  "en": "Izumi",
+  "dev": "Izumi",
+  "studio": "Izumi",
+  "file": "10009-cb64d17bbb4d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP izumi_original_ex1_cutin",
+    "source": "izumi_original_ex1_cutin",
+    "duration": 2.1,
+    "shot": {
+     "id": "jp-10009-0",
+     "duration": 2.1,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Izumi_Original_Exs",
+    "source": "Izumi_Original_Exs",
+    "duration": 5.733333587646484
+   }
+  ]
+ },
+ {
+  "id": "10010",
+  "zh": "白子",
+  "ja": "シロコ",
+  "en": "Shiroko",
+  "dev": "Shiroko",
+  "studio": "Shiroko",
+  "file": "10010-e65d32619359.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shiroko_original_ex1_cutin",
+    "source": "shiroko_original_ex1_cutin",
+    "duration": 2.9,
+    "shot": {
+     "id": "jp-10010-0",
+     "duration": 2.9,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Shiroko_Original_Exs",
+    "source": "Shiroko_Original_Exs",
+    "duration": 4.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10011",
+  "zh": "瞬",
+  "ja": "シュン",
+  "en": "Shun",
+  "dev": "Shun",
+  "studio": "Shun",
+  "file": "10011-dc0b8bf2a4b5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shun_original_ex1_cutin",
+    "source": "shun_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "jp-10011-0",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Shun_Original_Exs",
+    "source": "Shun_Original_Exs",
+    "duration": 2.0
+   }
+  ]
+ },
+ {
+  "id": "10012",
+  "zh": "堇",
+  "ja": "スミレ",
+  "en": "Sumire",
+  "dev": "Sumire",
+  "studio": "Sumire",
+  "file": "10012-b9e6be01f048.glb.gz",
+  "cutins": [
+   {
+    "name": "JP sumire_original_ex1_cutin",
+    "source": "sumire_original_ex1_cutin",
+    "duration": 4.2,
+    "shot": {
+     "id": "10012",
+     "duration": 4.2,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Sumire_Original_Exs",
+    "source": "Sumire_Original_Exs",
+    "duration": 3.8000001907348633
+   }
+  ]
+ },
+ {
+  "id": "10013",
+  "zh": "鹤城",
+  "ja": "ツルギ",
+  "en": "Tsurugi",
+  "dev": "Tsurugi",
+  "studio": "Tsurugi",
+  "file": "10013-dbcdfdc6206c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP tsurugi_original_ex1_cutin",
+    "source": "tsurugi_original_ex1_cutin",
+    "duration": 4.133333333333334,
+    "shot": {
+     "id": "10013",
+     "duration": 4.133333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Tsurugi_Original_Exs",
+    "source": "Tsurugi_Original_Exs",
+    "duration": 3.000000238418579
+   }
+  ]
+ },
+ {
+  "id": "10014",
+  "zh": "泉奈",
+  "ja": "イズナ",
+  "en": "Izuna",
+  "dev": "Izuna",
+  "studio": "Izuna",
+  "file": "10014-8f25b464652e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP izuna_original_ex1_cutin",
+    "source": "izuna_original_ex1_cutin",
+    "duration": 4.4666666984558105,
+    "shot": {
+     "id": "jp-10014-0",
+     "duration": 4.4666666984558105,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Izuna_Original_Exs",
+    "source": "Izuna_Original_Exs",
+    "duration": 4.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10015",
+  "zh": "爱丽丝",
+  "ja": "アリス",
+  "en": "Aris",
+  "dev": "Aris",
+  "studio": "Arisu",
+  "file": "10015-d6c1edab08e2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP aris_original_ex1_cutin",
+    "source": "aris_original_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "jp-10015-0",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Aris_Original_Exs",
+    "source": "Aris_Original_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10016",
+  "zh": "绿",
+  "ja": "ミドリ",
+  "en": "Midori",
+  "dev": "Midori",
+  "studio": "Midori",
+  "file": "10016-3baa47c23b55.glb.gz",
+  "cutins": [
+   {
+    "name": "JP midori_original_ex1_cutin",
+    "source": "midori_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "jp-10016-0",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP fx_midori_original_exs_cutin_momoi",
+    "source": "fx_midori_original_exs_cutin_momoi",
+    "duration": 4.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Midori_Original_Exs",
+    "source": "Midori_Original_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10017",
+  "zh": "切里诺",
+  "ja": "チェリノ",
+  "en": "Cherino",
+  "dev": "Cherino",
+  "studio": "Cherino",
+  "file": "10017-32e30d5ddc68.glb.gz",
+  "cutins": [
+   {
+    "name": "JP cherino_original_ex1_cutin",
+    "source": "cherino_original_ex1_cutin",
+    "duration": 4.166666666666667,
+    "shot": {
+     "id": "jp-10017-0",
+     "duration": 4.166666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Cherino_Original_Exs",
+    "source": "Cherino_Original_Exs",
+    "duration": 6.0
+   }
+  ]
+ },
+ {
+  "id": "10018",
+  "zh": "柚子",
+  "ja": "ユズ",
+  "en": "Yuzu",
+  "dev": "Yuzu",
+  "studio": "Yuzu",
+  "file": "10018-963909997293.glb.gz",
+  "cutins": [
+   {
+    "name": "JP yuzu_original_ex1_cutin",
+    "source": "yuzu_original_ex1_cutin",
+    "duration": 3.6333333333333333,
+    "shot": {
+     "id": "jp-10018-0",
+     "duration": 3.6333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Yuzu_Original_Exs",
+    "source": "Yuzu_Original_Exs",
+    "duration": 2.4000000953674316
+   }
+  ]
+ },
+ {
+  "id": "10019",
+  "zh": "梓",
+  "ja": "アズサ",
+  "en": "Azusa",
+  "dev": "CH0056",
+  "studio": "Azusa",
+  "file": "10019-e852f799a233.glb.gz",
+  "cutins": [
+   {
+    "name": "JP azusa_original_ex1_cutin",
+    "source": "azusa_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "10019",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Azusa_Original_Exs",
+    "source": "Azusa_Original_Exs",
+    "duration": 3.633333444595337
+   }
+  ]
+ },
+ {
+  "id": "10020",
+  "zh": "小春",
+  "ja": "コハル",
+  "en": "Koharu",
+  "dev": "CH0057",
+  "studio": "Koharu",
+  "file": "10020-975fa2d7df31.glb.gz",
+  "cutins": [
+   {
+    "name": "JP koharu_original_ex1_cutin",
+    "source": "koharu_original_ex1_cutin",
+    "duration": 3.8333333333333335,
+    "shot": {
+     "id": "10020",
+     "duration": 3.8333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Koharu_Original_Exs",
+    "source": "Koharu_Original_Exs",
+    "duration": 2.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "10021",
+  "zh": "梓（泳装）",
+  "ja": "アズサ（水着）",
+  "en": "Azusa (Swimsuit)",
+  "dev": "CH0059",
+  "studio": "Azusa (Swimsuit)",
+  "file": "10021-0544b496214b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP azusa_swimsuit_ex1_cutin",
+    "source": "azusa_swimsuit_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "jp-10021-0",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Azusa_Swimsuit_Exs",
+    "source": "Azusa_Swimsuit_Exs",
+    "duration": 3.8000001907348633
+   }
+  ]
+ },
+ {
+  "id": "10022",
+  "zh": "日奈（泳装）",
+  "ja": "ヒナ（水着）",
+  "en": "Hina (Swimsuit)",
+  "dev": "CH0063",
+  "studio": "Hina (Swimsuit)",
+  "file": "10022-e9cfb638b3a1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0063_ex1_cutin",
+    "source": "ch0063_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "10022",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0063_Exs",
+    "source": "CH0063_Exs",
+    "duration": 5.633333683013916
+   }
+  ]
+ },
+ {
+  "id": "10023",
+  "zh": "伊织（泳装）",
+  "ja": "イオリ（水着）",
+  "en": "Iori (Swimsuit)",
+  "dev": "CH0064",
+  "studio": "Iori (Swimsuit)",
+  "file": "10023-da5a2a4e71c5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0064_ex1_cutin",
+    "source": "ch0064_ex1_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "jp-10023-0",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0064_ex1_cutin_water_flow",
+    "source": "ch0064_ex1_cutin_water_flow",
+    "duration": 4.5
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0064_Exs",
+    "source": "CH0064_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10024",
+  "zh": "白子（骑行）",
+  "ja": "シロコ（ライディング）",
+  "en": "Shiroko (Cycling)",
+  "dev": "CH0065",
+  "studio": "Shiroko (Riding)",
+  "file": "10024-d1d874993a0a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shiroko_ridingsuit_ex1_cutin",
+    "source": "shiroko_ridingsuit_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "jp-10024-0",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Shiroko_RidingSuit_Exs",
+    "source": "Shiroko_RidingSuit_Exs",
+    "duration": 2.9666669368743896
+   }
+  ]
+ },
+ {
+  "id": "10025",
+  "zh": "瞬（小）",
+  "ja": "シュン（幼女）",
+  "en": "Shun (Small)",
+  "dev": "CH0066",
+  "studio": "Shun (Kid)",
+  "file": "10025-7dabe3bf15f8.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0066_ex1_cutin",
+    "source": "ch0066_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "10025",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0066_Exs",
+    "source": "CH0066_Exs",
+    "duration": 3.6000001430511475
+   }
+  ]
+ },
+ {
+  "id": "10026",
+  "zh": "妮露（邦妮）",
+  "ja": "ネル（バニーガール）",
+  "en": "Neru (Bunny)",
+  "dev": "CH0101",
+  "studio": "Neru (Bunny Girl)",
+  "file": "10026-981abd908cd1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0101_ex1_cutin",
+    "source": "ch0101_ex1_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "10026",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0101_Exs",
+    "source": "CH0101_Exs",
+    "duration": 5.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "10027",
+  "zh": "花凛（邦妮）",
+  "ja": "カリン（バニーガール）",
+  "en": "Karin (Bunny)",
+  "dev": "CH0100",
+  "studio": "Karin (Bunny Girl)",
+  "file": "10027-d620693a299f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0100_ex1_cutin",
+    "source": "ch0100_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "10027",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0100_Exs",
+    "source": "CH0100_Exs",
+    "duration": 3.433333396911621
+   }
+  ]
+ },
+ {
+  "id": "10028",
+  "zh": "明日奈（邦妮）",
+  "ja": "アスナ（バニーガール）",
+  "en": "Asuna (Bunny)",
+  "dev": "CH0098",
+  "studio": "Asuna (Bunny Girl)",
+  "file": "10028-5680f6698bf3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0098_ex1_cutin",
+    "source": "ch0098_ex1_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "jp-10028-0",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0,
+     "stride": 10
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0098_Exs",
+    "source": "CH0098_Exs",
+    "duration": 2.866666793823242
+   }
+  ]
+ },
+ {
+  "id": "10029",
+  "zh": "夏",
+  "ja": "ナツ",
+  "en": "Natsu",
+  "dev": "CH0155",
+  "studio": "Natsu",
+  "file": "10029-b33a191f21b7.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0155_ex1_cutin",
+    "source": "ch0155_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "jp-10029-0",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0155_Exs",
+    "source": "CH0155_Exs",
+    "duration": 2.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10030",
+  "zh": "千夏（温泉）",
+  "ja": "チナツ（温泉）",
+  "en": "Chinatsu (Hot Spring)",
+  "dev": "CH0163",
+  "studio": "Chinatsu (Hot Spring)",
+  "file": "10030-d25aa5c61e96.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0163_ex1_cutin",
+    "source": "ch0163_ex1_cutin",
+    "duration": 5.166666666666667,
+    "shot": {
+     "id": "10030",
+     "duration": 5.166666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0163_Exs",
+    "source": "CH0163_Exs",
+    "duration": 2.0
+   }
+  ]
+ },
+ {
+  "id": "10031",
+  "zh": "爱露（新年）",
+  "ja": "アル（正月）",
+  "en": "Aru (New Year)",
+  "dev": "CH0084",
+  "studio": "Aru (New Year)",
+  "file": "10031-4a63bbbe43f2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP aru_newyear_ex1_cutin",
+    "source": "aru_newyear_ex1_cutin",
+    "duration": 4.3,
+    "shot": {
+     "id": "jp-10031-0",
+     "duration": 4.3,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Aru_Newyear_Exs",
+    "source": "Aru_Newyear_Exs",
+    "duration": 3.9333336353302
+   }
+  ]
+ },
+ {
+  "id": "10032",
+  "zh": "睦月（新年）",
+  "ja": "ムツキ（正月）",
+  "en": "Mutsuki (New Year)",
+  "dev": "CH0085",
+  "studio": "Mutsuki (New Year)",
+  "file": "10032-47a86e52d46e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP mutsuki_newyear_ex1_cutin",
+    "source": "mutsuki_newyear_ex1_cutin",
+    "duration": 4.466666666666667,
+    "shot": {
+     "id": "10032",
+     "duration": 4.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Mutsuki_Newyear_Exs",
+    "source": "Mutsuki_Newyear_Exs",
+    "duration": 4.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10033",
+  "zh": "若藻",
+  "ja": "ワカモ",
+  "en": "Wakamo",
+  "dev": "CH0111",
+  "studio": "Wakamo",
+  "file": "10033-fdb7f2b89520.glb.gz",
+  "cutins": [
+   {
+    "name": "JP wakamo_original_ex1_cutin",
+    "source": "wakamo_original_ex1_cutin",
+    "duration": 3.6666667461395264,
+    "shot": {
+     "id": "jp-10033-0",
+     "duration": 3.6666667461395264,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Wakamo_Original_Exs",
+    "source": "Wakamo_Original_Exs",
+    "duration": 6.800000190734863
+   }
+  ]
+ },
+ {
+  "id": "10034",
+  "zh": "三森",
+  "ja": "ミモリ",
+  "en": "Mimori",
+  "dev": "CH0115",
+  "studio": "Mimori",
+  "file": "10034-c0e5ce8df36a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP mimori_original_ex1_cutin",
+    "source": "mimori_original_ex1_cutin",
+    "duration": 3.8666666666666667,
+    "shot": {
+     "id": "jp-10034-0",
+     "duration": 3.8666666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Mimori_Original_Exs",
+    "source": "Mimori_Original_Exs",
+    "duration": 2.9666669368743896
+   }
+  ]
+ },
+ {
+  "id": "10035",
+  "zh": "忧",
+  "ja": "ウイ",
+  "en": "Ui",
+  "dev": "CH0169",
+  "studio": "Ui",
+  "file": "10035-92b091cccd3c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0169_ex1_cutin",
+    "source": "ch0169_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "10035",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0169_Exs",
+    "source": "CH0169_Exs",
+    "duration": 4.100000381469727
+   }
+  ]
+ },
+ {
+  "id": "10036",
+  "zh": "日向",
+  "ja": "ヒナタ",
+  "en": "Hinata",
+  "dev": "CH0073",
+  "studio": "Hinata",
+  "file": "10036-62df93ffef20.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hinata_original_ex1_cutin",
+    "source": "hinata_original_ex1_cutin",
+    "duration": 4.666666666666667,
+    "shot": {
+     "id": "10036",
+     "duration": 4.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hinata_Original_Exs",
+    "source": "Hinata_Original_Exs",
+    "duration": 6.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10037",
+  "zh": "真里奈",
+  "ja": "マリナ",
+  "en": "Marina",
+  "dev": "CH0119",
+  "studio": "Marina",
+  "file": "10037-33778bb39c2b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP marina_original_ex1_cutin",
+    "source": "marina_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "10037",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP marina_original_ex1_cutin_royalguard",
+    "source": "marina_original_ex1_cutin_royalguard",
+    "duration": 2.8
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Marina_Original_Exs",
+    "source": "Marina_Original_Exs",
+    "duration": 8.833333969116211
+   }
+  ]
+ },
+ {
+  "id": "10038",
+  "zh": "宫子",
+  "ja": "ミヤコ",
+  "en": "Miyako",
+  "dev": "CH0142",
+  "studio": "Miyako",
+  "file": "10038-aa65dc1e99cf.glb.gz",
+  "cutins": [
+   {
+    "name": "JP miyako_original_ex1_cutin",
+    "source": "miyako_original_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "10038",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.23999999463558197,
+     "far": 1555.010009765625
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Miyako_Original_Exs",
+    "source": "Miyako_Original_Exs",
+    "duration": 1.3666667938232422
+   }
+  ]
+ },
+ {
+  "id": "10039",
+  "zh": "美游",
+  "ja": "ミユ",
+  "en": "Miyu",
+  "dev": "CH0145",
+  "studio": "Miyu",
+  "file": "10039-d0f875a7e2a8.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0145_ex1_cutin",
+    "source": "ch0145_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "10039",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0145_Exs",
+    "source": "CH0145_Exs",
+    "duration": 2.266666889190674
+   }
+  ]
+ },
+ {
+  "id": "10040",
+  "zh": "月咏",
+  "ja": "ツクヨ",
+  "en": "Tsukuyo",
+  "dev": "CH0114",
+  "studio": "Tsukuyo",
+  "file": "10040-a22e4ec3fa73.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0114_ex1_cutin",
+    "source": "ch0114_ex1_cutin",
+    "duration": 4.199999999999999,
+    "shot": {
+     "id": "jp-10040-0",
+     "duration": 4.199999999999999,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0114_Exs",
+    "source": "CH0114_Exs",
+    "duration": 1.9000000953674316
+   }
+  ]
+ },
+ {
+  "id": "10041",
+  "zh": "美咲",
+  "ja": "ミサキ",
+  "en": "Misaki",
+  "dev": "CH0105",
+  "studio": "Misaki",
+  "file": "10041-cf6a2ce03b18.glb.gz",
+  "cutins": [
+   {
+    "name": "JP misaki_original_ex1_cutin",
+    "source": "misaki_original_ex1_cutin",
+    "duration": 5.066666666666666,
+    "shot": {
+     "id": "jp-10041-0",
+     "duration": 5.066666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP fx_misaki_original_cutin_extimeline",
+    "source": "fx_misaki_original_cutin_extimeline",
+    "duration": 5.066666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Misaki_Original_Exs",
+    "source": "Misaki_Original_Exs",
+    "duration": 4.866666793823242
+   }
+  ]
+ },
+ {
+  "id": "10042",
+  "zh": "亚津子",
+  "ja": "アツコ",
+  "en": "Atsuko",
+  "dev": "CH0104",
+  "studio": "Atsuko",
+  "file": "10042-a0f89dbb51a5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP atsuko_original_ex1_cutin",
+    "source": "atsuko_original_ex1_cutin",
+    "duration": 5.066666666666666,
+    "shot": {
+     "id": "jp-10042-0",
+     "duration": 5.066666666666666,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Atsuko_Original_Exs",
+    "source": "Atsuko_Original_Exs",
+    "duration": 4.533333778381348
+   }
+  ]
+ },
+ {
+  "id": "10043",
+  "zh": "若藻（泳装）",
+  "ja": "ワカモ（水着）",
+  "en": "Wakamo (Swimsuit)",
+  "dev": "CH0175",
+  "studio": "Wakamo (Swimsuit)",
+  "file": "10043-d3c40c05104f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0175_ex1_cutin",
+    "source": "ch0175_ex1_cutin",
+    "duration": 5.233333333333333,
+    "shot": {
+     "id": "jp-10043-0",
+     "duration": 5.233333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0175_ex1_cutin_sukeban",
+    "source": "ch0175_ex1_cutin_sukeban",
+    "duration": 5.233333333333333
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0175_Exs",
+    "source": "CH0175_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10044",
+  "zh": "野宫（泳装）",
+  "ja": "ノノミ（水着）",
+  "en": "Nonomi (Swimsuit)",
+  "dev": "CH0092",
+  "studio": "Nonomi (Swimsuit)",
+  "file": "10044-c82acffe5320.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0092_ex1_cutin",
+    "source": "ch0092_ex1_cutin",
+    "duration": 4.666666666666667,
+    "shot": {
+     "id": "10044",
+     "duration": 4.666666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0092_Exs",
+    "source": "CH0092_Exs",
+    "duration": 5.566667079925537
+   }
+  ]
+ },
+ {
+  "id": "10045",
+  "zh": "星野（泳装）",
+  "ja": "ホシノ（水着）",
+  "en": "Hoshino (Swimsuit)",
+  "dev": "CH0091",
+  "studio": "Hoshino (Swimsuit)",
+  "file": "10045-c6c5ac34167b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hoshino_swimsuit_ex1_cutin",
+    "source": "hoshino_swimsuit_ex1_cutin",
+    "duration": 5.133333333333334,
+    "shot": {
+     "id": "10045",
+     "duration": 5.133333333333334,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hoshino_Swimsuit_Exs",
+    "source": "Hoshino_Swimsuit_Exs",
+    "duration": 2.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10046",
+  "zh": "泉奈（泳装）",
+  "ja": "イズナ（水着）",
+  "en": "Izuna (Swimsuit)",
+  "dev": "CH0179",
+  "studio": "Izuna (Swimsuit)",
+  "file": "10046-b7fd51d55ccc.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0179_ex1_cutin",
+    "source": "ch0179_ex1_cutin",
+    "duration": 5.566666666666666,
+    "shot": {
+     "id": "10046",
+     "duration": 5.566666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0179_Exs",
+    "source": "CH0179_Exs",
+    "duration": 2.2333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10047",
+  "zh": "千世（泳装）",
+  "ja": "チセ（水着）",
+  "en": "Chise (Swimsuit)",
+  "dev": "CH0178",
+  "studio": "Chise (Swimsuit)",
+  "file": "10047-532db4ea91b6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0178_ex1_cutin",
+    "source": "ch0178_ex1_cutin",
+    "duration": 5.333333333333333,
+    "shot": {
+     "id": "jp-10047-0",
+     "duration": 5.333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 59.099998474121094
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0178_Exs",
+    "source": "CH0178_Exs",
+    "duration": 4.933333396911621
+   }
+  ]
+ },
+ {
+  "id": "10048",
+  "zh": "纱织",
+  "ja": "サオリ",
+  "en": "Saori",
+  "dev": "CH0103",
+  "studio": "Saori",
+  "file": "10048-f504798e4e3b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP saori_original_ex1_cutin",
+    "source": "saori_original_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "10048",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Saori_Original_Exs",
+    "source": "Saori_Original_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10049",
+  "zh": "和纱",
+  "ja": "カズサ",
+  "en": "Kazusa",
+  "dev": "CH0075",
+  "studio": "Kazusa",
+  "file": "10049-a6077490909a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kazusa_original_ex1_cutin",
+    "source": "kazusa_original_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "10049",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kazusa_Original_Exs",
+    "source": "Kazusa_Original_Exs",
+    "duration": 5.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10050",
+  "zh": "心奈",
+  "ja": "ココナ",
+  "en": "Kokona",
+  "dev": "CH0137",
+  "studio": "Kokona",
+  "file": "10050-0b244077310f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0137_ex1_cutin",
+    "source": "ch0137_ex1_cutin",
+    "duration": 5.366666666666666,
+    "shot": {
+     "id": "10050",
+     "duration": 5.366666666666666,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0137_Exs",
+    "source": "CH0137_Exs",
+    "duration": 4.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "10051",
+  "zh": "歌原（应援团）",
+  "ja": "ウタハ（応援団）",
+  "en": "Utaha (Cheer Squad)",
+  "dev": "CH0182",
+  "studio": "Utaha (Cheerleader)",
+  "file": "10051-7c85a82ebb1a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0182_ex1_cutin",
+    "source": "ch0182_ex1_cutin",
+    "duration": 5.333333333333333,
+    "shot": {
+     "id": "10051",
+     "duration": 5.333333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0182_Exs",
+    "source": "CH0182_Exs",
+    "duration": 3.433333396911621
+   }
+  ]
+ },
+ {
+  "id": "10052",
+  "zh": "诺亚",
+  "ja": "ノア",
+  "en": "Noa",
+  "dev": "CH0095",
+  "studio": "Noa",
+  "file": "10052-212dc5fe360b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0095_ex1_cutin",
+    "source": "ch0095_ex1_cutin",
+    "duration": 4.3,
+    "shot": {
+     "id": "10052",
+     "duration": 4.3,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0095_Exs",
+    "source": "CH0095_Exs",
+    "duration": 3.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "10053",
+  "zh": "优香（体操服）",
+  "ja": "ユウカ（体操服）",
+  "en": "Yuuka (Track)",
+  "dev": "CH0184",
+  "studio": "Yuuka (Sportswear)",
+  "file": "10053-58fec57a0aad.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0184_ex1_cutin",
+    "source": "ch0184_ex1_cutin",
+    "duration": 4.833333333333333,
+    "shot": {
+     "id": "10053",
+     "duration": 4.833333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0184_Exs",
+    "source": "CH0184_Exs",
+    "duration": 2.4666666984558105
+   }
+  ]
+ },
+ {
+  "id": "10054",
+  "zh": "玛丽（体操服）",
+  "ja": "マリー（体操服）",
+  "en": "Mari (Track)",
+  "dev": "CH0186",
+  "studio": "Mari (Sportswear)",
+  "file": "10054-986b8a969c44.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0186_ex1_cutin",
+    "source": "ch0186_ex1_cutin",
+    "duration": 5.666666666666667,
+    "shot": {
+     "id": "10054",
+     "duration": 5.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0186_Exs",
+    "source": "CH0186_Exs",
+    "duration": 3.1666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10055",
+  "zh": "时雨",
+  "ja": "シグレ",
+  "en": "Shigure",
+  "dev": "CH0122",
+  "studio": "Shigure",
+  "file": "10055-f4224584d851.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shigure_original_cutin",
+    "source": "shigure_original_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "10055",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Shigure_Original_Exs",
+    "source": "Shigure_Original_Exs",
+    "duration": 2.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10056",
+  "zh": "芹娜（圣诞）",
+  "ja": "セリナ（クリスマス）",
+  "en": "Serina (Christmas)",
+  "dev": "CH0194",
+  "studio": "Serina (Christmas)",
+  "file": "10056-0ec22a35a1a5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0194_ex1_cutin",
+    "source": "ch0194_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "10056",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0194_Exs",
+    "source": "CH0194_Exs",
+    "duration": 5.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10057",
+  "zh": "晴奈（新年）",
+  "ja": "ハルナ（正月）",
+  "en": "Haruna (New Year)",
+  "dev": "CH0191",
+  "studio": "Haruna (New Year)",
+  "file": "10057-3d47f2b3e6cb.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0191_cutin",
+    "source": "ch0191_cutin",
+    "duration": 5.633333333333334,
+    "shot": {
+     "id": "10057",
+     "duration": 5.633333333333334,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0191_Exs",
+    "source": "CH0191_Exs",
+    "duration": 4.100000381469727
+   }
+  ]
+ },
+ {
+  "id": "10058",
+  "zh": "美祢",
+  "ja": "ミネ",
+  "en": "Mine",
+  "dev": "CH0152",
+  "studio": "Mine",
+  "file": "10058-f20ed5c2e1da.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0152_exs_cutin",
+    "source": "ch0152_exs_cutin",
+    "duration": 5.833333333333333,
+    "shot": {
+     "id": "10058",
+     "duration": 5.833333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0152_Exs",
+    "source": "CH0152_Exs",
+    "duration": 2.2333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10059",
+  "zh": "未花",
+  "ja": "ミカ",
+  "en": "Mika",
+  "dev": "CH0069",
+  "studio": "Mika",
+  "file": "10059-f5d50f51f41e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0069_exs_cutin",
+    "source": "ch0069_exs_cutin",
+    "duration": 5.633333333333334,
+    "shot": {
+     "id": "jp-10059-0",
+     "duration": 5.633333333333334,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0069_exs_cutin_mesh",
+    "source": "ch0069_exs_cutin_mesh",
+    "duration": 5.633333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0069_Exs",
+    "source": "CH0069_Exs",
+    "duration": 5.900000095367432
+   }
+  ]
+ },
+ {
+  "id": "10060",
+  "zh": "惠",
+  "ja": "メグ",
+  "en": "Megu",
+  "dev": "CH0088",
+  "studio": "Megu",
+  "file": "10060-d136638b3c4b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0088_ex1_cutin",
+    "source": "ch0088_ex1_cutin",
+    "duration": 5.933333333333334,
+    "shot": {
+     "id": "jp-10060-0",
+     "duration": 5.933333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0088_Exs",
+    "source": "CH0088_Exs",
+    "duration": 4.5333333015441895
+   }
+  ]
+ },
+ {
+  "id": "10061",
+  "zh": "樱子",
+  "ja": "サクラコ",
+  "en": "Sakurako",
+  "dev": "CH0067",
+  "studio": "Sakurako",
+  "file": "10061-cda6cb34c3f6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP sakurako_original_ex1_cutin",
+    "source": "sakurako_original_ex1_cutin",
+    "duration": 6.5,
+    "shot": {
+     "id": "jp-10061-0",
+     "duration": 6.5,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Sakurako_Original_Exs",
+    "source": "Sakurako_Original_Exs",
+    "duration": 6.066667079925537
+   }
+  ]
+ },
+ {
+  "id": "10062",
+  "zh": "时",
+  "ja": "トキ",
+  "en": "Toki",
+  "dev": "CH0187",
+  "studio": "Toki",
+  "file": "10062-ff1ddb8e5202.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0187_ex1_cutin",
+    "source": "ch0187_ex1_cutin",
+    "duration": 8.0,
+    "shot": {
+     "id": "jp-10062-0",
+     "duration": 8.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 2000.0
+    }
+   },
+   {
+    "name": "JP ch0187_ex2_cutin",
+    "source": "ch0187_ex2_cutin",
+    "duration": 6.666666666666667,
+    "shot": {
+     "id": "jp-10062-1",
+     "duration": 6.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 2000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0187_Exs01",
+    "source": "CH0187_Exs01",
+    "duration": 3.3333334922790527
+   },
+   {
+    "name": "JP CH0187_Exs02",
+    "source": "CH0187_Exs02",
+    "duration": 5.533333778381348
+   }
+  ]
+ },
+ {
+  "id": "10063",
+  "zh": "小雪",
+  "ja": "コユキ",
+  "en": "Koyuki",
+  "dev": "CH0198",
+  "studio": "Koyuki",
+  "file": "10063-c2108d92775a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0198_cutin",
+    "source": "ch0198_cutin",
+    "duration": 6.4,
+    "shot": {
+     "id": "10063",
+     "duration": 6.4,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0198_Exs",
+    "source": "CH0198_Exs",
+    "duration": 3.000000238418579
+   }
+  ]
+ },
+ {
+  "id": "10064",
+  "zh": "佳代子（新年）",
+  "ja": "カヨコ（正月）",
+  "en": "Kayoko (New Year)",
+  "dev": "CH0086",
+  "studio": "Kayoko (New Year)",
+  "file": "10064-404ed10debbb.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0086_cutin",
+    "source": "ch0086_cutin",
+    "duration": 6.0,
+    "shot": {
+     "id": "10064",
+     "duration": 6.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0086_Exs",
+    "source": "CH0086_Exs",
+    "duration": 3.500000238418579
+   }
+  ]
+ },
+ {
+  "id": "10065",
+  "zh": "果穗",
+  "ja": "カホ",
+  "en": "Kaho",
+  "dev": "CH0107",
+  "studio": "Kaho",
+  "file": "10065-adea7f4914a7.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0107_ex01_cutin",
+    "source": "ch0107_ex01_cutin",
+    "duration": 5.5,
+    "shot": {
+     "id": "jp-10065-0",
+     "duration": 5.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0107_Exs_01",
+    "source": "CH0107_Exs_01",
+    "duration": 4.700000286102295
+   }
+  ]
+ },
+ {
+  "id": "10066",
+  "zh": "爱丽丝（女仆）",
+  "ja": "アリス（メイド）",
+  "en": "Aris (Maid)",
+  "dev": "CH0200",
+  "studio": "Arisu (Maid)",
+  "file": "10066-f33ca26293b1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0200_exs_cutin",
+    "source": "ch0200_exs_cutin",
+    "duration": 6.666666666666667,
+    "shot": {
+     "id": "10066",
+     "duration": 6.666666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 70.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0200_Exs",
+    "source": "CH0200_Exs",
+    "duration": 3.9333336353302
+   }
+  ]
+ },
+ {
+  "id": "10067",
+  "zh": "时（邦妮）",
+  "ja": "トキ（バニーガール）",
+  "en": "Toki (Bunny)",
+  "dev": "CH0211",
+  "studio": "Toki (Bunny Girl)",
+  "file": "10067-a402733f359f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0211_ex1_cutin",
+    "source": "ch0211_ex1_cutin",
+    "duration": 9.333333333333334,
+    "shot": {
+     "id": "10067",
+     "duration": 9.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0211_Exs",
+    "source": "CH0211_Exs",
+    "duration": 3.8333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10068",
+  "zh": "玲纱",
+  "ja": "レイサ",
+  "en": "Reisa",
+  "dev": "CH0167",
+  "studio": "Reisa",
+  "file": "10068-4a892ea9ff16.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0167_cutin",
+    "source": "ch0167_cutin",
+    "duration": 6.033333333333333,
+    "shot": {
+     "id": "10068",
+     "duration": 6.033333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0167_cutin_sukeban",
+    "source": "ch0167_cutin_sukeban",
+    "duration": 6.033333333333333
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0167_Exs",
+    "source": "CH0167_Exs",
+    "duration": 4.933333396911621
+   }
+  ]
+ },
+ {
+  "id": "10069",
+  "zh": "瑠海",
+  "ja": "ルミ",
+  "en": "Rumi",
+  "dev": "CH0135",
+  "studio": "Rumi",
+  "file": "10069-a4c0911c869e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0135_ex01_cutin",
+    "source": "ch0135_ex01_cutin",
+    "duration": 7.0,
+    "shot": {
+     "id": "10069",
+     "duration": 7.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0135_Exs",
+    "source": "CH0135_Exs",
+    "duration": 2.566666841506958
+   }
+  ]
+ },
+ {
+  "id": "10070",
+  "zh": "南",
+  "ja": "ミナ",
+  "en": "Mina",
+  "dev": "CH0138",
+  "studio": "Mina",
+  "file": "10070-929413a6ca4e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0138_ex1_cutin",
+    "source": "ch0138_ex1_cutin",
+    "duration": 7.166666666666667,
+    "shot": {
+     "id": "jp-10070-0",
+     "duration": 7.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0138_ex1_cutin_01",
+    "source": "ch0138_ex1_cutin_01",
+    "duration": 7.166666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0138_Exs",
+    "source": "CH0138_Exs",
+    "duration": 3.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10071",
+  "zh": "宫子（泳装）",
+  "ja": "ミヤコ（水着）",
+  "en": "Miyako (Swimsuit)",
+  "dev": "CH0215",
+  "studio": "Miyako (Swimsuit)",
+  "file": "10071-5c8d815a57bc.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0215_ex1_cutin",
+    "source": "ch0215_ex1_cutin",
+    "duration": 5.966666666666667,
+    "shot": {
+     "id": "10071",
+     "duration": 5.966666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP fx_ch0215_ex1_cutin_water_flow_ani",
+    "source": "fx_ch0215_ex1_cutin_water_flow_ani",
+    "duration": 5.966666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0215_Exs",
+    "source": "CH0215_Exs",
+    "duration": 3.4666669368743896
+   }
+  ]
+ },
+ {
+  "id": "10072",
+  "zh": "咲（泳装）",
+  "ja": "サキ（水着）",
+  "en": "Saki (Swimsuit)",
+  "dev": "CH0217",
+  "studio": "Saki (Swimsuit)",
+  "file": "10072-c0823fbdbbba.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0217_cutin",
+    "source": "ch0217_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10072-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0217_cutin_mesh",
+    "source": "ch0217_cutin_mesh",
+    "duration": 10.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0217_Exs",
+    "source": "CH0217_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10073",
+  "zh": "忧（泳装）",
+  "ja": "ウイ（水着）",
+  "en": "Ui (Swimsuit)",
+  "dev": "CH0204",
+  "studio": "Ui (Swimsuit)",
+  "file": "10073-3644c5ae935c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0204_exs_cutin",
+    "source": "ch0204_exs_cutin",
+    "duration": 8.966666666666669,
+    "shot": {
+     "id": "jp-10073-0",
+     "duration": 8.966666666666669,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0204_Exs",
+    "source": "CH0204_Exs",
+    "duration": 4.266666889190674
+   }
+  ]
+ },
+ {
+  "id": "10074",
+  "zh": "花子（泳装）",
+  "ja": "ハナコ（水着）",
+  "en": "Hanako (Swimsuit)",
+  "dev": "CH0209",
+  "studio": "Hanako (Swimsuit)",
+  "file": "10074-89710a1d2d52.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0209_ex1_cutin",
+    "source": "ch0209_ex1_cutin",
+    "duration": 6.5,
+    "shot": {
+     "id": "10074",
+     "duration": 6.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP fx_ch0209_ex1_cutin_water_flow_ani",
+    "source": "fx_ch0209_ex1_cutin_water_flow_ani",
+    "duration": 6.5
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0209_Exs",
+    "source": "CH0209_Exs",
+    "duration": 3.833333730697632
+   }
+  ]
+ },
+ {
+  "id": "10075",
+  "zh": "芽瑠",
+  "ja": "メル",
+  "en": "Meru",
+  "dev": "CH0124",
+  "studio": "Meru",
+  "file": "10075-bc232da0dd0d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0124_ex01_cutin",
+    "source": "ch0124_ex01_cutin",
+    "duration": 10.766666666666667,
+    "shot": {
+     "id": "10075",
+     "duration": 10.766666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0124_Exs",
+    "source": "CH0124_Exs",
+    "duration": 5.100000381469727
+   }
+  ]
+ },
+ {
+  "id": "10076",
+  "zh": "琴里（应援团）",
+  "ja": "コトリ（応援団）",
+  "en": "Kotori (Cheer Squad)",
+  "dev": "CH0185",
+  "studio": "Kotori (Cheerleader)",
+  "file": "10076-b5216d13fcb9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0185_ex_cutin",
+    "source": "ch0185_ex_cutin",
+    "duration": 6.7666666666666675,
+    "shot": {
+     "id": "jp-10076-0",
+     "duration": 6.7666666666666675,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0185_Exs",
+    "source": "CH0185_Exs",
+    "duration": 5.933333873748779
+   }
+  ]
+ },
+ {
+  "id": "10077",
+  "zh": "一花",
+  "ja": "イチカ",
+  "en": "Ichika",
+  "dev": "CH0071",
+  "studio": "Ichika",
+  "file": "10077-57bf0872eb11.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0071_ex1_cutin",
+    "source": "ch0071_ex1_cutin",
+    "duration": 9.200000000000001,
+    "shot": {
+     "id": "jp-10077-0",
+     "duration": 9.200000000000001,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0071_ex1_cutin_extra",
+    "source": "ch0071_ex1_cutin_extra",
+    "duration": 9.233333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0071_Exs",
+    "source": "CH0071_Exs",
+    "duration": 6.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10078",
+  "zh": "霞",
+  "ja": "カスミ",
+  "en": "Kasumi",
+  "dev": "CH0089",
+  "studio": "Kasumi",
+  "file": "10078-c75356bd286b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0089_cutin",
+    "source": "ch0089_cutin",
+    "duration": 8.666666666666666,
+    "shot": {
+     "id": "10078",
+     "duration": 8.666666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0089_Exs",
+    "source": "CH0089_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10079",
+  "zh": "御坂美琴",
+  "ja": "御坂美琴",
+  "en": "Misaka Mikoto",
+  "dev": "CH9998",
+  "studio": "Misaka Mikoto",
+  "file": "10079-7cc298bc02b5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch9998_ex1_cutin",
+    "source": "ch9998_ex1_cutin",
+    "duration": 7.0,
+    "shot": {
+     "id": "jp-10079-0",
+     "duration": 7.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH9998_Exs",
+    "source": "CH9998_Exs",
+    "duration": 4.933333396911621
+   }
+  ]
+ },
+ {
+  "id": "10080",
+  "zh": "食蜂操祈",
+  "ja": "食蜂操祈",
+  "en": "Shokuhou Misaki",
+  "dev": "CH9997",
+  "studio": "Shokuhou Misaki",
+  "file": "10080-081ea899825c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch9997_ex1_cutin",
+    "source": "ch9997_ex1_cutin",
+    "duration": 6.833333333333334,
+    "shot": {
+     "id": "jp-10080-0",
+     "duration": 6.833333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   },
+   {
+    "name": "JP ch9997_ex1_cutin_extra_anim",
+    "source": "ch9997_ex1_cutin_extra_anim",
+    "duration": 1.7666666666666666
+   },
+   {
+    "name": "JP ch9997_ex1_cutin_extra_last_anim",
+    "source": "ch9997_ex1_cutin_extra_last_anim",
+    "duration": 1.2166666666666681
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH9997_Exs",
+    "source": "CH9997_Exs",
+    "duration": 3.9666669368743896
+   }
+  ]
+ },
+ {
+  "id": "10081",
+  "zh": "紫",
+  "ja": "ユカリ",
+  "en": "Yukari",
+  "dev": "CH0161",
+  "studio": "Yukari",
+  "file": "10081-267bf644a009.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0161_cutin",
+    "source": "ch0161_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "10081",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0161_cutin_ani",
+    "source": "ch0161_cutin_ani",
+    "duration": 10.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0161_Exs",
+    "source": "CH0161_Exs",
+    "duration": 5.900000095367432
+   }
+  ]
+ },
+ {
+  "id": "10082",
+  "zh": "莲华",
+  "ja": "レンゲ",
+  "en": "Renge",
+  "dev": "CH0224",
+  "studio": "Renge",
+  "file": "10082-a32d364dea59.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0224_ex1_cutin",
+    "source": "ch0224_ex1_cutin",
+    "duration": 8.733333333333334,
+    "shot": {
+     "id": "jp-10082-0",
+     "duration": 8.733333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 200.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0224_Exs",
+    "source": "CH0224_Exs",
+    "duration": 4.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "10083",
+  "zh": "桔梗",
+  "ja": "キキョウ",
+  "en": "Kikyou",
+  "dev": "CH0225",
+  "studio": "Kikyou",
+  "file": "10083-8eb3f8097183.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0225_ex1_cutin",
+    "source": "ch0225_ex1_cutin",
+    "duration": 7.5,
+    "shot": {
+     "id": "10083",
+     "duration": 7.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0225_Exs",
+    "source": "CH0225_Exs",
+    "duration": 5.933333873748779
+   }
+  ]
+ },
+ {
+  "id": "10084",
+  "zh": "小玉（露营）",
+  "ja": "コタマ（キャンプ）",
+  "en": "Kotama (Camp)",
+  "dev": "CH0232",
+  "studio": "Kotama (Camping)",
+  "file": "10084-d3583a21fd30.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0232_ex1_cutin",
+    "source": "ch0232_ex1_cutin",
+    "duration": 9.5,
+    "shot": {
+     "id": "10084",
+     "duration": 9.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0232_Exs",
+    "source": "CH0232_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10085",
+  "zh": "晴（露营）",
+  "ja": "ハレ（キャンプ）",
+  "en": "Hare (Camp)",
+  "dev": "CH0233",
+  "studio": "Hare (Camping)",
+  "file": "10085-d66f5e78b1fe.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0233_ex1_cutin",
+    "source": "ch0233_ex1_cutin",
+    "duration": 9.0,
+    "shot": {
+     "id": "10085",
+     "duration": 9.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0233_ex1_cutin_extra",
+    "source": "ch0233_ex1_cutin_extra",
+    "duration": 9.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0233_Exs",
+    "source": "CH0233_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10086",
+  "zh": "日奈（礼服）",
+  "ja": "ヒナ（ドレス）",
+  "en": "Hina (Dress)",
+  "dev": "CH0230",
+  "studio": "Hina (Dress)",
+  "file": "10086-e335626a394f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0230_ex1_cutin",
+    "source": "ch0230_ex1_cutin",
+    "duration": 12.0,
+    "shot": {
+     "id": "10086",
+     "duration": 12.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0230_Exs01",
+    "source": "CH0230_Exs01",
+    "duration": 1.5000001192092896
+   },
+   {
+    "name": "JP CH0230_Exs02",
+    "source": "CH0230_Exs02",
+    "duration": 2.1666667461395264
+   },
+   {
+    "name": "JP CH0230_Exs03",
+    "source": "CH0230_Exs03",
+    "duration": 2.833333730697632
+   },
+   {
+    "name": "JP CH0230_Exs04",
+    "source": "CH0230_Exs04",
+    "duration": 1.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10087",
+  "zh": "亚子（礼服）",
+  "ja": "アコ（ドレス）",
+  "en": "Ako (Dress)",
+  "dev": "CH0231",
+  "studio": "Ako (Dress)",
+  "file": "10087-8f62f222ca99.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0231_cutin",
+    "source": "ch0231_cutin",
+    "duration": 8.333333333333334,
+    "shot": {
+     "id": "10087",
+     "duration": 8.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 60.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0231_Exs",
+    "source": "CH0231_Exs",
+    "duration": 4.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10088",
+  "zh": "佳代子（礼服）",
+  "ja": "カヨコ（ドレス）",
+  "en": "Kayoko (Dress)",
+  "dev": "CH0239",
+  "studio": "Kayoko (Dress)",
+  "file": "10088-79b4e07fc84b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0239_cutin",
+    "source": "ch0239_cutin",
+    "duration": 8.3,
+    "shot": {
+     "id": "jp-10088-0",
+     "duration": 8.3,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0239_Exs",
+    "source": "CH0239_Exs",
+    "duration": 4.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10089",
+  "zh": "爱露（礼服）",
+  "ja": "アル（ドレス）",
+  "en": "Aru (Dress)",
+  "dev": "CH0240",
+  "studio": "Aru (Dress)",
+  "file": "10089-18b5b0c40bd9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0240_ex01_cutin",
+    "source": "ch0240_ex01_cutin",
+    "duration": 9.000000000000002,
+    "shot": {
+     "id": "jp-10089-0",
+     "duration": 9.000000000000002,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0240_Exs",
+    "source": "CH0240_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10090",
+  "zh": "海香",
+  "ja": "ウミカ",
+  "en": "Umika",
+  "dev": "CH0110",
+  "studio": "Umika",
+  "file": "10090-738522b9c90d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0110_ex01_cutin",
+    "source": "ch0110_ex01_cutin",
+    "duration": 9.0,
+    "shot": {
+     "id": "jp-10090-0",
+     "duration": 9.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 50.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0110_Exs01",
+    "source": "CH0110_Exs01",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10091",
+  "zh": "和纱（乐队）",
+  "ja": "カズサ（バンド）",
+  "en": "Kazusa (Band)",
+  "dev": "CH0250",
+  "studio": "Kazusa (Band)",
+  "file": "10091-ae1fe334d0a8.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0250_ex1_cutin",
+    "source": "ch0250_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10091-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.07999999821186066,
+     "far": 1000.0,
+     "stride": 10
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0250_Exs",
+    "source": "CH0250_Exs",
+    "duration": 7.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10092",
+  "zh": "好美（乐队）",
+  "ja": "ヨシミ（バンド）",
+  "en": "Yoshimi (Band)",
+  "dev": "CH0220",
+  "studio": "Yoshimi (Band)",
+  "file": "10092-0c3296038a61.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0220_ex_cutin",
+    "source": "ch0220_ex_cutin",
+    "duration": 9.466666666666667,
+    "shot": {
+     "id": "jp-10092-0",
+     "duration": 9.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0220_Exs",
+    "source": "CH0220_Exs",
+    "duration": 6.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10093",
+  "zh": "绮罗罗",
+  "ja": "キララ",
+  "en": "Kirara",
+  "dev": "CH0136",
+  "studio": "Kirara",
+  "file": "10093-e725de3eadc0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kirara_original_cutin",
+    "source": "kirara_original_cutin",
+    "duration": 8.6,
+    "shot": {
+     "id": "10093",
+     "duration": 8.6,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kirara_Original_Exs",
+    "source": "Kirara_Original_Exs",
+    "duration": 5.033333778381348
+   }
+  ]
+ },
+ {
+  "id": "10094",
+  "zh": "桃（女仆）",
+  "ja": "モモイ（メイド）",
+  "en": "Momoi (Maid)",
+  "dev": "CH0201",
+  "studio": "Momoi (Maid)",
+  "file": "10094-9a1bc737d23c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0201_cutin",
+    "source": "ch0201_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "10094",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0201_cutin_bg_chr_ani",
+    "source": "ch0201_cutin_bg_chr_ani",
+    "duration": 10.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0201_Exs",
+    "source": "CH0201_Exs",
+    "duration": 2.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10095",
+  "zh": "绿（女仆）",
+  "ja": "ミドリ（メイド）",
+  "en": "Midori (Maid)",
+  "dev": "CH0202",
+  "studio": "Midori (Maid)",
+  "file": "10095-8cd6d3df63ac.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0202_cutin",
+    "source": "ch0202_cutin",
+    "duration": 9.666666666666666,
+    "shot": {
+     "id": "10095",
+     "duration": 9.666666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0202_cutin_bg",
+    "source": "ch0202_cutin_bg",
+    "duration": 9.666666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0202_Exs",
+    "source": "CH0202_Exs",
+    "duration": 3.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10096",
+  "zh": "康娜（泳装）",
+  "ja": "カンナ（水着）",
+  "en": "Kanna (Swimsuit)",
+  "dev": "CH0260",
+  "studio": "Kanna (Swimsuit)",
+  "file": "10096-0dd46d72a72a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0260_ex1_cutin",
+    "source": "ch0260_ex1_cutin",
+    "duration": 9.866666666666667,
+    "shot": {
+     "id": "jp-10096-0",
+     "duration": 9.866666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0260_ex1_cutin_extra",
+    "source": "ch0260_ex1_cutin_extra",
+    "duration": 9.866666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0260_Exs",
+    "source": "CH0260_Exs",
+    "duration": 3.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10097",
+  "zh": "萌绘（泳装）",
+  "ja": "モエ（水着）",
+  "en": "Moe (Swimsuit)",
+  "dev": "CH0216",
+  "studio": "Moe (Swimsuit)",
+  "file": "10097-49b7f9dbd1e4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0216_ex1_cutin",
+    "source": "ch0216_ex1_cutin",
+    "duration": 9.066666666666666,
+    "shot": {
+     "id": "10097",
+     "duration": 9.066666666666666,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 236.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0216_Exs",
+    "source": "CH0216_Exs",
+    "duration": 6.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10098",
+  "zh": "星野（武装）",
+  "ja": "ホシノ（臨戦）",
+  "en": "Hoshino (Armed)",
+  "dev": "CH0258_02",
+  "studio": "Hoshino (Battle)",
+  "file": "10098-27f89aa11e3d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0258_02_ex1_cutin",
+    "source": "ch0258_02_ex1_cutin",
+    "duration": 8.766666666666667,
+    "shot": {
+     "id": "jp-10098-0",
+     "duration": 8.766666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0258_02_Exs",
+    "source": "CH0258_02_Exs",
+    "duration": 2.6000001430511475
+   }
+  ]
+ },
+ {
+  "id": "10099",
+  "zh": "星野（武装）",
+  "ja": "ホシノ（臨戦）",
+  "en": "Hoshino (Armed)",
+  "dev": "CH0258_01",
+  "studio": "Hoshino (Battle 01)",
+  "file": "10099-a8b256428b5b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0258_01_ex1_cutin",
+    "source": "ch0258_01_ex1_cutin",
+    "duration": 8.633333333333333,
+    "shot": {
+     "id": "jp-10099-0",
+     "duration": 8.633333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 300.0
+    }
+   },
+   {
+    "name": "JP ch0258_01_ex1_cutin_droid",
+    "source": "ch0258_01_ex1_cutin_droid",
+    "duration": 8.633333333333333
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0258_01_Exs",
+    "source": "CH0258_01_Exs",
+    "duration": 6.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10100",
+  "zh": "白子＊恐怖",
+  "ja": "シロコ＊テラー",
+  "en": "Shiroko*Terror",
+  "dev": "CH0263",
+  "studio": "Shiroko*Terror",
+  "file": "10100-646dc2995f92.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0263_cutin1",
+    "source": "ch0263_cutin1",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10100-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09000000357627869,
+     "far": 60.0
+    }
+   },
+   {
+    "name": "JP ch0263_cutin2",
+    "source": "ch0263_cutin2",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10100-1",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09000000357627869,
+     "far": 60.0
+    }
+   },
+   {
+    "name": "JP ch0263_cutin_chr_ol",
+    "source": "ch0263_cutin_chr_ol",
+    "duration": 4.766666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0263_Exs01",
+    "source": "CH0263_Exs01",
+    "duration": 3.8333334922790527
+   },
+   {
+    "name": "JP CH0263_Exs02",
+    "source": "CH0263_Exs02",
+    "duration": 3.8333334922790527
+   },
+   {
+    "name": "JP CH0263_Exs03",
+    "source": "CH0263_Exs03",
+    "duration": 3.8333334922790527
+   },
+   {
+    "name": "JP CH0263_Exs04",
+    "source": "CH0263_Exs04",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10101",
+  "zh": "纱织（泳装）",
+  "ja": "サオリ（水着）",
+  "en": "Saori (Swimsuit)",
+  "dev": "CH0266",
+  "studio": "Saori (Swimsuit)",
+  "file": "10101-aa83fcfa0697.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0266_ex1_cutin",
+    "source": "ch0266_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10101-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 70.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0266_Exs",
+    "source": "CH0266_Exs",
+    "duration": 5.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10102",
+  "zh": "日和（泳装）",
+  "ja": "ヒヨリ（水着）",
+  "en": "Hiyori (Swimsuit)",
+  "dev": "CH0269",
+  "studio": "Hiyori (Swimsuit)",
+  "file": "10102-d19a019fe570.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0269_ex1_cutin",
+    "source": "ch0269_ex1_cutin",
+    "duration": 6.533333333333333,
+    "shot": {
+     "id": "jp-10102-0",
+     "duration": 6.533333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0269_Exs",
+    "source": "CH0269_Exs",
+    "duration": 6.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10103",
+  "zh": "真里奈（旗袍）",
+  "ja": "マリナ（チーパオ）",
+  "en": "Marina (Qipao)",
+  "dev": "CH0270",
+  "studio": "Marina (Qipao)",
+  "file": "10103-63883305d021.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0270_ex1_cutin",
+    "source": "ch0270_ex1_cutin",
+    "duration": 8.366666666667,
+    "shot": {
+     "id": "jp-10103-0",
+     "duration": 8.366666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0270_Exs",
+    "source": "CH0270_Exs",
+    "duration": 2.6000001430511475
+   }
+  ]
+ },
+ {
+  "id": "10104",
+  "zh": "丽情",
+  "ja": "レイジョ",
+  "en": "Reijo",
+  "dev": "CH0134",
+  "studio": "Reijo",
+  "file": "10104-4ef584ff1281.glb.gz",
+  "cutins": [
+   {
+    "name": "JP reizyo_original_new_ex1_cutin",
+    "source": "reizyo_original_new_ex1_cutin",
+    "duration": 8.833333333333334,
+    "shot": {
+     "id": "jp-10104-1",
+     "duration": 8.833333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP reizyo_original_ex1_cutin",
+    "source": "reizyo_original_ex1_cutin",
+    "duration": 4.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Reizyo_Original_Exs",
+    "source": "Reizyo_Original_Exs",
+    "duration": 3.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "10105",
+  "zh": "玛丽（偶像）",
+  "ja": "マリー（アイドル）",
+  "en": "Mari (Pop Idol)",
+  "dev": "CH0273",
+  "studio": "Mari (Idol)",
+  "file": "10105-020f7de04389.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0273_cutin",
+    "source": "ch0273_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10105-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0273_cutin_chr_mesh",
+    "source": "ch0273_cutin_chr_mesh",
+    "duration": 4.766666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0273_Exs",
+    "source": "CH0273_Exs",
+    "duration": 4.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10106",
+  "zh": "樱子（偶像）",
+  "ja": "サクラコ（アイドル）",
+  "en": "Sakurako (Pop Idol)",
+  "dev": "CH0274",
+  "studio": "Sakurako (Idol)",
+  "file": "10106-ecc5fc28f323.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0274_ex1_cutin",
+    "source": "ch0274_ex1_cutin",
+    "duration": 9.3,
+    "shot": {
+     "id": "jp-10106-0",
+     "duration": 9.3,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0274_Exs",
+    "source": "CH0274_Exs",
+    "duration": 5.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10107",
+  "zh": "千明",
+  "ja": "チアキ",
+  "en": "Chiaki",
+  "dev": "CH0238",
+  "studio": "Chiaki",
+  "file": "10107-3ccacd143b17.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0238_cutin",
+    "source": "ch0238_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10107-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0238_cutin_chr",
+    "source": "ch0238_cutin_chr",
+    "duration": 6.566666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0238_Exs",
+    "source": "CH0238_Exs",
+    "duration": 6.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10108",
+  "zh": "优香（睡衣）",
+  "ja": "ユウカ（パジャマ）",
+  "en": "Yuuka (Pajamas)",
+  "dev": "CH0284",
+  "studio": "Yuuka (Pajama)",
+  "file": "10108-7c52f5e94f89.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0284_ex1_cutin",
+    "source": "ch0284_ex1_cutin",
+    "duration": 9.733333333333334,
+    "shot": {
+     "id": "jp-10108-0",
+     "duration": 9.733333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0284_ex1_cutin_extra",
+    "source": "ch0284_ex1_cutin_extra",
+    "duration": 7.033333333333333
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0284_Exs",
+    "source": "CH0284_Exs",
+    "duration": 3.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "10109",
+  "zh": "诺亚（睡衣）",
+  "ja": "ノア（パジャマ）",
+  "en": "Noa (Pajamas)",
+  "dev": "CH0285",
+  "studio": "Noa (Pajama)",
+  "file": "10109-e350edaadaf9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0285_ex1_cutin",
+    "source": "ch0285_ex1_cutin",
+    "duration": 10.4,
+    "shot": {
+     "id": "jp-10109-0",
+     "duration": 10.4,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0285_Exs_01",
+    "source": "CH0285_Exs_01",
+    "duration": 2.6666667461395264
+   },
+   {
+    "name": "JP CH0285_Exs_02",
+    "source": "CH0285_Exs_02",
+    "duration": 2.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "10110",
+  "zh": "圣娅",
+  "ja": "セイア",
+  "en": "Seia",
+  "dev": "CH0070",
+  "studio": "Seia",
+  "file": "10110-09ca47e3242b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0070_ex01_cutin",
+    "source": "ch0070_ex01_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10110-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 1.0,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0070_Exs",
+    "source": "CH0070_Exs",
+    "duration": 3.8333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10111",
+  "zh": "妮露（制服）",
+  "ja": "ネル（制服）",
+  "en": "Neru (School)",
+  "dev": "CH0280",
+  "studio": "Neru (School Uniform)",
+  "file": "10111-fbadbb2d4c91.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0280_cutin01",
+    "source": "ch0280_cutin01",
+    "duration": 10.033333333333333,
+    "shot": {
+     "id": "jp-10111-0",
+     "duration": 10.033333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0280_cutin02",
+    "source": "ch0280_cutin02",
+    "duration": 10.799999999999997,
+    "shot": {
+     "id": "jp-10111-1",
+     "duration": 10.799999999999997,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0280_Exs01",
+    "source": "CH0280_Exs01",
+    "duration": 4.433333396911621
+   },
+   {
+    "name": "JP CH0280_Exs02",
+    "source": "CH0280_Exs02",
+    "duration": 7.633333683013916
+   }
+  ]
+ },
+ {
+  "id": "10112",
+  "zh": "明日奈（制服）",
+  "ja": "アスナ（制服）",
+  "en": "Asuna (School)",
+  "dev": "CH0281",
+  "studio": "Asuna (School Uniform)",
+  "file": "10112-7b290ff81e30.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0281_ex1_cutin",
+    "source": "ch0281_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10112-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 30.0
+    }
+   },
+   {
+    "name": "JP ch0281_ex1_cutin_extra",
+    "source": "ch0281_ex1_cutin_extra",
+    "duration": 10.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0281_Exs",
+    "source": "CH0281_Exs",
+    "duration": 4.900000095367432
+   }
+  ]
+ },
+ {
+  "id": "10113",
+  "zh": "濑名（便服）",
+  "ja": "セナ（私服）",
+  "en": "Sena (Casual)",
+  "dev": "CH0082",
+  "studio": "Sena (Casual)",
+  "file": "10113-14b2d6e07733.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0082_ex1_cutin",
+    "source": "ch0082_ex1_cutin",
+    "duration": 9.866666666666667,
+    "shot": {
+     "id": "jp-10113-0",
+     "duration": 9.866666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 50.0
+    }
+   },
+   {
+    "name": "JP ch0082_ex1_cutin_ch",
+    "source": "ch0082_ex1_cutin_ch",
+    "duration": 9.866666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0082_Exs",
+    "source": "CH0082_Exs",
+    "duration": 2.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "10114",
+  "zh": "朱莉（打工）",
+  "ja": "ジュリ（アルバイト）",
+  "en": "Juri (Part-Timer)",
+  "dev": "CH0286",
+  "studio": "Juri (Part-Timer)",
+  "file": "10114-b1ff38a6272a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0286_ex01_cutin",
+    "source": "ch0286_ex01_cutin",
+    "duration": 10.266666666666666,
+    "shot": {
+     "id": "jp-10114-0",
+     "duration": 10.266666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0286_Exs",
+    "source": "CH0286_Exs",
+    "duration": 3.4000000953674316
+   }
+  ]
+ },
+ {
+  "id": "10115",
+  "zh": "丽",
+  "ja": "レイ",
+  "en": "Rei",
+  "dev": "CH0245",
+  "studio": "Rei",
+  "file": "10115-47d5c65ed181.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0245_ex1_cutin",
+    "source": "ch0245_ex1_cutin",
+    "duration": 7.766666666666667,
+    "shot": {
+     "id": "jp-10115-0",
+     "duration": 7.766666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0245_Exs",
+    "source": "CH0245_Exs",
+    "duration": 5.133333683013916
+   }
+  ]
+ },
+ {
+  "id": "10116",
+  "zh": "纱织（礼服）",
+  "ja": "サオリ（ドレス）",
+  "en": "Saori (Dress)",
+  "dev": "CH0259",
+  "studio": "Saori (Dress)",
+  "file": "10116-6cfa994336a9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0259_cutin",
+    "source": "ch0259_cutin",
+    "duration": 10.333333333333334,
+    "shot": {
+     "id": "10116",
+     "duration": 10.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0259_Exs",
+    "source": "CH0259_Exs",
+    "duration": 4.733333587646484
+   }
+  ]
+ },
+ {
+  "id": "10117",
+  "zh": "光",
+  "ja": "ヒカリ",
+  "en": "Hikari",
+  "dev": "CH0242",
+  "studio": "Hikari",
+  "file": "10117-0c6370b7b4a5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0242_ex1_cutin",
+    "source": "ch0242_ex1_cutin",
+    "duration": 8.833333333333334,
+    "shot": {
+     "id": "jp-10117-0",
+     "duration": 8.833333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   },
+   {
+    "name": "JP ch0242_ex1_cutin_extra",
+    "source": "ch0242_ex1_cutin_extra",
+    "duration": 8.833333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0242_Exs",
+    "source": "CH0242_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10118",
+  "zh": "望",
+  "ja": "ノゾミ",
+  "en": "Nozomi",
+  "dev": "CH0243",
+  "studio": "Nozomi",
+  "file": "10118-4bdd842fcb7e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0243_cutin",
+    "source": "ch0243_cutin",
+    "duration": 9.833333333333334,
+    "shot": {
+     "id": "jp-10118-0",
+     "duration": 9.833333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0,
+     "stride": 10
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0243_Exs",
+    "source": "CH0243_Exs",
+    "duration": 4.4666666984558105
+   }
+  ]
+ },
+ {
+  "id": "10119",
+  "zh": "名草",
+  "ja": "ナグサ",
+  "en": "Nagusa",
+  "dev": "CH0222",
+  "studio": "Nagusa",
+  "file": "10119-15089bbb9f63.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0222_exs_cutin",
+    "source": "ch0222_exs_cutin",
+    "duration": 10.083333333333334,
+    "shot": {
+     "id": "jp-10119-0",
+     "duration": 10.083333333333334,
+     "fps": 120,
+     "near": 0.03999999910593033,
+     "far": 200.0
+    }
+   },
+   {
+    "name": "JP ch0222_exs_cutin_arm_ani",
+    "source": "ch0222_exs_cutin_arm_ani",
+    "duration": 4.466666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0222_Exs",
+    "source": "CH0222_Exs",
+    "duration": 5.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10120",
+  "zh": "夏（乐队）",
+  "ja": "ナツ（バンド）",
+  "en": "Natsu (Band)",
+  "dev": "CH0221",
+  "studio": "Natsu (Band)",
+  "file": "10120-9052f0be57f4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0221_ex1_cutin",
+    "source": "ch0221_ex1_cutin",
+    "duration": 9.9,
+    "shot": {
+     "id": "jp-10120-0",
+     "duration": 9.9,
+     "fps": 120,
+     "near": 0.019999999552965164,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0221_ex1_cutin_band_dummy_01",
+    "source": "ch0221_ex1_cutin_band_dummy_01",
+    "duration": 8.233333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0221_Exs",
+    "source": "CH0221_Exs",
+    "duration": 6.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10121",
+  "zh": "紫（泳装）",
+  "ja": "ユカリ（水着）",
+  "en": "Yukari (Swimsuit)",
+  "dev": "CH0301",
+  "studio": "Yukari (Swimsuit)",
+  "file": "10121-0db0e99dc9f2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0301_cutin",
+    "source": "ch0301_cutin",
+    "duration": 10.466666666666667,
+    "shot": {
+     "id": "jp-10121-0",
+     "duration": 10.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0301_Exs",
+    "source": "CH0301_Exs",
+    "duration": 4.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10122",
+  "zh": "未花（泳装）",
+  "ja": "ミカ（水着）",
+  "en": "Mika (Swimsuit)",
+  "dev": "CH0294",
+  "studio": "Mika (Swimsuit)",
+  "file": "10122-749037ea5325.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0294_cutin_01",
+    "source": "ch0294_cutin_01",
+    "duration": 11.0,
+    "shot": {
+     "id": "jp-10122-0",
+     "duration": 11.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0294_cutin_02",
+    "source": "ch0294_cutin_02",
+    "duration": 8.666666666666666,
+    "shot": {
+     "id": "jp-10122-1",
+     "duration": 8.666666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0294_Exs01",
+    "source": "CH0294_Exs01",
+    "duration": 3.7333335876464844
+   },
+   {
+    "name": "JP CH0294_Exs02",
+    "source": "CH0294_Exs02",
+    "duration": 4.0
+   },
+   {
+    "name": "JP CH0294_Exs03",
+    "source": "CH0294_Exs03",
+    "duration": 0.1666666716337204
+   }
+  ]
+ },
+ {
+  "id": "10123",
+  "zh": "圣娅（泳装）",
+  "ja": "セイア（水着）",
+  "en": "Seia (Swimsuit)",
+  "dev": "CH0295",
+  "studio": "Seia (Swimsuit)",
+  "file": "10123-00fa58d54f2d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0295_ex1_cutin",
+    "source": "ch0295_ex1_cutin",
+    "duration": 10.266666666666667,
+    "shot": {
+     "id": "jp-10123-0",
+     "duration": 10.266666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0295_Exs",
+    "source": "CH0295_Exs",
+    "duration": 6.600000381469727
+   }
+  ]
+ },
+ {
+  "id": "10124",
+  "zh": "莲见（泳装）",
+  "ja": "ハスミ（水着）",
+  "en": "Hasumi (Swimsuit)",
+  "dev": "CH0291",
+  "studio": "Hasumi (Swimsuit)",
+  "file": "10124-be16163cfa36.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0291_ex1_cutin",
+    "source": "ch0291_ex1_cutin",
+    "duration": 9.266666666666667,
+    "shot": {
+     "id": "jp-10124-0",
+     "duration": 9.266666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0291_Exs",
+    "source": "CH0291_Exs",
+    "duration": 4.866666793823242
+   }
+  ]
+ },
+ {
+  "id": "10125",
+  "zh": "绘里",
+  "ja": "エリ",
+  "en": "Eri",
+  "dev": "CH0304",
+  "studio": "Eri",
+  "file": "10125-292f2852fd71.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0304_ex01_motion_cutin01",
+    "source": "ch0304_ex01_motion_cutin01",
+    "duration": 9.633333333333333,
+    "shot": {
+     "id": "jp-10125-0",
+     "duration": 9.633333333333333,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0304_Exs",
+    "source": "CH0304_Exs",
+    "duration": 6.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10126",
+  "zh": "庚",
+  "ja": "カノエ",
+  "en": "Kanoe",
+  "dev": "CH0306",
+  "studio": "Kanoe",
+  "file": "10126-6581bfd796e0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0306_ex1_cutin",
+    "source": "ch0306_ex1_cutin",
+    "duration": 9.966666666666667,
+    "shot": {
+     "id": "jp-10126-0",
+     "duration": 9.966666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0306_ex1_cutin_extra",
+    "source": "ch0306_ex1_cutin_extra",
+    "duration": 9.2
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0306_Exs",
+    "source": "CH0306_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "10127",
+  "zh": "美代",
+  "ja": "ミヨ",
+  "en": "Miyo",
+  "dev": "CH0317",
+  "studio": "Miyo",
+  "file": "10127-36a90597eff9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP fx_ch0317_ex1_cutin",
+    "source": "fx_ch0317_ex1_cutin",
+    "duration": 9.5,
+    "shot": {
+     "id": "jp-10127-0",
+     "duration": 9.5,
+     "fps": 120,
+     "near": 0.5,
+     "far": 6000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0317_Exs",
+    "source": "CH0317_Exs",
+    "duration": 5.266666889190674
+   }
+  ]
+ },
+ {
+  "id": "10128",
+  "zh": "冬",
+  "ja": "フユ",
+  "en": "Fuyu",
+  "dev": "CH0318",
+  "studio": "Fuyu",
+  "file": "10128-b593d9fb17e3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0318_ex1_cutin",
+    "source": "ch0318_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10128-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0
+    }
+   },
+   {
+    "name": "JP ch0318_ex1_cutin_extra",
+    "source": "ch0318_ex1_cutin_extra",
+    "duration": 10.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0318_Exs",
+    "source": "CH0318_Exs",
+    "duration": 6.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10129",
+  "zh": "铃美（魔法）",
+  "ja": "スズミ（マジカル）",
+  "en": "Suzumi (Magical)",
+  "dev": "CH0325",
+  "studio": "Suzumi (Magical)",
+  "file": "10129-d918a30eb549.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0325_ex1_cutin",
+    "source": "ch0325_ex1_cutin",
+    "duration": 8.633333333333333,
+    "shot": {
+     "id": "jp-10129-0",
+     "duration": 8.633333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0325_Exs",
+    "source": "CH0325_Exs",
+    "duration": 4.666666507720947
+   }
+  ]
+ },
+ {
+  "id": "10130",
+  "zh": "昴",
+  "ja": "スバル",
+  "en": "Subaru",
+  "dev": "CH0309",
+  "studio": "Subaru",
+  "file": "10130-711f82d97f33.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0309_ex1_cutin",
+    "source": "ch0309_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10130-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0309_Exs",
+    "source": "CH0309_Exs",
+    "duration": 3.9000000953674316
+   }
+  ]
+ },
+ {
+  "id": "10131",
+  "zh": "贵音",
+  "ja": "タカネ",
+  "en": "Takane",
+  "dev": "CH0229",
+  "studio": "Takane",
+  "file": "10131-4c019e3be03a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0229_cutin_01",
+    "source": "ch0229_cutin_01",
+    "duration": 9.733333333333333,
+    "shot": {
+     "id": "jp-10131-0",
+     "duration": 9.733333333333333,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0229_Exs",
+    "source": "CH0229_Exs",
+    "duration": 4.033333778381348
+   }
+  ]
+ },
+ {
+  "id": "10132",
+  "zh": "月咏（礼服）",
+  "ja": "ツクヨ（ドレス）",
+  "en": "Tsukuyo (Dress)",
+  "dev": "CH0297",
+  "studio": "Tsukuyo (Dress)",
+  "file": "10132-c015b1cbc5dc.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0297_ex1_cutin",
+    "source": "ch0297_ex1_cutin",
+    "duration": 9.8,
+    "shot": {
+     "id": "jp-10132-0",
+     "duration": 9.8,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0297_Exs",
+    "source": "CH0297_Exs",
+    "duration": 4.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "10133",
+  "zh": "莉音（武装）",
+  "ja": "リオ（臨戦）",
+  "en": "Rio (Armed)",
+  "dev": "CH0331",
+  "studio": "Rio (Battle)",
+  "file": "10133-9f48b1709e71.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0331_excutin",
+    "source": "ch0331_excutin",
+    "duration": 8.333333333333334,
+    "shot": {
+     "id": "jp-10133-0",
+     "duration": 8.333333333333334,
+     "fps": 120,
+     "near": 0.09000000357627869,
+     "far": 400.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0331_Exs",
+    "source": "CH0331_Exs",
+    "duration": 5.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10134",
+  "zh": "爱丽丝（武装）",
+  "ja": "アリス（臨戦）",
+  "en": "Aris (Armed)",
+  "dev": "CH0334",
+  "studio": "Arisu (Battle)",
+  "file": "10134-6e2c8114aef4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0334_ex1_cutin",
+    "source": "ch0334_ex1_cutin",
+    "duration": 12.966666666666669,
+    "shot": {
+     "id": "jp-10134-0",
+     "duration": 12.966666666666669,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 5000.0
+    }
+   },
+   {
+    "name": "JP ch0334_ex4_cutin",
+    "source": "ch0334_ex4_cutin",
+    "duration": 9.966666666666669,
+    "shot": {
+     "id": "jp-10134-1",
+     "duration": 9.966666666666669,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 5000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0334_Exs01",
+    "source": "CH0334_Exs01",
+    "duration": 7.933333873748779
+   }
+  ]
+ },
+ {
+  "id": "10135",
+  "zh": "柯伊",
+  "ja": "ケイ",
+  "en": "Kei",
+  "dev": "CH0335",
+  "studio": "Kei",
+  "file": "10135-888920fb25c6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0335_cutin",
+    "source": "ch0335_cutin",
+    "duration": 10.600000000000001,
+    "shot": {
+     "id": "jp-10135-0",
+     "duration": 10.600000000000001,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0335_Exs",
+    "source": "CH0335_Exs",
+    "duration": 4.100000381469727
+   }
+  ]
+ },
+ {
+  "id": "10136",
+  "zh": "艾米（武装）",
+  "ja": "エイミ（臨戦）",
+  "en": "Eimi (Armed)",
+  "dev": "CH0337",
+  "studio": "Eimi (Battle)",
+  "file": "10136-2fd236679821.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0337_ex1_cutin",
+    "source": "ch0337_ex1_cutin",
+    "duration": 8.866666666666667,
+    "shot": {
+     "id": "jp-10136-0",
+     "duration": 8.866666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 500.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0337_Exs",
+    "source": "CH0337_Exs",
+    "duration": 5.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10137",
+  "zh": "木乃香",
+  "ja": "コノカ",
+  "en": "Konoka",
+  "dev": "CH0264",
+  "studio": "Konoka",
+  "file": "10137-1b054f046b90.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0264_ex01_cutin",
+    "source": "ch0264_ex01_cutin",
+    "duration": 9.3,
+    "shot": {
+     "id": "jp-10137-0",
+     "duration": 9.3,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0264_Exs",
+    "source": "CH0264_Exs",
+    "duration": 7.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10138",
+  "zh": "丽奈",
+  "ja": "レナ",
+  "en": "Rena",
+  "dev": "CH0305",
+  "studio": "Rena",
+  "file": "10138-1d334d35468d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0305_ex1_cutin",
+    "source": "ch0305_ex1_cutin",
+    "duration": 9.566666666666666,
+    "shot": {
+     "id": "jp-10138-0",
+     "duration": 9.566666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0305_Exs",
+    "source": "CH0305_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10139",
+  "zh": "妮可",
+  "ja": "ニコ",
+  "en": "Niko",
+  "dev": "CH0172",
+  "studio": "Niko",
+  "file": "10139-b72f87662873.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0172_ex01_cutin",
+    "source": "ch0172_ex01_cutin",
+    "duration": 9.333333333333334,
+    "shot": {
+     "id": "10139",
+     "duration": 9.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 200000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0172_Exs",
+    "source": "CH0172_Exs",
+    "duration": 5.633333683013916
+   }
+  ]
+ },
+ {
+  "id": "10140",
+  "zh": "胡桃",
+  "ja": "クルミ",
+  "en": "Kurumi",
+  "dev": "CH0173",
+  "studio": "Kurumi",
+  "file": "10140-61a3aa3f702d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0173_ex_cutin",
+    "source": "ch0173_ex_cutin",
+    "duration": 10.333333333333334,
+    "shot": {
+     "id": "jp-10140-0",
+     "duration": 10.333333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0173_Exs01",
+    "source": "CH0173_Exs01",
+    "duration": 1.3333333730697632
+   }
+  ]
+ },
+ {
+  "id": "10141",
+  "zh": "春香（礼服）",
+  "ja": "ハルカ（ドレス）",
+  "en": "Haruka (Dress)",
+  "dev": "CH0247",
+  "studio": "Haruka (Dress)",
+  "file": "10141-89316cf6620f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0247_ex_cutin",
+    "source": "ch0247_ex_cutin",
+    "duration": 8.0,
+    "shot": {
+     "id": "jp-10141-0",
+     "duration": 8.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0247_Exs",
+    "source": "CH0247_Exs",
+    "duration": 4.600000381469727
+   }
+  ]
+ },
+ {
+  "id": "10142",
+  "zh": "名草（泳装）",
+  "ja": "ナグサ（水着）",
+  "en": "Nagusa (Swimsuit)",
+  "dev": "CH0303",
+  "studio": "Nagusa (Swimsuit)",
+  "file": "10142-4417e39aaeaa.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0303_ex01_cutin",
+    "source": "ch0303_ex01_cutin",
+    "duration": 9.266666666666666,
+    "shot": {
+     "id": "jp-10142-0",
+     "duration": 9.266666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0303_Exs",
+    "source": "CH0303_Exs",
+    "duration": 5.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "10143",
+  "zh": "瞬（泳装）",
+  "ja": "シュン（水着）",
+  "en": "Shun (Swimsuit)",
+  "dev": "CH0355_01",
+  "studio": "Shun (Swimsuit)",
+  "file": "10143-58bad71c9974.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0355_01_ex1_cutin",
+    "source": "ch0355_01_ex1_cutin",
+    "duration": 9.066666666667,
+    "shot": {
+     "id": "jp-10143-0",
+     "duration": 9.066666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0355_01_Exs",
+    "source": "CH0355_01_Exs",
+    "duration": 3.200000047683716
+   }
+  ]
+ },
+ {
+  "id": "10144",
+  "zh": "雪玲（泳装）",
+  "ja": "シュン（水着）",
+  "en": "Shunling (Swimsuit)",
+  "dev": "CH0355_02",
+  "studio": "Shun (Kid) (Swimsuit)",
+  "file": "10144-f2402f6a17ab.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0355_02_ex1_cutin",
+    "source": "ch0355_02_ex1_cutin",
+    "duration": 9.133333333333333,
+    "shot": {
+     "id": "jp-10144-0",
+     "duration": 9.133333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0355_02_Exs",
+    "source": "CH0355_02_Exs",
+    "duration": 4.800000190734863
+   }
+  ]
+ },
+ {
+  "id": "10145",
+  "zh": "妃咲（泳装）",
+  "ja": "キサキ（水着）",
+  "en": "Kisaki (Swimsuit)",
+  "dev": "CH0356",
+  "studio": "Kisaki (Swimsuit)",
+  "file": "10145-3967ed0c8c49.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0356_ex1_cutin",
+    "source": "ch0356_ex1_cutin",
+    "duration": 10.866666666666667,
+    "shot": {
+     "id": "jp-10145-0",
+     "duration": 10.866666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0356_Exs01",
+    "source": "CH0356_Exs01",
+    "duration": 7.1666669845581055
+   },
+   {
+    "name": "JP CH0356_Exs02",
+    "source": "CH0356_Exs02",
+    "duration": 7.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "10146",
+  "zh": "真琴（泳装）",
+  "ja": "マコト（水着）",
+  "en": "Makoto (Swimsuit)",
+  "dev": "CH0344",
+  "studio": "Makoto (Swimsuit)",
+  "file": "10146-27a3f1aa5527.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0344_ex1_cutin",
+    "source": "ch0344_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10146-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 500.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0344_Exs",
+    "source": "CH0344_Exs",
+    "duration": 5.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "10147",
+  "zh": "皋月（泳装）",
+  "ja": "サツキ（水着）",
+  "en": "Satsuki (Swimsuit)",
+  "dev": "CH0345",
+  "studio": "Satsuki (Swimsuit)",
+  "file": "10147-93b6e97f48f3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0345_ex1_cutin",
+    "source": "ch0345_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10147-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0345_Exs",
+    "source": "CH0345_Exs",
+    "duration": 5.866666793823242
+   }
+  ]
+ },
+ {
+  "id": "10148",
+  "zh": "伊吕波（泳装）",
+  "ja": "イロハ（水着）",
+  "en": "Iroha (Swimsuit)",
+  "dev": "CH0346",
+  "studio": "Iroha (Swimsuit)",
+  "file": "10148-a4420d005b42.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0346_ex1_cutin",
+    "source": "ch0346_ex1_cutin",
+    "duration": 9.466666666666667,
+    "shot": {
+     "id": "jp-10148-0",
+     "duration": 9.466666666666667,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 200.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0346_Exs",
+    "source": "CH0346_Exs",
+    "duration": 6.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10149",
+  "zh": "心",
+  "ja": "ココロ",
+  "en": "Kokoro",
+  "dev": "CH0368",
+  "studio": "Kokoro",
+  "file": "10149-ec0dac0105d4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0368_cutin01",
+    "source": "ch0368_cutin01",
+    "duration": 9.93333333333334,
+    "shot": {
+     "id": "jp-10149-0",
+     "duration": 9.93333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 5000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0368_Exs01",
+    "source": "CH0368_Exs01",
+    "duration": 3.3333334922790527
+   },
+   {
+    "name": "JP CH0368_Exs02",
+    "source": "CH0368_Exs02",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10150",
+  "zh": "琴音",
+  "ja": "コトネ",
+  "en": "Kotone",
+  "dev": "CH0369",
+  "studio": "Kotone",
+  "file": "10150-b1b816ef3f89.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0369_cutin_01",
+    "source": "ch0369_cutin_01",
+    "duration": 9.9,
+    "shot": {
+     "id": "jp-10150-0",
+     "duration": 9.9,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0369_Exs",
+    "source": "CH0369_Exs",
+    "duration": 4.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "10151",
+  "zh": "安娜",
+  "ja": "アンナ",
+  "en": "Anna",
+  "dev": "CH0320",
+  "studio": "Anna",
+  "file": "10151-35ca344f5e39.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0320_ex01_cutin",
+    "source": "ch0320_ex01_cutin",
+    "duration": 6.966666666666667,
+    "shot": {
+     "id": "jp-10151-0",
+     "duration": 6.966666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 4000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0320_Exs",
+    "source": "CH0320_Exs",
+    "duration": 3.8333334922790527
+   }
+  ]
+ },
+ {
+  "id": "10152",
+  "zh": "䌷",
+  "ja": "ツムギ",
+  "en": "Tsumugi",
+  "dev": "CH0252",
+  "studio": "Tsumugi",
+  "file": "10152-6cdc58bb5a81.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0252_ex1_cutin",
+    "source": "ch0252_ex1_cutin",
+    "duration": 9.266666666666666,
+    "shot": {
+     "id": "jp-10152-0",
+     "duration": 9.266666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0252_Exs",
+    "source": "CH0252_Exs",
+    "duration": 9.466667175292969
+   }
+  ]
+ },
+ {
+  "id": "10153",
+  "zh": "ヒフミ（レーシング）",
+  "ja": "ヒフミ（レーシング）",
+  "en": "Hifumi (Racing)",
+  "dev": "CH0379",
+  "studio": "Hifumi (Racing)",
+  "file": "10153-3900de9919d6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0379_ex1_cutin",
+    "source": "ch0379_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-10153-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 2000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0379_Exs",
+    "source": "CH0379_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "10154",
+  "zh": "マナミ",
+  "ja": "マナミ",
+  "en": "Manami",
+  "dev": "CH0339",
+  "studio": "Manami",
+  "file": "10154-354495696c53.glb.gz",
+  "cutins": [
+   {
+    "name": "JP fx_ch0339_ex1_cutin",
+    "source": "fx_ch0339_ex1_cutin",
+    "duration": 9.966666666666667,
+    "shot": {
+     "id": "jp-10154-0",
+     "duration": 9.966666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 60.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0339_Exs",
+    "source": "CH0339_Exs",
+    "duration": 5.566667079925537
+   }
+  ]
+ },
+ {
+  "id": "10155",
+  "zh": "志美子（魔法）",
+  "ja": "シミコ（マジカル）",
+  "en": "Shimiko (Magical)",
+  "dev": "CH0327",
+  "studio": "Shimiko (Magical)",
+  "file": "10155-0ecac20e4d05.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0327_ex1_cutin",
+    "source": "ch0327_ex1_cutin",
+    "duration": 4.466666666666667,
+    "shot": {
+     "id": "jp-10155-0",
+     "duration": 4.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0327_Exs",
+    "source": "CH0327_Exs",
+    "duration": 5.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "13000",
+  "zh": "茜",
+  "ja": "アカネ",
+  "en": "Akane",
+  "dev": "Akane",
+  "studio": "Akane",
+  "file": "13000-09656e14b61c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP akane_original_ex1_cutin",
+    "source": "akane_original_ex1_cutin",
+    "duration": 2.666666666666667,
+    "shot": {
+     "id": "jp-13000-0",
+     "duration": 2.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Akane_Original_Exs",
+    "source": "Akane_Original_Exs",
+    "duration": 6.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "13001",
+  "zh": "千世",
+  "ja": "チセ",
+  "en": "Chise",
+  "dev": "Chise",
+  "studio": "Chise",
+  "file": "13001-0557882ff5db.glb.gz",
+  "cutins": [
+   {
+    "name": "JP chise_original_ex1_cutin",
+    "source": "chise_original_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "jp-13001-0",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Chise_Original_Exs",
+    "source": "Chise_Original_Exs",
+    "duration": 2.4000000953674316
+   }
+  ]
+ },
+ {
+  "id": "13002",
+  "zh": "明里",
+  "ja": "アカリ",
+  "en": "Akari",
+  "dev": "Akari",
+  "studio": "Akari",
+  "file": "13002-41dcbec6c1b1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP akari_original_ex1_cutin",
+    "source": "akari_original_ex1_cutin",
+    "duration": 3.066666666666667,
+    "shot": {
+     "id": "jp-13002-0",
+     "duration": 3.066666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Akari_Original_Exs",
+    "source": "Akari_Original_Exs",
+    "duration": 4.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "13003",
+  "zh": "莲见",
+  "ja": "ハスミ",
+  "en": "Hasumi",
+  "dev": "Hasumi",
+  "studio": "Hasumi",
+  "file": "13003-0399e3468387.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hasumi_original_ex1_cutin",
+    "source": "hasumi_original_ex1_cutin",
+    "duration": 3.3333333333333335,
+    "shot": {
+     "id": "jp-13003-0",
+     "duration": 3.3333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hasumi_Original_Exs",
+    "source": "Hasumi_Original_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "13004",
+  "zh": "野宫",
+  "ja": "ノノミ",
+  "en": "Nonomi",
+  "dev": "Nonomi",
+  "studio": "Nonomi",
+  "file": "13004-9be342d6255a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP nonomi_original_ex1_cutin",
+    "source": "nonomi_original_ex1_cutin",
+    "duration": 2.6666666666666665,
+    "shot": {
+     "id": "jp-13004-0",
+     "duration": 2.6666666666666665,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Nonomi_Original_Exs",
+    "source": "Nonomi_Original_Exs",
+    "duration": 5.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "13005",
+  "zh": "佳代子",
+  "ja": "カヨコ",
+  "en": "Kayoko",
+  "dev": "Kayoko",
+  "studio": "Kayoko",
+  "file": "13005-294ba67f2c0e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kayoko_original_ex1_cutin",
+    "source": "kayoko_original_ex1_cutin",
+    "duration": 2.8333333333333335,
+    "shot": {
+     "id": "13005",
+     "duration": 2.8333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kayoko_Original_Exs",
+    "source": "Kayoko_Original_Exs",
+    "duration": 5.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "13006",
+  "zh": "睦月",
+  "ja": "ムツキ",
+  "en": "Mutsuki",
+  "dev": "Mutsuki",
+  "studio": "Mutsuki",
+  "file": "13006-4620c3d1b3d7.glb.gz",
+  "cutins": [
+   {
+    "name": "JP mutsuki_original_ex1_cutin",
+    "source": "mutsuki_original_ex1_cutin",
+    "duration": 2.7,
+    "shot": {
+     "id": "jp-13006-0",
+     "duration": 2.7,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Mutsuki_Original_Exs",
+    "source": "Mutsuki_Original_Exs",
+    "duration": 5.300000190734863
+   }
+  ]
+ },
+ {
+  "id": "13007",
+  "zh": "纯子",
+  "ja": "ジュンコ",
+  "en": "Junko",
+  "dev": "Zunko",
+  "studio": "Junko",
+  "file": "13007-ab6c783d2ce2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP zunko_original_ex1_cutin",
+    "source": "zunko_original_ex1_cutin",
+    "duration": 3.933333333333333,
+    "shot": {
+     "id": "13007",
+     "duration": 3.933333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Zunko_Original_Exs",
+    "source": "Zunko_Original_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "13008",
+  "zh": "芹香",
+  "ja": "セリカ",
+  "en": "Serika",
+  "dev": "Serika",
+  "studio": "Serika",
+  "file": "13008-2fdc6671cd95.glb.gz",
+  "cutins": [
+   {
+    "name": "JP serika_original_ex_cutin",
+    "source": "serika_original_ex_cutin",
+    "duration": 2.2333333333333334,
+    "shot": {
+     "id": "jp-13008-0",
+     "duration": 2.2333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Serika_Original_Exs",
+    "source": "Serika_Original_Exs",
+    "duration": 5.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "13009",
+  "zh": "椿",
+  "ja": "ツバキ",
+  "en": "Tsubaki",
+  "dev": "Tsubaki",
+  "studio": "Tsubaki",
+  "file": "13009-38ccce3fe49c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP tsubaki_original_ex1_cutin",
+    "source": "tsubaki_original_ex1_cutin",
+    "duration": 2.9,
+    "shot": {
+     "id": "13009",
+     "duration": 2.9,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Tsubaki_Original_Exs",
+    "source": "Tsubaki_Original_Exs",
+    "duration": 2.9000000953674316
+   }
+  ]
+ },
+ {
+  "id": "13010",
+  "zh": "优香",
+  "ja": "ユウカ",
+  "en": "Yuuka",
+  "dev": "Yuuka",
+  "studio": "Yuuka",
+  "file": "13010-ea61bcaea4df.glb.gz",
+  "cutins": [
+   {
+    "name": "JP yuuka_original_ex1_cutin",
+    "source": "yuuka_original_ex1_cutin",
+    "duration": 3.8333333333333335,
+    "shot": {
+     "id": "jp-13010-0",
+     "duration": 3.8333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Yuuka_Original_Exs",
+    "source": "Yuuka_Original_Exs",
+    "duration": 2.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "13011",
+  "zh": "桃",
+  "ja": "モモイ",
+  "en": "Momoi",
+  "dev": "Momoi",
+  "studio": "Momoi",
+  "file": "13011-d1096b077da5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP momoi_original_ex1_cutin",
+    "source": "momoi_original_ex1_cutin",
+    "duration": 4.166666666666666,
+    "shot": {
+     "id": "jp-13011-0",
+     "duration": 4.166666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP fx_momoi_original_exs_cutin_midori",
+    "source": "fx_momoi_original_exs_cutin_midori",
+    "duration": 4.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Momoi_Original_Exs",
+    "source": "Momoi_Original_Exs",
+    "duration": 2.8333334922790527
+   }
+  ]
+ },
+ {
+  "id": "13012",
+  "zh": "桐乃",
+  "ja": "キリノ",
+  "en": "Kirino",
+  "dev": "CH0140",
+  "studio": "Kirino",
+  "file": "13012-8dbd3043ec0d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kirino_original_ex1_cutin",
+    "source": "kirino_original_ex1_cutin",
+    "duration": 3.8,
+    "shot": {
+     "id": "jp-13012-0",
+     "duration": 3.8,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kirino_Original_Exs",
+    "source": "Kirino_Original_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "13013",
+  "zh": "红叶",
+  "ja": "モミジ",
+  "en": "Momiji",
+  "dev": "CH0126",
+  "studio": "Momiji",
+  "file": "13013-bc5c3c0e79e1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP momiji_original_cutin",
+    "source": "momiji_original_cutin",
+    "duration": 8.5,
+    "shot": {
+     "id": "jp-13013-0",
+     "duration": 8.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Momiji_Original_Exs",
+    "source": "Momiji_Original_Exs",
+    "duration": 5.200000286102295
+   }
+  ]
+ },
+ {
+  "id": "13014",
+  "zh": "莲华（泳装）",
+  "ja": "レンゲ（水着）",
+  "en": "Renge (Swimsuit)",
+  "dev": "CH0302",
+  "studio": "Renge (Swimsuit)",
+  "file": "13014-134c8a8eb2d6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0302_cutin",
+    "source": "ch0302_cutin",
+    "duration": 6.733333333333333,
+    "shot": {
+     "id": "jp-13014-0",
+     "duration": 6.733333333333333,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0302_Exs",
+    "source": "CH0302_Exs",
+    "duration": 2.933333396911621
+   }
+  ]
+ },
+ {
+  "id": "16000",
+  "zh": "春香",
+  "ja": "ハルカ",
+  "en": "Haruka",
+  "dev": "Haruka",
+  "studio": "Haruka",
+  "file": "16000-fedd9c285a1f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP haruka_original_ex1_cutin",
+    "source": "haruka_original_ex1_cutin",
+    "duration": 2.8,
+    "shot": {
+     "id": "jp-16000-0",
+     "duration": 2.8,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Haruka_Original_Exs",
+    "source": "Haruka_Original_Exs",
+    "duration": 5.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "16001",
+  "zh": "明日奈",
+  "ja": "アスナ",
+  "en": "Asuna",
+  "dev": "Asuna",
+  "studio": "Asuna",
+  "file": "16001-ba9c8584a5ba.glb.gz",
+  "cutins": [
+   {
+    "name": "JP asuna_original_ex1_cutin",
+    "source": "asuna_original_ex1_cutin",
+    "duration": 3.3333333333333335,
+    "shot": {
+     "id": "16001",
+     "duration": 3.3333333333333335,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Asuna_Original_Exs",
+    "source": "Asuna_Original_Exs",
+    "duration": 2.633333444595337
+   }
+  ]
+ },
+ {
+  "id": "16002",
+  "zh": "琴里",
+  "ja": "コトリ",
+  "en": "Kotori",
+  "dev": "Kotori",
+  "studio": "Kotori",
+  "file": "16002-768512004136.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kotori_original_ex1_cutin",
+    "source": "kotori_original_ex1_cutin",
+    "duration": 3.2,
+    "shot": {
+     "id": "jp-16002-0",
+     "duration": 3.2,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kotori_Original_Exs",
+    "source": "Kotori_Original_Exs",
+    "duration": 6.366666793823242
+   },
+   {
+    "name": "JP Kotori_Original_Exs_02",
+    "source": "Kotori_Original_Exs_02",
+    "duration": 2.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "16003",
+  "zh": "铃美",
+  "ja": "スズミ",
+  "en": "Suzumi",
+  "dev": "Suzumi",
+  "studio": "Suzumi",
+  "file": "16003-dab53a63dbdd.glb.gz",
+  "cutins": [
+   {
+    "name": "JP suzumi_original_ex1_cutin",
+    "source": "suzumi_original_ex1_cutin",
+    "duration": 3.1333333333333333,
+    "shot": {
+     "id": "jp-16003-0",
+     "duration": 3.1333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Suzumi_Original_Exs",
+    "source": "Suzumi_Original_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "16004",
+  "zh": "菲娜",
+  "ja": "フィーナ",
+  "en": "Pina",
+  "dev": "Pina",
+  "studio": "Pina",
+  "file": "16004-b6150de104ed.glb.gz",
+  "cutins": [
+   {
+    "name": "JP pina_original_ex1_cutin",
+    "source": "pina_original_ex1_cutin",
+    "duration": 2.1,
+    "shot": {
+     "id": "jp-16004-0",
+     "duration": 2.1,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Pina_Original_Exs",
+    "source": "Pina_Original_Exs",
+    "duration": 5.066667079925537
+   }
+  ]
+ },
+ {
+  "id": "16005",
+  "zh": "鹤城（泳装）",
+  "ja": "ツルギ（水着）",
+  "en": "Tsurugi (Swimsuit)",
+  "dev": "CH0060",
+  "studio": "Tsurugi (Swimsuit)",
+  "file": "16005-81fe433e503e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0060_ex1_cutin",
+    "source": "ch0060_ex1_cutin",
+    "duration": 4.566666666666666,
+    "shot": {
+     "id": "16005",
+     "duration": 4.566666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0060_ex1_cutin_water_flow",
+    "source": "ch0060_ex1_cutin_water_flow",
+    "duration": 4.566666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0060_Exs",
+    "source": "CH0060_Exs",
+    "duration": 2.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "16006",
+  "zh": "泉（泳装）",
+  "ja": "イズミ（水着）",
+  "en": "Izumi (Swimsuit)",
+  "dev": "CH0062",
+  "studio": "Izumi (Swimsuit)",
+  "file": "16006-408f73d37a21.glb.gz",
+  "cutins": [
+   {
+    "name": "JP izumi_swimsuit_ex1_cutin",
+    "source": "izumi_swimsuit_ex1_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "16006",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Izumi_Swimsuit_Exs",
+    "source": "Izumi_Swimsuit_Exs",
+    "duration": 1.7000000476837158
+   }
+  ]
+ },
+ {
+  "id": "16007",
+  "zh": "巴",
+  "ja": "トモエ",
+  "en": "Tomoe",
+  "dev": "CH0120",
+  "studio": "Tomoe",
+  "file": "16007-f4c7f129307f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP tomoe_original_ex1_cutin",
+    "source": "tomoe_original_ex1_cutin",
+    "duration": 3.666666666666667,
+    "shot": {
+     "id": "jp-16007-0",
+     "duration": 3.666666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Tomoe_Original_Exs",
+    "source": "Tomoe_Original_Exs",
+    "duration": 7.3666672706604
+   }
+  ]
+ },
+ {
+  "id": "16008",
+  "zh": "吹雪",
+  "ja": "フブキ",
+  "en": "Fubuki",
+  "dev": "CH0141",
+  "studio": "Fubuki",
+  "file": "16008-cdf261b9b58c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0141_ex1_cutin",
+    "source": "ch0141_ex1_cutin",
+    "duration": 4.0,
+    "shot": {
+     "id": "jp-16008-0",
+     "duration": 4.0,
+     "fps": 120,
+     "near": 0.25999999046325684,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0141_Exs",
+    "source": "CH0141_Exs",
+    "duration": 6.600000381469727
+   }
+  ]
+ },
+ {
+  "id": "16009",
+  "zh": "满",
+  "ja": "ミチル",
+  "en": "Michiru",
+  "dev": "CH0113",
+  "studio": "Michiru",
+  "file": "16009-0c1a50f01e5f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0113_ex1_cutin",
+    "source": "ch0113_ex1_cutin",
+    "duration": 4.5,
+    "shot": {
+     "id": "16009",
+     "duration": 4.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0113_Exs",
+    "source": "CH0113_Exs",
+    "duration": 3.6666667461395264
+   }
+  ]
+ },
+ {
+  "id": "16010",
+  "zh": "响（应援团）",
+  "ja": "ヒビキ（応援団）",
+  "en": "Hibiki (Cheer Squad)",
+  "dev": "CH0181",
+  "studio": "Hibiki (Cheerleader)",
+  "file": "16010-a513264c63ce.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0181_ex1_cutin",
+    "source": "ch0181_ex1_cutin",
+    "duration": 5.6,
+    "shot": {
+     "id": "16010",
+     "duration": 5.6,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0181_Exs",
+    "source": "CH0181_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "16011",
+  "zh": "莲见（体操服）",
+  "ja": "ハスミ（体操服）",
+  "en": "Hasumi (Track)",
+  "dev": "CH0190",
+  "studio": "Hasumi (Sportswear)",
+  "file": "16011-1b0a9c3e1ab0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0190_ex1_cutin",
+    "source": "ch0190_ex1_cutin",
+    "duration": 6.0,
+    "shot": {
+     "id": "16011",
+     "duration": 6.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0190_Exs",
+    "source": "CH0190_Exs",
+    "duration": 5.500000476837158
+   }
+  ]
+ },
+ {
+  "id": "16012",
+  "zh": "纯子（新年）",
+  "ja": "ジュンコ（正月）",
+  "en": "Junko (New Year)",
+  "dev": "CH0192",
+  "studio": "Junko (New Year)",
+  "file": "16012-bf9ac925b5d1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0192_ex1_cutin",
+    "source": "ch0192_ex1_cutin",
+    "duration": 5.6,
+    "shot": {
+     "id": "16012",
+     "duration": 5.6,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0192_Exs",
+    "source": "CH0192_Exs",
+    "duration": 3.1666667461395264
+   }
+  ]
+ },
+ {
+  "id": "16013",
+  "zh": "小春（泳装）",
+  "ja": "コハル（水着）",
+  "en": "Koharu (Swimsuit)",
+  "dev": "CH0205",
+  "studio": "Koharu (Swimsuit)",
+  "file": "16013-05591f4908c9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0205_cutin",
+    "source": "ch0205_cutin",
+    "duration": 9.533333333333333,
+    "shot": {
+     "id": "16013",
+     "duration": 9.533333333333333,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0205_Exs",
+    "source": "CH0205_Exs",
+    "duration": 4.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "16014",
+  "zh": "伊吹",
+  "ja": "イブキ",
+  "en": "Ibuki",
+  "dev": "CH0077",
+  "studio": "Ibuki",
+  "file": "16014-f63cdeca2cb6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ibuki_original_cutin",
+    "source": "ibuki_original_cutin",
+    "duration": 9.1,
+    "shot": {
+     "id": "16014",
+     "duration": 9.1,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Ibuki_Original_Exs",
+    "source": "Ibuki_Original_Exs",
+    "duration": 4.833333492279053
+   },
+   {
+    "name": "JP Ibuki_Original_RidingEx01",
+    "source": "Ibuki_Original_RidingEx01",
+    "duration": 4.366666793823242
+   }
+  ]
+ },
+ {
+  "id": "16015",
+  "zh": "爱理（乐队）",
+  "ja": "アイリ（バンド）",
+  "en": "Airi (Band)",
+  "dev": "CH0251",
+  "studio": "Airi (Band)",
+  "file": "16015-da5f0f9b5978.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0251_ex1_cutin",
+    "source": "ch0251_ex1_cutin",
+    "duration": 9.166666666666666,
+    "shot": {
+     "id": "jp-16015-0",
+     "duration": 9.166666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0251_ex1_cutin_band_dummy_01",
+    "source": "ch0251_ex1_cutin_band_dummy_01",
+    "duration": 5.566666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0251_Exs",
+    "source": "CH0251_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "16016",
+  "zh": "美祢（偶像）",
+  "ja": "ミネ（アイドル）",
+  "en": "Mine (Pop Idol)",
+  "dev": "CH0275",
+  "studio": "Mine (Idol)",
+  "file": "16016-12d2bd7cb805.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0275_cutin",
+    "source": "ch0275_cutin",
+    "duration": 9.466666666666667,
+    "shot": {
+     "id": "jp-16016-0",
+     "duration": 9.466666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0275_Exs",
+    "source": "CH0275_Exs",
+    "duration": 3.7333333492279053
+   }
+  ]
+ },
+ {
+  "id": "16017",
+  "zh": "青叶",
+  "ja": "アオバ",
+  "en": "Aoba",
+  "dev": "CH0288",
+  "studio": "Aoba",
+  "file": "16017-3d588b7dfb55.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0288_ex1_cutin",
+    "source": "ch0288_ex1_cutin",
+    "duration": 9.933333333333335,
+    "shot": {
+     "id": "jp-16017-0",
+     "duration": 9.933333333333335,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0288_Exs",
+    "source": "CH0288_Exs",
+    "duration": 6.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "16018",
+  "zh": "兰舞",
+  "ja": "ラブ",
+  "en": "Rabu",
+  "dev": "CH0166",
+  "studio": "Rabu",
+  "file": "16018-bd49e9e105ff.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0166_ex1_cutin",
+    "source": "ch0166_ex1_cutin",
+    "duration": 6.666666666666667,
+    "shot": {
+     "id": "jp-16018-0",
+     "duration": 6.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0166_ex2_cutin",
+    "source": "ch0166_ex2_cutin",
+    "duration": 6.666666666666667,
+    "shot": {
+     "id": "jp-16018-1",
+     "duration": 6.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0166_Exs",
+    "source": "CH0166_Exs",
+    "duration": 3.133333444595337
+   },
+   {
+    "name": "JP CH0166_Exs2",
+    "source": "CH0166_Exs2",
+    "duration": 2.4666666984558105
+   }
+  ]
+ },
+ {
+  "id": "16019",
+  "zh": "时（武装）",
+  "ja": "トキ（臨戦）",
+  "en": "Toki (Armed)",
+  "dev": "CH0333",
+  "studio": "Toki (Battle)",
+  "file": "16019-17296ecc17c3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0333_cutin",
+    "source": "ch0333_cutin",
+    "duration": 8.666666666666666,
+    "shot": {
+     "id": "jp-16019-0",
+     "duration": 8.666666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 10000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0333_Exs",
+    "source": "CH0333_Exs",
+    "duration": 5.433333396911621
+   }
+  ]
+ },
+ {
+  "id": "16020",
+  "zh": "御伽",
+  "ja": "オトギ",
+  "en": "Otogi",
+  "dev": "CH0174",
+  "studio": "Otogi",
+  "file": "16020-511daefac463.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0174_ex1_cutin",
+    "source": "ch0174_ex1_cutin",
+    "duration": 9.966666666666665,
+    "shot": {
+     "id": "jp-16020-0",
+     "duration": 9.966666666666665,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 120.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0174_Exs",
+    "source": "CH0174_Exs",
+    "duration": 5.700000286102295
+   }
+  ]
+ },
+ {
+  "id": "20000",
+  "zh": "响",
+  "ja": "ヒビキ",
+  "en": "Hibiki",
+  "dev": "Hibiki",
+  "studio": "Hibiki",
+  "file": "20000-f50378564288.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hibiki_original_ex1_cutin",
+    "source": "hibiki_original_ex1_cutin",
+    "duration": 4.166666666666667,
+    "shot": {
+     "id": "jp-20000-0",
+     "duration": 4.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hibiki_Original_Exs",
+    "source": "Hibiki_Original_Exs",
+    "duration": 4.0
+   }
+  ]
+ },
+ {
+  "id": "20001",
+  "zh": "花凛",
+  "ja": "カリン",
+  "en": "Karin",
+  "dev": "Karin",
+  "studio": "Karin",
+  "file": "20001-355d1dfcba75.glb.gz",
+  "cutins": [
+   {
+    "name": "JP karin_original_ex1_cutin",
+    "source": "karin_original_ex1_cutin",
+    "duration": 2.8,
+    "shot": {
+     "id": "jp-20001-0",
+     "duration": 2.8,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Karin_Original_Exs",
+    "source": "Karin_Original_Exs",
+    "duration": 3.000000238418579
+   }
+  ]
+ },
+ {
+  "id": "20002",
+  "zh": "纱绫",
+  "ja": "サヤ",
+  "en": "Saya",
+  "dev": "Saya",
+  "studio": "Saya",
+  "file": "20002-c8c15452468c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP saya_original_ex1_cutin",
+    "source": "saya_original_ex1_cutin",
+    "duration": 4.133333333333334,
+    "shot": {
+     "id": "jp-20002-0",
+     "duration": 4.133333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Saya_Original_Exs",
+    "source": "Saya_Original_Exs",
+    "duration": 3.500000238418579
+   }
+  ]
+ },
+ {
+  "id": "20003",
+  "zh": "真白",
+  "ja": "マシロ",
+  "en": "Mashiro",
+  "dev": "Mashiro",
+  "studio": "Mashiro",
+  "file": "20003-85d28048a39f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP mashiro_original_ex1_cutin",
+    "source": "mashiro_original_ex1_cutin",
+    "duration": 3.6666666666666665,
+    "shot": {
+     "id": "20003",
+     "duration": 3.6666666666666665,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20004",
+  "zh": "真白（泳装）",
+  "ja": "マシロ（水着）",
+  "en": "Mashiro (Swimsuit)",
+  "dev": "CH0061",
+  "studio": "Mashiro (Swimsuit)",
+  "file": "20004-81bc6ea6a4e4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0061_ex01_cutin",
+    "source": "ch0061_ex01_cutin",
+    "duration": 4.833333333333333,
+    "shot": {
+     "id": "20004",
+     "duration": 4.833333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20005",
+  "zh": "日富美（泳装）",
+  "ja": "ヒフミ（水着）",
+  "en": "Hifumi (Swimsuit)",
+  "dev": "CH0058",
+  "studio": "Hifumi (Swimsuit)",
+  "file": "20005-b3d1426b0c8b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ex_ch0058_ex1_cutin",
+    "source": "ex_ch0058_ex1_cutin",
+    "duration": 4.566666666666666,
+    "shot": {
+     "id": "20005",
+     "duration": 4.566666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20006",
+  "zh": "纱绫（便服）",
+  "ja": "サヤ（私服）",
+  "en": "Saya (Casual)",
+  "dev": "CH0133",
+  "studio": "Saya (Casual)",
+  "file": "20006-1fd14f67a73a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP saya_casual_ex1_cutin",
+    "source": "saya_casual_ex1_cutin",
+    "duration": 4.1,
+    "shot": {
+     "id": "20006",
+     "duration": 4.1,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Saya_Casual_Exs",
+    "source": "Saya_Casual_Exs",
+    "duration": 2.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "20007",
+  "zh": "初音未来",
+  "ja": "初音ミク",
+  "en": "Hatsune Miku",
+  "dev": "CH9999",
+  "studio": "Hatsune Miku",
+  "file": "20007-1b954f635abd.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch9999_ex1_cutin",
+    "source": "ch9999_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "jp-20007-0",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH9999_Exs",
+    "source": "CH9999_Exs",
+    "duration": 26.30000114440918
+   }
+  ]
+ },
+ {
+  "id": "20008",
+  "zh": "亚子",
+  "ja": "アコ",
+  "en": "Ako",
+  "dev": "CH0083",
+  "studio": "Ako",
+  "file": "20008-b91dc5ad2337.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ako_original_ex1_cutin",
+    "source": "ako_original_ex1_cutin",
+    "duration": 3.3333333333333335,
+    "shot": {
+     "id": "20008",
+     "duration": 3.3333333333333335,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Ako_Original_Exs",
+    "source": "Ako_Original_Exs",
+    "duration": 2.8333334922790527
+   }
+  ]
+ },
+ {
+  "id": "20009",
+  "zh": "切里诺（温泉）",
+  "ja": "チェリノ（温泉）",
+  "en": "Cherino (Hot Spring)",
+  "dev": "CH0164",
+  "studio": "Cherino (Hot Spring)",
+  "file": "20009-4d2904e2b1e5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0164_ex1_cutin",
+    "source": "ch0164_ex1_cutin",
+    "duration": 4.333333333333334,
+    "shot": {
+     "id": "jp-20009-0",
+     "duration": 4.333333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20010",
+  "zh": "和香（温泉）",
+  "ja": "ノドカ（温泉）",
+  "en": "Nodoka (Hot Spring)",
+  "dev": "CH0165",
+  "studio": "Nodoka (Hot Spring)",
+  "file": "20010-1450d94b35ea.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0165_ex1_cutin",
+    "source": "ch0165_ex1_cutin",
+    "duration": 4.033333333333333,
+    "shot": {
+     "id": "jp-20010-0",
+     "duration": 4.033333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20011",
+  "zh": "芹香（新年）",
+  "ja": "セリカ（正月）",
+  "en": "Serika (New Year)",
+  "dev": "CH0090",
+  "studio": "Serika (New Year)",
+  "file": "20011-4c38c7db7e2e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP serika_newyear_ex1_cutin",
+    "source": "serika_newyear_ex1_cutin",
+    "duration": 4.333333333333333,
+    "shot": {
+     "id": "20011",
+     "duration": 4.333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Serika_Newyear_Exs",
+    "source": "Serika_Newyear_Exs",
+    "duration": 5.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "20012",
+  "zh": "濑名",
+  "ja": "セナ",
+  "en": "Sena",
+  "dev": "CH0081",
+  "studio": "Sena",
+  "file": "20012-92054e8108e6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0081_ex1_cutin",
+    "source": "ch0081_ex1_cutin",
+    "duration": 4.033333333333333,
+    "shot": {
+     "id": "20012",
+     "duration": 4.033333333333333,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20013",
+  "zh": "千寻",
+  "ja": "チヒロ",
+  "en": "Chihiro",
+  "dev": "CH0160",
+  "studio": "Chihiro",
+  "file": "20013-bb391f1c1a70.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0160_ex1_cutin",
+    "source": "ch0160_ex1_cutin",
+    "duration": 4.666666666666667,
+    "shot": {
+     "id": "jp-20013-0",
+     "duration": 4.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20014",
+  "zh": "咲",
+  "ja": "サキ",
+  "en": "Saki",
+  "dev": "CH0144",
+  "studio": "Saki",
+  "file": "20014-11e847791bec.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0144_ex1_cutin",
+    "source": "ch0144_ex1_cutin",
+    "duration": 4.666666666666667,
+    "shot": {
+     "id": "20014",
+     "duration": 4.666666666666667,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0144_Exs",
+    "source": "CH0144_Exs",
+    "duration": 7.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "20015",
+  "zh": "枫",
+  "ja": "カエデ",
+  "en": "Kaede",
+  "dev": "CH0116",
+  "studio": "Kaede",
+  "file": "20015-08ed5d43ed2f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kaede_original_ex1_cutin",
+    "source": "kaede_original_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "20015",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20016",
+  "zh": "伊吕波",
+  "ja": "イロハ",
+  "en": "Iroha",
+  "dev": "CH0156",
+  "studio": "Iroha",
+  "file": "20016-c2c5b2bf8aa0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0156_ex1_cutin",
+    "source": "ch0156_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "20016",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.05000000074505806,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20017",
+  "zh": "日和",
+  "ja": "ヒヨリ",
+  "en": "Hiyori",
+  "dev": "CH0106",
+  "studio": "Hiyori",
+  "file": "20017-010e49dd496a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hiyori_original_ex1_cutin",
+    "source": "hiyori_original_ex1_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "20017",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Hiyori_Original_Exs",
+    "source": "Hiyori_Original_Exs",
+    "duration": 7.566667079925537
+   }
+  ]
+ },
+ {
+  "id": "20018",
+  "zh": "萌绘",
+  "ja": "モエ",
+  "en": "Moe",
+  "dev": "CH0143",
+  "studio": "Moe",
+  "file": "20018-dbe805ada2eb.glb.gz",
+  "cutins": [
+   {
+    "name": "JP moe_ex1_cutin",
+    "source": "moe_ex1_cutin",
+    "duration": 4.933333333333334,
+    "shot": {
+     "id": "20018",
+     "duration": 4.933333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 46.599998474121094
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20019",
+  "zh": "茜（邦妮）",
+  "ja": "アカネ（バニーガール）",
+  "en": "Akane (Bunny)",
+  "dev": "CH0099",
+  "studio": "Akane (Bunny Girl)",
+  "file": "20019-072e3e979261.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0099_cutin",
+    "source": "ch0099_cutin",
+    "duration": 5.0,
+    "shot": {
+     "id": "jp-20019-0",
+     "duration": 5.0,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0099_Exs",
+    "source": "CH0099_Exs",
+    "duration": 5.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "20020",
+  "zh": "日鞠",
+  "ja": "ヒマリ",
+  "en": "Himari",
+  "dev": "CH0159",
+  "studio": "Himari",
+  "file": "20020-c1b2818b7bf6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0159_cutin",
+    "source": "ch0159_cutin",
+    "duration": 5.333333333333333,
+    "shot": {
+     "id": "jp-20020-0",
+     "duration": 5.333333333333333,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20021",
+  "zh": "花江（圣诞）",
+  "ja": "ハナエ（クリスマス）",
+  "en": "Hanae (Christmas)",
+  "dev": "CH0195",
+  "studio": "Hanae (Christmas)",
+  "file": "20021-1493516e3778.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0195_ex1_cutin",
+    "source": "ch0195_ex1_cutin",
+    "duration": 4.633333333333334,
+    "shot": {
+     "id": "20021",
+     "duration": 4.633333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0195_Exs",
+    "source": "CH0195_Exs",
+    "duration": 4.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "20022",
+  "zh": "风香（新年）",
+  "ja": "フウカ（正月）",
+  "en": "Fuuka (New Year)",
+  "dev": "CH0177",
+  "studio": "Fuuka (New Year)",
+  "file": "20022-7b2e23a57857.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0177_ex1_cutin",
+    "source": "ch0177_ex1_cutin",
+    "duration": 6.166666666666667,
+    "shot": {
+     "id": "20022",
+     "duration": 6.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0177_Exs",
+    "source": "CH0177_Exs",
+    "duration": 8.333333015441895
+   }
+  ]
+ },
+ {
+  "id": "20023",
+  "zh": "康娜",
+  "ja": "カンナ",
+  "en": "Kanna",
+  "dev": "CH0170",
+  "studio": "Kanna",
+  "file": "20023-f157867a2417.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0170_cutin",
+    "source": "ch0170_cutin",
+    "duration": 5.166666666666667,
+    "shot": {
+     "id": "20023",
+     "duration": 5.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0170_Exs",
+    "source": "CH0170_Exs",
+    "duration": 5.1666669845581055
+   }
+  ]
+ },
+ {
+  "id": "20024",
+  "zh": "渚",
+  "ja": "ナギサ",
+  "en": "Nagisa",
+  "dev": "CH0068",
+  "studio": "Nagisa",
+  "file": "20024-bd6ea85a7a12.glb.gz",
+  "cutins": [
+   {
+    "name": "JP nagisa_original_ex1_cutin",
+    "source": "nagisa_original_ex1_cutin",
+    "duration": 6.466666666666667,
+    "shot": {
+     "id": "jp-20024-0",
+     "duration": 6.466666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20025",
+  "zh": "春香（新年）",
+  "ja": "ハルカ（正月）",
+  "en": "Haruka (New Year)",
+  "dev": "CH0087",
+  "studio": "Haruka (New Year)",
+  "file": "20025-2f0ce3b6f64f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0087_ex1_cutin",
+    "source": "ch0087_ex1_cutin",
+    "duration": 6.266666666666667,
+    "shot": {
+     "id": "20025",
+     "duration": 6.266666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0087_Exs",
+    "source": "CH0087_Exs",
+    "duration": 6.40000057220459
+   }
+  ]
+ },
+ {
+  "id": "20026",
+  "zh": "实梨",
+  "ja": "ミノリ",
+  "en": "Minori",
+  "dev": "CH0214",
+  "studio": "Minori",
+  "file": "20026-a817508ea9aa.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0214_ex01_cutin",
+    "source": "ch0214_ex01_cutin",
+    "duration": 6.0,
+    "shot": {
+     "id": "20026",
+     "duration": 6.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   },
+   {
+    "name": "JP ch0214_ex01_cutin_cutinprop_flag",
+    "source": "ch0214_ex01_cutin_cutinprop_flag",
+    "duration": 6.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0214_Exs",
+    "source": "CH0214_Exs",
+    "duration": 4.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "20027",
+  "zh": "白子（泳装）",
+  "ja": "シロコ（水着）",
+  "en": "Shiroko (Swimsuit)",
+  "dev": "CH0188",
+  "studio": "Shiroko (Swimsuit)",
+  "file": "20027-4d8d1bfe48ad.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0188_ex1_cutin",
+    "source": "ch0188_ex1_cutin",
+    "duration": 9.899999999999999,
+    "shot": {
+     "id": "jp-20027-0",
+     "duration": 9.899999999999999,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0188_Exs",
+    "source": "CH0188_Exs",
+    "duration": 4.900000095367432
+   }
+  ]
+ },
+ {
+  "id": "20028",
+  "zh": "日向（泳装）",
+  "ja": "ヒナタ（水着）",
+  "en": "Hinata (Swimsuit)",
+  "dev": "CH0210",
+  "studio": "Hinata (Swimsuit)",
+  "file": "20028-9c7b81280b67.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0210_ex01_cutin",
+    "source": "ch0210_ex01_cutin",
+    "duration": 7.9,
+    "shot": {
+     "id": "jp-20028-0",
+     "duration": 7.9,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0210_Exs",
+    "source": "CH0210_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "20029",
+  "zh": "三森（泳装）",
+  "ja": "ミモリ（水着）",
+  "en": "Mimori (Swimsuit)",
+  "dev": "CH0183",
+  "studio": "Mimori (Swimsuit)",
+  "file": "20029-0db7637ae59a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0183_ex01_cutin",
+    "source": "ch0183_ex01_cutin",
+    "duration": 8.6,
+    "shot": {
+     "id": "jp-20029-0",
+     "duration": 8.6,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20030",
+  "zh": "晴奈（体操服）",
+  "ja": "ハルナ（体操服）",
+  "en": "Haruna (Track)",
+  "dev": "CH0193",
+  "studio": "Haruna (Sportswear)",
+  "file": "20030-28013507c1d1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0193_cutin",
+    "source": "ch0193_cutin",
+    "duration": 9.666666666666666,
+    "shot": {
+     "id": "jp-20030-0",
+     "duration": 9.666666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 90.0
+    }
+   },
+   {
+    "name": "JP ch0193_cutin_prop_edit",
+    "source": "ch0193_cutin_prop_edit",
+    "duration": 9.666666666666666
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20031",
+  "zh": "时雨（温泉）",
+  "ja": "シグレ（温泉）",
+  "en": "Shigure (Hot Spring)",
+  "dev": "CH0123",
+  "studio": "Shigure (Hot Spring)",
+  "file": "20031-610f91b2482a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0123_ex01_cutin",
+    "source": "ch0123_ex01_cutin",
+    "duration": 7.666666666666667,
+    "shot": {
+     "id": "20031",
+     "duration": 7.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0123_Exs",
+    "source": "CH0123_Exs",
+    "duration": 30.666667938232422
+   }
+  ]
+ },
+ {
+  "id": "20032",
+  "zh": "艾米（泳装）",
+  "ja": "エイミ（水着）",
+  "en": "Eimi (Swimsuit)",
+  "dev": "CH0219",
+  "studio": "Eimi (Swimsuit)",
+  "file": "20032-87911b3daf65.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0219_ex01_cutin",
+    "source": "ch0219_ex01_cutin",
+    "duration": 7.5,
+    "shot": {
+     "id": "jp-20032-0",
+     "duration": 7.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20033",
+  "zh": "真琴",
+  "ja": "マコト",
+  "en": "Makoto",
+  "dev": "CH0079",
+  "studio": "Makoto",
+  "file": "20033-7eeaa8715d64.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0079_ex1_cutin",
+    "source": "ch0079_ex1_cutin",
+    "duration": 10.333333333333334,
+    "shot": {
+     "id": "jp-20033-0",
+     "duration": 10.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0079_ex1_cutin_mesh",
+    "source": "ch0079_ex1_cutin_mesh",
+    "duration": 10.333333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0079_Exs",
+    "source": "CH0079_Exs",
+    "duration": 8.833333969116211
+   }
+  ]
+ },
+ {
+  "id": "20034",
+  "zh": "明里（新年）",
+  "ja": "アカリ（正月）",
+  "en": "Akari (New Year)",
+  "dev": "CH0196",
+  "studio": "Akari (New Year)",
+  "file": "20034-1e0ed2684a25.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0196_ex1_cutin",
+    "source": "ch0196_ex1_cutin",
+    "duration": 6.0,
+    "shot": {
+     "id": "20034",
+     "duration": 6.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20035",
+  "zh": "椿（导游）",
+  "ja": "ツバキ（ガイド）",
+  "en": "Tsubaki (Guide)",
+  "dev": "CH0255",
+  "studio": "Tsubaki (Guide)",
+  "file": "20035-e823a0a503c9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0255_ex1_cutin",
+    "source": "ch0255_ex1_cutin",
+    "duration": 11.511382113821139,
+    "shot": {
+     "id": "jp-20035-0",
+     "duration": 11.511382113821139,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0255_ex1_cutin_extra",
+    "source": "ch0255_ex1_cutin_extra",
+    "duration": 11.511382113821139
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0255_Exs",
+    "source": "CH0255_Exs",
+    "duration": 7.5
+   }
+  ]
+ },
+ {
+  "id": "20036",
+  "zh": "芹香（泳装）",
+  "ja": "セリカ（水着）",
+  "en": "Serika (Swimsuit)",
+  "dev": "CH0189",
+  "studio": "Serika (Swimsuit)",
+  "file": "20036-e1b5617ab5a0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0189_ex1_cutin",
+    "source": "ch0189_ex1_cutin",
+    "duration": 9.066666666666666,
+    "shot": {
+     "id": "20036",
+     "duration": 9.066666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 250.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0189_Exs",
+    "source": "CH0189_Exs",
+    "duration": 6.166666507720947
+   }
+  ]
+ },
+ {
+  "id": "20037",
+  "zh": "吹雪（泳装）",
+  "ja": "フブキ（水着）",
+  "en": "Fubuki (Swimsuit)",
+  "dev": "CH0261",
+  "studio": "Fubuki (Swimsuit)",
+  "file": "20037-5378188664b2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0261_cutin",
+    "source": "ch0261_cutin",
+    "duration": 7.833333333333333,
+    "shot": {
+     "id": "jp-20037-0",
+     "duration": 7.833333333333333,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0261_Exs",
+    "source": "CH0261_Exs",
+    "duration": 4.766666889190674
+   }
+  ]
+ },
+ {
+  "id": "20038",
+  "zh": "巴（旗袍）",
+  "ja": "トモエ（チーパオ）",
+  "en": "Tomoe (Qipao)",
+  "dev": "CH0271",
+  "studio": "Tomoe (Qipao)",
+  "file": "20038-59dd604b7fd1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0271_cutin",
+    "source": "ch0271_cutin",
+    "duration": 9.0,
+    "shot": {
+     "id": "jp-20038-0",
+     "duration": 9.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20039",
+  "zh": "妃咲",
+  "ja": "キサキ",
+  "en": "Kisaki",
+  "dev": "CH0139",
+  "studio": "Kisaki",
+  "file": "20039-66e18420bcbc.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0139_cutin",
+    "source": "ch0139_cutin",
+    "duration": 10.333333333333334,
+    "shot": {
+     "id": "jp-20039-0",
+     "duration": 10.333333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0139_Exs01",
+    "source": "CH0139_Exs01",
+    "duration": 5.833333492279053
+   }
+  ]
+ },
+ {
+  "id": "20040",
+  "zh": "皋月",
+  "ja": "サツキ",
+  "en": "Satsuki",
+  "dev": "CH0080",
+  "studio": "Satsuki",
+  "file": "20040-c74db021e26d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0080_ex1_cutin",
+    "source": "ch0080_ex1_cutin",
+    "duration": 10.2,
+    "shot": {
+     "id": "jp-20040-0",
+     "duration": 10.2,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0080_Exs",
+    "source": "CH0080_Exs",
+    "duration": 7.400000095367432
+   }
+  ]
+ },
+ {
+  "id": "20041",
+  "zh": "莉音",
+  "ja": "リオ",
+  "en": "Rio",
+  "dev": "CH0158",
+  "studio": "Rio",
+  "file": "20041-c5d68f012c6b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0158_ex1_cutin",
+    "source": "ch0158_ex1_cutin",
+    "duration": 10.3,
+    "shot": {
+     "id": "jp-20041-0",
+     "duration": 10.3,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0158_Exs",
+    "source": "CH0158_Exs",
+    "duration": 6.600000381469727
+   }
+  ]
+ },
+ {
+  "id": "20042",
+  "zh": "真纪（露营）",
+  "ja": "マキ（キャンプ）",
+  "en": "Maki (Camp)",
+  "dev": "CH0235",
+  "studio": "Maki (Camping)",
+  "file": "20042-4f75fa84c268.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0235_cutin",
+    "source": "ch0235_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-20042-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0235_Exs",
+    "source": "CH0235_Exs",
+    "duration": 5.000000476837158
+   }
+  ]
+ },
+ {
+  "id": "20043",
+  "zh": "泉（正月）",
+  "ja": "イズミ（正月）",
+  "en": "Izumi (New Year)",
+  "dev": "CH0197",
+  "studio": "Izumi (New Year)",
+  "file": "20043-f5db5f86adae.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0197_cutin",
+    "source": "ch0197_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-20043-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20044",
+  "zh": "堇（打工）",
+  "ja": "スミレ（アルバイト）",
+  "en": "Sumire (Part-Timer)",
+  "dev": "CH0287",
+  "studio": "Sumire (Part-Timer)",
+  "file": "20044-060161e241d1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0287_ex01_cutin",
+    "source": "ch0287_ex01_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-20044-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   },
+   {
+    "name": "JP ch0287_ex01_cutin_extra",
+    "source": "ch0287_ex01_cutin_extra",
+    "duration": 3.0
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0287_Exs",
+    "source": "CH0287_Exs",
+    "duration": 5.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "20045",
+  "zh": "菲娜（导游）",
+  "ja": "フィーナ（ガイド）",
+  "en": "Pina (Guide)",
+  "dev": "CH0257",
+  "studio": "Pina (Guide)",
+  "file": "20045-47b12ea02a2d.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0257_ex01_cutin",
+    "source": "ch0257_ex01_cutin",
+    "duration": 9.666666666666668,
+    "shot": {
+     "id": "jp-20045-0",
+     "duration": 9.666666666666668,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   },
+   {
+    "name": "JP ch0257_ex01_cutin_extra",
+    "source": "ch0257_ex01_cutin_extra",
+    "duration": 9.666666666666666
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0257_Exs",
+    "source": "CH0257_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "20046",
+  "zh": "尼娅",
+  "ja": "ニヤ",
+  "en": "Niya",
+  "dev": "CH0109",
+  "studio": "Niya",
+  "file": "20046-0614ef08d315.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0109_ex1_cutin",
+    "source": "ch0109_ex1_cutin",
+    "duration": 9.6,
+    "shot": {
+     "id": "jp-20046-0",
+     "duration": 9.6,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0109_Exs",
+    "source": "CH0109_Exs",
+    "duration": 7.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "20047",
+  "zh": "桔梗（泳装）",
+  "ja": "キキョウ（水着）",
+  "en": "Kikyou (Swimsuit)",
+  "dev": "CH0300",
+  "studio": "Kikyou (Swimsuit)",
+  "file": "20047-87286221ec36.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0300_ex1_cutin",
+    "source": "ch0300_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-20047-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20048",
+  "zh": "渚（泳装）",
+  "ja": "ナギサ（水着）",
+  "en": "Nagisa (Swimsuit)",
+  "dev": "CH0293",
+  "studio": "Nagisa (Swimsuit)",
+  "file": "20048-e0a70385a06a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0293_ex1_cutin",
+    "source": "ch0293_ex1_cutin",
+    "duration": 11.266666666666666,
+    "shot": {
+     "id": "jp-20048-0",
+     "duration": 11.266666666666666,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0293_Exs",
+    "source": "CH0293_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "20049",
+  "zh": "美咲（泳装）",
+  "ja": "ミサキ（水着）",
+  "en": "Misaki (Swimsuit)",
+  "dev": "CH0268",
+  "studio": "Misaki (Swimsuit)",
+  "file": "20049-e45f041a89e4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0268_ex1_cutin",
+    "source": "ch0268_ex1_cutin",
+    "duration": 9.733333333333333,
+    "shot": {
+     "id": "jp-20049-0",
+     "duration": 9.733333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0268_Exs",
+    "source": "CH0268_Exs",
+    "duration": 6.833333492279053
+   }
+  ]
+ },
+ {
+  "id": "20050",
+  "zh": "律",
+  "ja": "リツ",
+  "en": "Ritsu",
+  "dev": "CH0319",
+  "studio": "Ritsu",
+  "file": "20050-3cff00586ae3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0319_ex1_cutin",
+    "source": "ch0319_ex1_cutin",
+    "duration": 8.466666666666667,
+    "shot": {
+     "id": "jp-20050-0",
+     "duration": 8.466666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 5.679887771606445
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0319_Exs",
+    "source": "CH0319_Exs",
+    "duration": 8.366666793823242
+   }
+  ]
+ },
+ {
+  "id": "20051",
+  "zh": "玲纱（魔法）",
+  "ja": "レイサ（マジカル）",
+  "en": "Reisa (Magical)",
+  "dev": "CH0326",
+  "studio": "Reisa (Magical)",
+  "file": "20051-2ba7583fd8d5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0326_ex1_cutin",
+    "source": "ch0326_ex1_cutin",
+    "duration": 8.666666666666668,
+    "shot": {
+     "id": "jp-20051-0",
+     "duration": 8.666666666666668,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20052",
+  "zh": "八云",
+  "ja": "ヤクモ",
+  "en": "Yakumo",
+  "dev": "CH0228",
+  "studio": "Yakumo",
+  "file": "20052-d45af790571b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0228_ex1_cutin",
+    "source": "ch0228_ex1_cutin",
+    "duration": 8.9,
+    "shot": {
+     "id": "jp-20052-0",
+     "duration": 8.9,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0228_Exs",
+    "source": "CH0228_Exs",
+    "duration": 13.833333969116211
+   }
+  ]
+ },
+ {
+  "id": "20053",
+  "zh": "满（礼服）",
+  "ja": "ミチル（ドレス）",
+  "en": "Michiru (Dress)",
+  "dev": "CH0296",
+  "studio": "Michiru (Dress)",
+  "file": "20053-f7430582f069.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0296_cutin_01",
+    "source": "ch0296_cutin_01",
+    "duration": 9.133333333333333,
+    "shot": {
+     "id": "jp-20053-0",
+     "duration": 9.133333333333333,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 40.0,
+     "stride": 10
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0296_Exs",
+    "source": "CH0296_Exs",
+    "duration": 4.400000095367432
+   }
+  ]
+ },
+ {
+  "id": "20054",
+  "zh": "日鞠（武装）",
+  "ja": "ヒマリ（臨戦）",
+  "en": "Himari (Armed)",
+  "dev": "CH0332",
+  "studio": "Himari (Battle)",
+  "file": "20054-0d29b434b0bc.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0332_cutin",
+    "source": "ch0332_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "jp-20054-0",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20055",
+  "zh": "柚子（武装）",
+  "ja": "ユズ（臨戦）",
+  "en": "Yuzu (Armed)",
+  "dev": "CH0336",
+  "studio": "Yuzu (Battle)",
+  "file": "20055-98afb7f940a4.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0336_ex01_cutin",
+    "source": "ch0336_ex01_cutin",
+    "duration": 8.633333333333333,
+    "shot": {
+     "id": "jp-20055-0",
+     "duration": 8.633333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0336_Exs01",
+    "source": "CH0336_Exs01",
+    "duration": 4.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "20056",
+  "zh": "小雪（睡衣）",
+  "ja": "コユキ（パジャマ）",
+  "en": "Koyuki (Pajamas)",
+  "dev": "CH0310",
+  "studio": "Koyuki (Pajama)",
+  "file": "20056-33467dda499e.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0310_ex1_cutin",
+    "source": "ch0310_ex1_cutin",
+    "duration": 10.000000000000005,
+    "shot": {
+     "id": "jp-20056-0",
+     "duration": 10.000000000000005,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0310_Exs",
+    "source": "CH0310_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "20057",
+  "zh": "茜（制服）",
+  "ja": "アカネ（制服）",
+  "en": "Akane (School)",
+  "dev": "CH0307",
+  "studio": "Akane (School Uniform)",
+  "file": "20057-ae6b8f4c57c8.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0307_ex1_cutin",
+    "source": "ch0307_ex1_cutin",
+    "duration": 10.0,
+    "shot": {
+     "id": "20057",
+     "duration": 10.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20058",
+  "zh": "绘梨香",
+  "ja": "エリカ",
+  "en": "Erika",
+  "dev": "CH0076",
+  "studio": "Erika",
+  "file": "20058-16b29f5826e9.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0076_ex1_cutin",
+    "source": "ch0076_ex1_cutin",
+    "duration": 9.5,
+    "shot": {
+     "id": "jp-20058-0",
+     "duration": 9.5,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20059",
+  "zh": "睦月（礼服）",
+  "ja": "ムツキ（ドレス）",
+  "en": "Mutsuki (Dress)",
+  "dev": "CH0246",
+  "studio": "Mutsuki (Dress)",
+  "file": "20059-51f1575dcd22.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0246_ex01_cutin",
+    "source": "ch0246_ex01_cutin",
+    "duration": 6.533333333333333,
+    "shot": {
+     "id": "jp-20059-0",
+     "duration": 6.533333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20060",
+  "zh": "伊吹（泳装）",
+  "ja": "イブキ（水着）",
+  "en": "Ibuki (Swimsuit)",
+  "dev": "CH0347",
+  "studio": "Ibuki (Swimsuit)",
+  "file": "20060-2ea8b20573b6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0347_ex02_cutin",
+    "source": "ch0347_ex02_cutin",
+    "duration": 9.904450869436065,
+    "shot": {
+     "id": "jp-20060-0",
+     "duration": 9.904450869436065,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0
+    }
+   },
+   {
+    "name": "JP ch0347_ex03_cutin",
+    "source": "ch0347_ex03_cutin",
+    "duration": 12.0,
+    "shot": {
+     "id": "jp-20060-1",
+     "duration": 12.0,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 200.0,
+     "stride": 10
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0347_Exs02",
+    "source": "CH0347_Exs02",
+    "duration": 6.000000476837158
+   },
+   {
+    "name": "JP CH0347_Exs03",
+    "source": "CH0347_Exs03",
+    "duration": 6.6666669845581055
+   }
+  ]
+ },
+ {
+  "id": "20061",
+  "zh": "霞（泳装）",
+  "ja": "カスミ（水着）",
+  "en": "Kasumi (Swimsuit)",
+  "dev": "CH0328",
+  "studio": "Kasumi (Swimsuit)",
+  "file": "20061-fcf3be950dd2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0328_ex1_cutin",
+    "source": "ch0328_ex1_cutin",
+    "duration": 8.733333333333334,
+    "shot": {
+     "id": "jp-20061-0",
+     "duration": 8.733333333333334,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 500.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20062",
+  "zh": "艾莉娜",
+  "ja": "エリナ",
+  "en": "Erina",
+  "dev": "CH0321",
+  "studio": "Erina",
+  "file": "20062-ff61c372da1b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0321_ex1_cutin",
+    "source": "ch0321_ex1_cutin",
+    "duration": 9.899999999999999,
+    "shot": {
+     "id": "jp-20062-0",
+     "duration": 9.899999999999999,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20063",
+  "zh": "アズサ（レーシング）",
+  "ja": "アズサ（レーシング）",
+  "en": "Azusa (Racing)",
+  "dev": "CH0380",
+  "studio": "Azusa (Racing)",
+  "file": "20063-6bcbc1852de2.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0380_ex1_cutin",
+    "source": "ch0380_ex1_cutin",
+    "duration": 5.966666666666667,
+    "shot": {
+     "id": "jp-20063-0",
+     "duration": 5.966666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 800.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "20064",
+  "zh": "ウララ",
+  "ja": "ウララ",
+  "en": "Urara",
+  "dev": "CH0340",
+  "studio": "Urara",
+  "file": "20064-a0b8f39c1eb0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0340_ex01_cutin",
+    "source": "ch0340_ex01_cutin",
+    "duration": 9.7,
+    "shot": {
+     "id": "jp-20064-0",
+     "duration": 9.7,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23000",
+  "zh": "爱理",
+  "ja": "アイリ",
+  "en": "Airi",
+  "dev": "Airi",
+  "studio": "Airi",
+  "file": "23000-8fba14528e9f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP airi_original_ex1_cutin",
+    "source": "airi_original_ex1_cutin",
+    "duration": 3.4,
+    "shot": {
+     "id": "jp-23000-0",
+     "duration": 3.4,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Airi_Original_Exs",
+    "source": "Airi_Original_Exs",
+    "duration": 3.4000000953674316
+   }
+  ]
+ },
+ {
+  "id": "23001",
+  "zh": "风香",
+  "ja": "フウカ",
+  "en": "Fuuka",
+  "dev": "Fuuka",
+  "studio": "Fuuka",
+  "file": "23001-10addab3bf1a.glb.gz",
+  "cutins": [
+   {
+    "name": "JP fuuka_original_ex1_cutin",
+    "source": "fuuka_original_ex1_cutin",
+    "duration": 3.666666666666667,
+    "shot": {
+     "id": "jp-23001-0",
+     "duration": 3.666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Fuuka_Original_Exs",
+    "source": "Fuuka_Original_Exs",
+    "duration": 3.3333334922790527
+   }
+  ]
+ },
+ {
+  "id": "23002",
+  "zh": "花江",
+  "ja": "ハナエ",
+  "en": "Hanae",
+  "dev": "Hanae",
+  "studio": "Hanae",
+  "file": "23002-c38513d22d0f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hanae_original_ex1_cutin",
+    "source": "hanae_original_ex1_cutin",
+    "duration": 3.1333333333333333,
+    "shot": {
+     "id": "23002",
+     "duration": 3.1333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23003",
+  "zh": "晴",
+  "ja": "ハレ",
+  "en": "Hare",
+  "dev": "Hare",
+  "studio": "Hare",
+  "file": "23003-86b83d7394a5.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hare_original_ex1_cutin",
+    "source": "hare_original_ex1_cutin",
+    "duration": 3.0,
+    "shot": {
+     "id": "23003",
+     "duration": 3.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23004",
+  "zh": "歌原",
+  "ja": "ウタハ",
+  "en": "Utaha",
+  "dev": "Utaha",
+  "studio": "Utaha",
+  "file": "23004-b52a384cf106.glb.gz",
+  "cutins": [
+   {
+    "name": "JP utaha_original_ex1_cutin",
+    "source": "utaha_original_ex1_cutin",
+    "duration": 3.7,
+    "shot": {
+     "id": "23004",
+     "duration": 3.7,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23005",
+  "zh": "绫音",
+  "ja": "アヤネ",
+  "en": "Ayane",
+  "dev": "Ayane",
+  "studio": "Ayane",
+  "file": "23005-955b9a633d8c.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ayane_original_ex1_cutin",
+    "source": "ayane_original_ex1_cutin",
+    "duration": 4.066666666666666,
+    "shot": {
+     "id": "23005",
+     "duration": 4.066666666666666,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23006",
+  "zh": "静子",
+  "ja": "シズコ",
+  "en": "Shizuko",
+  "dev": "Shizuko",
+  "studio": "Shizuko",
+  "file": "23006-5c14d73e5fad.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shizuko_original_ex1_cutin",
+    "source": "shizuko_original_ex1_cutin",
+    "duration": 4.066666666666666,
+    "shot": {
+     "id": "23006",
+     "duration": 4.066666666666666,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23007",
+  "zh": "花子",
+  "ja": "ハナコ",
+  "en": "Hanako",
+  "dev": "CH0055",
+  "studio": "Hanako",
+  "file": "23007-5d519b1919da.glb.gz",
+  "cutins": [
+   {
+    "name": "JP hanako_original_ex1_cutin",
+    "source": "hanako_original_ex1_cutin",
+    "duration": 4.166666666666667,
+    "shot": {
+     "id": "23007",
+     "duration": 4.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "23008",
+  "zh": "玛丽",
+  "ja": "マリー",
+  "en": "Mari",
+  "dev": "CH0072",
+  "studio": "Mari",
+  "file": "23008-b8d5067d93da.glb.gz",
+  "cutins": [
+   {
+    "name": "JP mari_original_ex1_cutin",
+    "source": "mari_original_ex1_cutin",
+    "duration": 3.1,
+    "shot": {
+     "id": "23008",
+     "duration": 3.1,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26000",
+  "zh": "千夏",
+  "ja": "チナツ",
+  "en": "Chinatsu",
+  "dev": "Chinatsu",
+  "studio": "Chinatsu",
+  "file": "26000-89a1a8a17456.glb.gz",
+  "cutins": [
+   {
+    "name": "JP chinatsu_original_ex1_cutin",
+    "source": "chinatsu_original_ex1_cutin",
+    "duration": 2.9000000000000004,
+    "shot": {
+     "id": "jp-26000-0",
+     "duration": 2.9000000000000004,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Chinatsu_Original_Exs",
+    "source": "Chinatsu_Original_Exs",
+    "duration": 2.566666841506958
+   }
+  ]
+ },
+ {
+  "id": "26001",
+  "zh": "小玉",
+  "ja": "コタマ",
+  "en": "Kotama",
+  "dev": "Kotama",
+  "studio": "Kotama",
+  "file": "26001-72d999d24c2b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP kotama_original_ex1_cutin",
+    "source": "kotama_original_ex1_cutin",
+    "duration": 3.3666666666666667,
+    "shot": {
+     "id": "jp-26001-0",
+     "duration": 3.3666666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Kotama_Original_Exs",
+    "source": "Kotama_Original_Exs",
+    "duration": 5.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "26002",
+  "zh": "朱莉",
+  "ja": "ジュリ",
+  "en": "Juri",
+  "dev": "Juri",
+  "studio": "Juri",
+  "file": "26002-4288f298fb74.glb.gz",
+  "cutins": [
+   {
+    "name": "JP juri_original_ex1_cutin",
+    "source": "juri_original_ex1_cutin",
+    "duration": 3.1,
+    "shot": {
+     "id": "26002",
+     "duration": 3.1,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26003",
+  "zh": "芹娜",
+  "ja": "セリナ",
+  "en": "Serina",
+  "dev": "Serina",
+  "studio": "Serina",
+  "file": "26003-b9096fdce272.glb.gz",
+  "cutins": [
+   {
+    "name": "JP serina_original_ex1_cutin",
+    "source": "serina_original_ex1_cutin",
+    "duration": 2.6333333333333346,
+    "shot": {
+     "id": "jp-26003-0",
+     "duration": 2.6333333333333346,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP Serina_Original_Exs",
+    "source": "Serina_Original_Exs",
+    "duration": 3.3000001907348633
+   }
+  ]
+ },
+ {
+  "id": "26004",
+  "zh": "志美子",
+  "ja": "シミコ",
+  "en": "Shimiko",
+  "dev": "Shimiko",
+  "studio": "Shimiko",
+  "file": "26004-83c028f8edc1.glb.gz",
+  "cutins": [
+   {
+    "name": "JP shimiko_original_ex1_cutin",
+    "source": "shimiko_original_ex1_cutin",
+    "duration": 3.0,
+    "shot": {
+     "id": "26004",
+     "duration": 3.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26005",
+  "zh": "好美",
+  "ja": "ヨシミ",
+  "en": "Yoshimi",
+  "dev": "Yoshimi",
+  "studio": "Yoshimi",
+  "file": "26005-9e9d0809b27f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP yoshimi_original_ex1_cutin",
+    "source": "yoshimi_original_ex1_cutin",
+    "duration": 3.5,
+    "shot": {
+     "id": "jp-26005-0",
+     "duration": 3.5,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26006",
+  "zh": "和香",
+  "ja": "ノドカ",
+  "en": "Nodoka",
+  "dev": "Nodoka",
+  "studio": "Nodoka",
+  "file": "26006-7a91fc87e666.glb.gz",
+  "cutins": [
+   {
+    "name": "JP nodoka_original_ex1_cutin",
+    "source": "nodoka_original_ex1_cutin",
+    "duration": 4.266666666666667,
+    "shot": {
+     "id": "jp-26006-0",
+     "duration": 4.266666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26007",
+  "zh": "绫音（泳装）",
+  "ja": "アヤネ（水着）",
+  "en": "Ayane (Swimsuit)",
+  "dev": "CH0176",
+  "studio": "Ayane (Swimsuit)",
+  "file": "26007-d2f2850391d6.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0176_ex1_cutin",
+    "source": "ch0176_ex1_cutin",
+    "duration": 4.166666666666667,
+    "shot": {
+     "id": "26007",
+     "duration": 4.166666666666667,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26008",
+  "zh": "静子（泳装）",
+  "ja": "シズコ（水着）",
+  "en": "Shizuko (Swimsuit)",
+  "dev": "CH0180",
+  "studio": "Shizuko (Swimsuit)",
+  "file": "26008-9b8a96993ad0.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0180_ex1_cutin",
+    "source": "ch0180_ex1_cutin",
+    "duration": 5.133333333333334,
+    "shot": {
+     "id": "26008",
+     "duration": 5.133333333333334,
+     "fps": 120,
+     "near": 0.30000001192092896,
+     "far": 1000.0
+    }
+   },
+   {
+    "name": "JP ch0180_ex1_cutin_bingsu",
+    "source": "ch0180_ex1_cutin_bingsu",
+    "duration": 5.133333333333334
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0180_Exs",
+    "source": "CH0180_Exs",
+    "duration": 2.6000001430511475
+   }
+  ]
+ },
+ {
+  "id": "26009",
+  "zh": "柚子（女仆）",
+  "ja": "ユズ（メイド）",
+  "en": "Yuzu (Maid)",
+  "dev": "CH0203",
+  "studio": "Yuzu (Maid)",
+  "file": "26009-ed709d44bdcd.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0203_ex01_cutin",
+    "source": "ch0203_ex01_cutin",
+    "duration": 6.2,
+    "shot": {
+     "id": "jp-26009-0",
+     "duration": 6.2,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0203_ex01_cutin_extra",
+    "source": "ch0203_ex01_cutin_extra",
+    "duration": 6.2
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0203_Exs",
+    "source": "CH0203_Exs",
+    "duration": 4.100000381469727
+   }
+  ]
+ },
+ {
+  "id": "26010",
+  "zh": "美游（泳装）",
+  "ja": "ミユ（水着）",
+  "en": "Miyu (Swimsuit)",
+  "dev": "CH0218",
+  "studio": "Miyu (Swimsuit)",
+  "file": "26010-ea8062d1263b.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0218_ex_cutin",
+    "source": "ch0218_ex_cutin",
+    "duration": 8.333333333333334,
+    "shot": {
+     "id": "26010",
+     "duration": 8.333333333333334,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 100.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0218_Exs",
+    "source": "CH0218_Exs",
+    "duration": 7.333333492279053
+   }
+  ]
+ },
+ {
+  "id": "26011",
+  "zh": "佐天泪子",
+  "ja": "佐天涙子",
+  "en": "Saten Ruiko",
+  "dev": "CH9996",
+  "studio": "Saten Ruiko",
+  "file": "26011-407d7c5e7150.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch9996_ex1_cutin",
+    "source": "ch9996_ex1_cutin",
+    "duration": 7.333333333333333,
+    "shot": {
+     "id": "jp-26011-0-2548cff869eb",
+     "duration": 7.333333333333333,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH9996_Exs",
+    "source": "CH9996_Exs",
+    "duration": 3.000000238418579
+   }
+  ]
+ },
+ {
+  "id": "26012",
+  "zh": "桐乃（泳装）",
+  "ja": "キリノ（水着）",
+  "en": "Kirino (Swimsuit)",
+  "dev": "CH0262",
+  "studio": "Kirino (Swimsuit)",
+  "file": "26012-f9b3dcfcd7df.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0262_ex01_cutin",
+    "source": "ch0262_ex01_cutin",
+    "duration": 10.000000000000002,
+    "shot": {
+     "id": "jp-26012-0",
+     "duration": 10.000000000000002,
+     "fps": 120,
+     "near": 0.10000000149011612,
+     "far": 60.0
+    }
+   }
+  ],
+  "battles": []
+ },
+ {
+  "id": "26013",
+  "zh": "亚津子（泳装）",
+  "ja": "アツコ（水着）",
+  "en": "Atsuko (Swimsuit)",
+  "dev": "CH0267",
+  "studio": "Atsuko (Swimsuit)",
+  "file": "26013-bd0f50c9d2c3.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0267_ex1_cutin",
+    "source": "ch0267_ex1_cutin",
+    "duration": 7.566666666666666,
+    "shot": {
+     "id": "jp-26013-0",
+     "duration": 7.566666666666666,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0267_Exs01",
+    "source": "CH0267_Exs01",
+    "duration": 4.600000381469727
+   },
+   {
+    "name": "JP CH0267_Exs02",
+    "source": "CH0267_Exs02",
+    "duration": 4.600000381469727
+   }
+  ]
+ },
+ {
+  "id": "26014",
+  "zh": "花凛（制服）",
+  "ja": "カリン（制服）",
+  "en": "Karin (School)",
+  "dev": "CH0282",
+  "studio": "Karin (School Uniform)",
+  "file": "26014-6caa51c4b896.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0282_ex1_cutin",
+    "source": "ch0282_ex1_cutin",
+    "duration": 9.0,
+    "shot": {
+     "id": "jp-26014-0",
+     "duration": 9.0,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 1000.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0282_Exs",
+    "source": "CH0282_Exs",
+    "duration": 7.233333587646484
+   }
+  ]
+ },
+ {
+  "id": "26015",
+  "zh": "一花（泳装）",
+  "ja": "イチカ（水着）",
+  "en": "Ichika (Swimsuit)",
+  "dev": "CH0292",
+  "studio": "Ichika (Swimsuit)",
+  "file": "26015-2325651cb65f.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0292_ex1_cutin",
+    "source": "ch0292_ex1_cutin",
+    "duration": 9.600000000000001,
+    "shot": {
+     "id": "jp-26015-0",
+     "duration": 9.600000000000001,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 300.0
+    }
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0292_Exs",
+    "source": "CH0292_Exs",
+    "duration": 10.000000953674316
+   }
+  ]
+ },
+ {
+  "id": "26016",
+  "zh": "千明（泳装）",
+  "ja": "チアキ（水着）",
+  "en": "Chiaki (Swimsuit)",
+  "dev": "CH0348",
+  "studio": "Chiaki (Swimsuit)",
+  "file": "26016-b458a1ab17bb.glb.gz",
+  "cutins": [
+   {
+    "name": "JP ch0348_ex1_cutin",
+    "source": "ch0348_ex1_cutin",
+    "duration": 9.766666666666667,
+    "shot": {
+     "id": "jp-26016-0",
+     "duration": 9.766666666666667,
+     "fps": 120,
+     "near": 0.09999999403953552,
+     "far": 40.0
+    }
+   },
+   {
+    "name": "JP ch0348_ex1_cutin_extra",
+    "source": "ch0348_ex1_cutin_extra",
+    "duration": 9.766666666666667
+   }
+  ],
+  "battles": [
+   {
+    "name": "JP CH0348_Exs",
+    "source": "CH0348_Exs",
+    "duration": 6.833333492279053
+   }
+  ]
+ },
+ {
+  "id": "26017",
+  "zh": "ラナ",
+  "ja": "ラナ",
+  "en": "Rana",
+  "dev": "CH0322",
+  "studio": "Rana",
+  "file": "26017-7dd5e5f25226.glb.gz",
+  "cutins": [
+   {
+    "name": "JP sm032201_ch0322_motion_cutin",
+    "source": "sm032201_ch0322_motion_cutin",
+    "duration": 7.900000000000001,
+    "shot": {
+     "id": "jp-26017-0",
+     "duration": 7.900000000000001,
+     "fps": 120,
+     "near": 0.009999999776482582,
+     "far": 50000.0
+    }
+   }
+  ],
+  "battles": []
+ }
+]

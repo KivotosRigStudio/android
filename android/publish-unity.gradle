@@ -1,0 +1,23 @@
+// Run with the Gradle distribution shipped with the exporting Unity Editor.
+gradle.beforeProject { p ->
+    if (p.path == ':unityLibrary') {
+        p.plugins.withId('com.android.library') {
+            p.pluginManager.apply('maven-publish')
+            p.android.publishing.singleVariant('release')
+            def unityRules = p.rootProject.file('proguard-unity.txt')
+            if (unityRules.isFile()) p.android.defaultConfig.consumerProguardFiles(unityRules)
+            p.publishing.repositories.maven {
+                name = 'studio'
+                url = p.rootProject.file('host-maven').toURI()
+            }
+            p.afterEvaluate {
+                p.publishing.publications.create('studioPlayer', MavenPublication) {
+                    groupId = 'io.github.kivotos.player'
+                    artifactId = 'unity-player'
+                    version = '0.5'
+                    from p.components.release
+                }
+            }
+        }
+    }
+}

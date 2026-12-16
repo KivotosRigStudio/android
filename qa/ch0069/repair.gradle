@@ -1,0 +1,24 @@
+gradle.beforeProject { p ->
+    if (p.path == ':app') p.pluginManager.withPlugin('com.android.application') {
+        p.androidComponents.finalizeDsl { dsl ->
+            assert dsl.defaultConfig.applicationId == 'io.github.kivotos.studio'
+            assert dsl.defaultConfig.versionName == '0.5'
+            // Isolated QA only. Never read the release signing key or reuse the installed package.
+            def home = new File(System.getenv('ANDROID_USER_HOME')).canonicalFile
+            def signing = dsl.signingConfigs.getByName('debug')
+            assert signing.storeFile.canonicalFile.toPath().startsWith(home.toPath())
+            dsl.buildTypes.getByName('release').signingConfig = signing
+            if (p.hasProperty('studioRc')) {
+                dsl.defaultConfig.versionCode = 6
+                dsl.defaultConfig.versionName = '0.5-rc.1'
+                dsl.defaultConfig.manifestPlaceholders['studioAppLabel'] = 'Kivotos Rig Studio RC'
+            } else {
+                dsl.defaultConfig.versionName = '0.5-Repair1216'
+                dsl.defaultConfig.manifestPlaceholders['studioAppLabel'] = 'Kivotos 验收 Repair1216'
+            }
+            dsl.defaultConfig.applicationId = 'io.github.kivotos.studio.repair1216.validation'
+            dsl.defaultConfig.manifestPlaceholders['studioUriScheme'] = 'kivotosrig-repair1216'
+            dsl.defaultConfig.buildConfigField('String','STUDIO_URI_SCHEME','"kivotosrig-repair1216"')
+        }
+    }
+}

@@ -1,0 +1,5 @@
+<linker>
+  <!-- These assemblies are also referenced by assets loaded from the selected game. -->
+  <assembly fullname="Unity.Timeline" preserve="all" />
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime" preserve="all" />
+</linker>

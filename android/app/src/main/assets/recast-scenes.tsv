@@ -1,0 +1,36 @@
+scene/sccutscene-13000-01-original	ScCutScene_13000_01_Original	ch0258:ch0258_02,hina_original:hina_original	35.0		控制室 · 完整段	制御室・全編	제어실 · 전체	Control room · Full
+scene/sccutscene-13000-01a	ScCutScene_13000_01a	ch0258:ch0258_02,hina_original:hina_original	17.0		控制室 · 前段	制御室・前半	제어실 · 전반	Control room · Part 1
+scene/sccutscene-13000-01b	ScCutScene_13000_01b	ch0258:ch0258_02,hina_original:hina_original	18.0		控制室 · 后段	制御室・後半	제어실 · 후반	Control room · Part 2
+scene/sccutscene-13000-02-original	ScCutScene_13000_02_Original	ch0258:ch0258_02,hina_original:hina_original	32.17		车站 · 完整段	駅・全編	역 · 전체	Station · Full
+scene/sccutscene-13000-02a	ScCutScene_13000_02a	ch0258:ch0258_02,hina_original:hina_original	21.13		车站 · 前段	駅・前半	역 · 전반	Station · Part 1
+scene/sccutscene-13000-02b	ScCutScene_13000_02b	ch0258:ch0258_02,hina_original:hina_original	11.03		车站 · 后段	駅・後半	역 · 후반	Station · Part 2
+scene/sccutscene-13000-03-orginal	ScCutScene_13000_03_Orginal	ch0258:ch0258_02,hina_original:hina_original	42.87		列车 · 完整段	列車・全編	열차 · 전체	Train · Full
+scene/sccutscene-13000-03a	ScCutScene_13000_03a	ch0258:ch0258_02,hina_original:hina_original	43.13		列车 · 车厢	列車・車内	열차 · 객차	Train · Carriage
+scene/sccutscene-13000-03b	ScCutScene_13000_03b	ch0258:ch0258_02,hina_original:hina_original	13.73		列车 · 站台	列車・ホーム	열차 · 승강장	Train · Platform
+scene/sccutscene-52000-01-01-original	ScCutScene_52000_01_01_Original	ch0222_cutin:ch0222_cutin,np0206:np0206	47.27		和室 · 黄昏	和室・夕暮れ	다다미방 · 황혼	Tatami room · Dusk
+scene/sccutscene-52000-02	ScCutScene_52000_02	ch0222_cutin:ch0222_cutin,np0206:np0206	31.0		和室 · 对峙	和室・対峙	다다미방 · 대치	Tatami room · Duel
+scene/sccutscene-52000-03-01	ScCutScene_52000_03_01	ch0222_cutin:ch0222_cutin,np0229:np0229	10.53		异空间 · 转场	異空間・転換	이공간 · 전환	Rift · Transition
+scene/sccutscene-52000-03-01-5	ScCutScene_52000_03_01.5	ch0222_cutin:ch0222_cutin	10.7		异空间 · 远景	異空間・遠景	이공간 · 원경	Rift · Wide
+scene/sccutscene-52000-03-01-5-original	ScCutScene_52000_03_01.5_Original	ch0222_cutin:ch0222_cutin	8.33		异空间 · 远景原剪辑	異空間・遠景 原版	이공간 · 원경 원본	Rift · Wide (original)
+scene/sccutscene-52000-03-01-original	ScCutScene_52000_03_01_Original	ch0222_cutin:ch0222_cutin,np0229:np0229	10.17		异空间 · 转场原剪辑	異空間・転換 原版	이공간 · 전환 원본	Rift · Transition (original)
+scene/sccutscene-52000-03-02-original	ScCutScene_52000_03_02_Original	ch0222_cutin:ch0222_cutin,np0229:np0229	16.43		异空间 · 束缚原剪辑	異空間・拘束 原版	이공간 · 구속 원본	Rift · Snare (original)
+scene/sccutscene-52000-03-02a	ScCutScene_52000_03_02a	ch0222_cutin:ch0222_cutin,np0229:np0229	16.43		异空间 · 束缚	異空間・拘束	이공간 · 구속	Rift · Snare
+scene/sccutscene-52000-03-03-original	ScCutScene_52000_03_03_Original	ch0222_cutin:ch0222_cutin,np0229:np0229	20.27		异空间 · 瞳孔原剪辑	異空間・瞳 原版	이공간 · 눈동자 원본	Rift · Eye (original)
+scene/sccutscene-52000-03-03a	ScCutScene_52000_03_03a	ch0222_cutin:ch0222_cutin,np0229:np0229	20.27		异空间 · 瞳孔	異空間・瞳	이공간 · 눈동자	Rift · Eye
+scene/sccutscene-90002000-01	ScCutScene_90002000_01	ch0336_cutin:ch0336,en0012:	40.0		城市 · 登场	市街地・登場	도시 · 등장	City · Entrance
+scene/sccutscene-90002000-02-b-01	ScCutScene_90002000_02_B_01	ch0336_cutin:ch0336,en0012:	33.13		城市 · 驾驶舱	市街地・操縦席	도시 · 조종석	City · Cockpit
+scene/sccutscene-90002000-02-b-02	ScCutScene_90002000_02_B_02	ch0336_cutin:ch0336,en0012:	24.8		城市 · 对峙	市街地・対峙	도시 · 대치	City · Face-off
+scene/sccutscene-90002000-02-b-03	ScCutScene_90002000_02_B_03	ch0336_cutin:ch0336,en0012:	30.6		城市 · 远景	市街地・遠景	도시 · 원경	City · Wide
+scene/timeline-rakshir-part1-op	Timeline_Rakshir_Part1_OP	ch0161:ch0161,ch0225:ch0225	17.93		街道 · 外景	街路・屋外	거리 · 야외	Street · Exterior
+scene/sccutscene-52000-03-b-01-01	ScCutScene_52000_03_B_01_01	ch0222_cutin:ch0222_cutin,np0229:np0229	3.33	supplemental	屏风 · 开场	屏風・冒頭	병풍 · 시작	Screen · Opening
+scene/sccutscene-52000-03-b-02-09	ScCutScene_52000_03_B_02_09	ch0222_cutin:ch0222_cutin,np0229:np0229	2.17	supplemental	异空间 · 双人远景	異空間・二人の遠景	이공간 · 2인 원경	Rift · Wide duo
+scene/sccutscene-52000-03-b-02-10	ScCutScene_52000_03_B_02_10	ch0222_cutin:ch0222_cutin,np0229:np0229	2.17	supplemental	异空间 · 侧面	異空間・横顔	이공간 · 측면	Rift · Profile
+scene/sccutscene-52000-03-b-03-01	ScCutScene_52000_03_B_03_01	ch0222_cutin:ch0222_cutin,np0229:np0229	3.5	supplemental	异空间 · 网与眼	異空間・網と目	이공간 · 그물과 눈	Rift · Web and eye
+scene/sccutscene-52000-03-b-03-09	ScCutScene_52000_03_B_03_09	ch0222_cutin:ch0222_cutin,np0229:np0229	1.43	supplemental	异空间 · 正面	異空間・正面	이공간 · 정면	Rift · Front
+scene/sccutscene-52000-03-b-03-10	ScCutScene_52000_03_B_03_10	ch0222_cutin:ch0222_cutin,np0229:np0229	1.4	supplemental	异空间 · 侧近景	異空間・横からの寄り	이공간 · 측면 근경	Rift · Side close-up
+scene/sccutscene-52000-03-b-03-11	ScCutScene_52000_03_B_03_11	ch0222_cutin:ch0222_cutin,np0229:np0229	1.0	supplemental	异空间 · 仰视	異空間・見上げ	이공간 · 올려다보기	Rift · Low angle
+scene/sccutscene-52000-03-b-03-12	ScCutScene_52000_03_B_03_12	ch0222_cutin:ch0222_cutin,np0229:np0229	1.0	supplemental	异空间 · 双人	異空間・二人	이공간 · 2인	Rift · Duo
+scene/sccutscene-52000-03-b-03-13	ScCutScene_52000_03_B_03_13	ch0222_cutin:ch0222_cutin,np0229:np0229	2.13	supplemental	和室 · 收束	和室・終幕	다다미방 · 마무리	Tatami room · Finale
+group/racing	racing	ch0379:ch0379,ch0380:ch0380	14.67		赛车结算	レース勝利	레이싱 승리	Racing victory
+group/swimsuit	swimsuit	ch0346:ch0346,ch0347:ch0347	23.0		泳装结算	水着勝利	수영복 승리	Swimsuit victory
+group/magical	magical	ch0325:ch0325,ch0327:ch0327,ch0326:ch0326	11.0	suggested	魔法少女结算	魔法少女勝利	마법소녀 승리	Magical girls

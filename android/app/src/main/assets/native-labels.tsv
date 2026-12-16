@@ -1,0 +1,627 @@
+自动|自動|자동|Auto
+槽|枠|슬롯|Slot
+角色|キャラクター|캐릭터|Actor
+动作|モーション|모션|Motion
+角色 A|アクター A|배우 A|Actor A
+动作 B|モーション B|모션 B|Motion B
+动作来源 B|モーション提供元 B|모션 제공 B|Motion B
+借用角色 C|借用キャラ C|대여 캐릭터 C|Borrow from C
+资源|リソース|리소스|Sources
+亮色|ライト|라이트|Light
+深色|ダーク|다크|Dark
+帮助|ヘルプ|도움말|Help
+打开本机游戏资源|端末のゲームデータを開く|기기 게임 리소스 열기|Open device resources
+选择角色与动作|キャラとモーションを選ぶ|캐릭터와 모션 선택|Choose an actor and motion
+选择角色 A|アクター A を選択|배우 A 선택|Choose actor A
+重置视角|カメラをリセット|시점 초기화|Reset view
+重置|リセット|초기화|Reset
+返回工作台|スタジオに戻る|작업대로 돌아가기|Back to studio
+本机|この端末|이 기기|On device
+本机日服|端末・日本版|기기 일본 서버|Device JP
+本机国服|端末・中国版|기기 중국 서버|Device CN
+本机游戏资源|端末のゲームリソース|기기의 게임 리소스|Device game resources
+连接本机游戏资源|端末ゲームに接続|기기 게임 연결|Connect to device game
+搜索角色或衣装|キャラクター・衣装検索|캐릭터 및 의상 검색|Search actors and outfits
+导入外部 GLB 模型|外部 GLB モデルを開く|외부 GLB 모델 가져오기|Import GLB model
+只取外部 GLB 动作|外部 GLB からモーションのみ読込|외부 GLB 모션만 가져오기|Import motions from GLB
+移除当前槽|現在の枠を削除|현재 슬롯 삭제|Remove selected slot
+未选择演员|未選択|배우 미선택|No actor selected
+原始像素|元のピクセル数|원본 픽셀|Original pixels
+格式|形式|형식|Format
+长边|長辺|긴 변|Longest side
+倍速|再生速度|재생 속도|Speed
+片段|クリップ|클립|Clip
+调色|パレット|팔레트|Palette
+快速|高速|빠름|Fast
+均衡|バランス|균형|Balanced
+精细|高精細|정밀|Crisp
+PNG 序列 ZIP|PNG 連番 ZIP|PNG 시퀀스 ZIP|PNG sequence ZIP
+底色 RGB|背景 RGB|배경 RGB|Background RGB
+开始导出|書き出し開始|내보내기 시작|Start export
+取消加载|読み込みを中止|불러오기 취소|Cancel loading
+已取消加载|読み込みを中止しました|불러오기를 취소했습니다|Loading cancelled
+预览成品|書き出し結果をプレビュー|내보낸 파일 미리 보기|Preview export
+无法预览成品|プレビューを表示できません|미리 보기를 열 수 없습니다|Preview unavailable
+此设备不支持所选尺寸或帧率|選択したサイズまたはフレームレートはこの端末でサポートされていません|이 기기는 선택한 크기 또는 프레임 속도를 지원하지 않습니다|This device cannot encode the selected size or frame rate
+正在保存|保存中|저장 중|Saving
+停止等待|待機を中止|대기 중단|Stop waiting
+渲染超时，已停止等待|レンダリングがタイムアウトしました|렌더링 시간 초과로 대기를 중단했습니다|Rendering timed out. Stopped waiting.
+编码超时，已停止等待|エンコードがタイムアウトしました|인코딩 시간 초과로 대기를 중단했습니다|Encoding timed out. Stopped waiting.
+封装超时，已停止等待|ファイルの仕上げがタイムアウトしました|파일 마무리 시간 초과로 대기를 중단했습니다|File finalization timed out. Stopped waiting.
+已停止等待，草稿保留；请检查原位置或另存|待機を中止しました。下書きは残ります。保存先を確認するか別の場所に保存してください|대기를 중단했습니다. 초안은 유지됩니다. 저장 위치를 확인하거나 다른 곳에 저장하세요|Stopped waiting. Draft retained. Check the destination or save elsewhere.
+上次保存尚未结束，请更换位置或稍后重试|前の保存処理中です。保存先を変更するか後で再試行してください|이전 저장이 아직 진행 중입니다. 위치를 바꾸거나 잠시 후 다시 시도하세요|Previous save is still running. Choose another location or try again later.
+正在提取调色板|パレットを抽出中|팔레트 추출 중|Sampling colors
+重新加载|再読み込み|다시 불러오기|Reload
+取消导出|書き出しを中止|내보내기 취소|Cancel export
+保存文件|ファイルを保存|파일 저장|Save file
+重新导出|再度書き出す|다시 내보내기|Export again
+已保存|保存しました|저장됨|Saved
+已取消|中止しました|취소됨|Cancelled
+保存失败|保存に失敗|저장 실패|Save failed
+刷新资源|再スキャン|리소스 새로고침|Refresh sources
+断开连接|切断|연결 끊기|Disconnect
+搜索资源包|バンドル検索|번들 검색|Search bundles
+正在识别游戏并读取本机资源目录…|端末のゲームとリソースを確認中…|기기의 게임과 리소스를 확인하는 중…|Detecting games and reading local resources…
+没有找到可读的本机游戏资源。|読み込み可能なゲームリソースがありません。|읽을 수 있는 기기 게임 리소스가 없습니다.|No readable game resources found.
+找不到链接指定的资源|リンク先のリソースが見つかりません|링크에서 지정한 리소스를 찾을 수 없습니다|The resource specified in the link was not found
+已读取本机资源目录。|リソース一覧を読み込みました。|기기 리소스 목록을 읽었습니다.|Device catalog loaded.
+已断开 Shizuku 资源读取。|Shizuku との接続を解除しました。|Shizuku 리소스 연결을 해제했습니다.|Disconnected from Shizuku.
+当前服缺少此资源 · 尚未完整下载|現在のサーバーでは未ダウンロード|현재 서버에서 다운로드되지 않음|Missing or incomplete in this region
+请先授权 Shizuku 并读取游戏资源|先に Shizuku を許可してゲームリソースを読み込んでください|먼저 Shizuku를 허용하고 게임 리소스를 읽으세요|Authorize Shizuku and load the game resources first
+请先授权 Shizuku 并读取本机游戏资源|先に Shizuku を許可して端末のゲームリソースを読み込んでください|먼저 Shizuku를 허용하고 기기의 게임 리소스를 읽으세요|Authorize Shizuku and load the game resources on this device first
+请先启动 Shizuku，再授权读取本机资源。|Shizuku を起動し、端末リソースの読み込みを許可してください。|Shizuku를 시작한 뒤 기기 리소스 읽기를 허용하세요.|Start Shizuku and grant access to local resources.
+通过 Shizuku 授权读取|Shizuku で読み込みを許可|Shizuku로 읽기 허용|Grant access via Shizuku
+请先安装并启动 Shizuku|Shizuku をインストールして起動してください|먼저 Shizuku를 설치하고 실행하세요|Install and start Shizuku first
+请授权 Shizuku|Shizuku を許可してください|Shizuku를 허용하세요|Authorize Shizuku
+请先授权 Shizuku|先に Shizuku を許可してください|먼저 Shizuku를 허용하세요|Authorize Shizuku first
+资源版本|リソース版|리소스 버전|Resource version
+字节|バイト|바이트|bytes
+内置部件|内蔵パーツ|내장 부품|Built-in parts
+同步表情|表情を同期|표정 동기화|Sync expression
+来源骨骼|ソースボーン|원본 본|Source bone
+目标骨骼|対象ボーン|대상 본|Target bone
+次动作|サブモーション|보조 모션|Secondary motion
+默认待机|標準待機|기본 대기|Default idle
+演员 A|アクター A|배우 A|Actor A
+身体位置|身体の位置|몸 위치|Body position
+逐骨调整|ボーンごとの調整|본별 조정|Per-bone adjustments
+锁定根节点|ルートを固定|루트 고정|Lock root
+镜像|ミラー|미러|Mirror
+静止|静止|정지|Rest
+静音|ミュート|음소거|Mute
+骨骼调整|ボーン調整|본 조정|Rig adjustments
+头|頭|머리|Head
+脸|顔|얼굴|Face
+腿|脚|다리|Legs
+俯仰|ピッチ|피치|Pitch
+偏航|ヨー|요|Yaw
+滚转|ロール|롤|Roll
+显隐|表示|가시성|Visibility
+固定起始帧|先頭フレームに固定|첫 프레임 고정|Hold first frame
+跟随时间轴|タイムラインに同期|타임라인에 동기화|Follow timeline
+同步|同期|동기화|Sync
+挂点|取付位置|부착점|Attachment
+挂载|取付先|부착 대상|Attach to
+武器轨|武器トラック|무기 트랙|Weapon track
+光环|ヘイロー|헤일로|Halo
+选择角色|キャラ選択|캐릭터 선택|Choose actor
+骨骼|ボーン|본|Bone
+移除|削除|제거|Remove
+打开家具 GLB / ZIP / pack.json|家具 GLB / ZIP / pack.json を開く|가구 GLB / ZIP / pack.json 열기|Open furniture GLB / ZIP / pack.json
+演员与镜头|アクターとカメラ|배우와 카메라|Actor and camera
+道具与家具|小道具と家具|소품과 가구|Props and furniture
+EX 技能动画|EX スキル演出|EX 스킬 연출|EX skill animation
+语言|言語|언어|Language
+点选可检查游戏目录中的文件|タップしてゲーム内のファイルを確認|탭하여 게임 폴더의 파일 확인|Tap to check the file in the game directory
+本机资源通过 Shizuku 按需读取，在内存中绘制。|端末内のリソースを Shizuku 経由で必要時に読み込み、メモリ上で描画します。|기기 리소스를 Shizuku로 필요할 때 읽어 메모리에서 렌더링합니다.|Game assets are read on demand via Shizuku and rendered from memory.
+更多选项|その他のオプション|추가 옵션|More options
+交换 A/B|A/B を入れ替え|A/B 교환|Swap A/B
+收起|閉じる|접기|Collapse
+打开日服游戏|日本版を開く|일본판 열기|Open JP game
+打开国服游戏|中国版を開く|중국판 열기|Open CN game
+重新选择|選び直す|다시 선택|Choose again
+播放 EX Cut-in|EX カットインを再生|EX 컷인 재생|Play EX Cut-in
+重播|もう一度再生|다시 재생|Replay
+工作台预览 · 动作与镜头|ワークスペースで動作とカメラを確認|작업대에서 동작 및 카메라 미리 보기|Preview motion and camera in workspace
+带道具|小物あり|소품 포함|With props
+换装|衣装違い|의상 변형|Costumes
+原身|通常衣装|기본 의상|Original outfit
+学院|学園|학원|School
+筛选|絞り込み|필터|Filter
+资源来源|リソースの取得元|리소스 출처|Asset source
+开始时间|開始時間|시작 시간|Start time (s)
+结束时间|終了時間|종료 시간|End time (s)
+时间范围无效|時間範囲が無効です|시간 범위가 올바르지 않습니다|Invalid time range
+显示或隐藏播放控件|再生コントロールの表示・非表示|재생 컨트롤 표시 또는 숨기기|Show or hide playback controls
+未检测到日服或国服游戏。|日本版・中国版はインストールされていません。|일본판 또는 중국판 게임을 찾을 수 없습니다.|No Japanese or Chinese game installation found.
+日服未安装|日本版は未インストール|일본판 미설치|Japanese version not installed
+国服未安装|中国版は未インストール|중국판 미설치|Chinese version not installed
+日服未找到可读的本机资源包|日本版の読み込み可能な端末リソースがありません|일본판에서 읽을 수 있는 기기 리소스를 찾지 못했습니다|No readable local bundles for the Japanese version
+国服未找到可读的本机资源包|中国版の読み込み可能な端末リソースがありません|중국판에서 읽을 수 있는 기기 리소스를 찾지 못했습니다|No readable local bundles for the Chinese version
+本机资源|端末リソース|기기 리소스|Local assets
+详情|詳細|상세 정보|Details
+其他内部资源|その他の内部リソース|기타 내부 리소스|Other internal assets
+导入 GLB|GLB 読込|GLB 가져오기|Import GLB
+动作混合|モーション合成|모션 혼합|Motion mix
+基础开关|基本設定|기본 설정|Basic controls
+已连接|接続済み|연결됨|Connected
+国服|中国版|중국 서버|CN
+日服|日本版|일본 서버|JP
+显示取景框|トリミング枠を表示|자르기 프레임 표시|Show crop guides
+隐藏取景框|トリミング枠を非表示|자르기 프레임 숨기기|Hide crop guides
+适合画幅|出力枠に合わせる|출력 프레임에 맞추기|Fit to crop
+渲染视口未就绪|描画領域の準備中|렌더링 영역 준비 중|Render viewport not ready
+帧|フレーム|프레임|frames
+搜索骨骼|ボーン検索|본 검색|Search bones
+没有匹配的骨骼|一致するボーンがありません|일치하는 본 없음|No matching bones
+未映射|未割り当て|매핑 없음|Unmapped
+起止段连播|開始・終了を連続再生|시작·종료 구간 이어 재생|Chain start and end clips
+清空逐骨覆盖|個別ボーン設定をクリア|개별 본 설정 지우기|Clear per-bone overrides
+重置身体偏移及手臂展开|体のオフセットと腕の開きをリセット|몸 위치와 팔 벌림 초기화|Reset body offset and arm spread
+操纵柄|操作ハンドル|조작 핸들|Transform handles
+重置变换|変形をリセット|변환 초기화|Reset transform
+选择家具|家具を選択|가구 선택|Choose furniture
+选择学生|生徒を選択|학생 선택|Choose student
+学生|生徒|학생|Student
+家具|家具|가구|Furniture
+搜索家具|家具を検索|가구 검색|Search furniture
+当前演员|現在の役者|현재 배우|Current actor
+缺少家具模型|家具モデルなし|가구 모델 없음|Furniture model unavailable
+缺少学生动作|生徒モーションなし|학생 모션 없음|Student motion unavailable
+日服家具目录|日本版家具カタログ|일본 서버 가구 목록|JP furniture catalog
+自定义家具包|カスタム家具パック|사용자 가구 팩|Custom furniture pack
+正在读取咖啡厅互动…|カフェ演出を読み込み中…|카페 상호작용 불러오는 중…|Loading café interaction…
+麻将桌|麻雀卓|마작 테이블|Mahjong table
+架子鼓|ドラムセット|드럼 세트|Drum kit
+内置家具|組み込み家具|내장 가구|Built-in furniture
+咖啡桌|カフェテーブル|카페 테이블|Café table
+视角|視点|시점|View
+裁剪|トリミング|구간 자르기|Trim
+合照|集合写真|단체 사진|Group
+俯视|真上|위에서 보기|Top
+清理|消去|지우기|Clear
+已载入联合|合同演出を読み込みました|합동 연출 불러옴|Joint performance loaded
+关闭|閉じる|닫기|Close
+无操纵柄|オフ|끄기|Off
+供体模型|提供モデル|제공 모델|Donor model
+动作自带道具|モーションの小物|모션 소품|Motion props
+分类|カテゴリー|분류|Category
+缺少网格|メッシュが見つかりません|메시 없음|Missing mesh
+缺少动作|モーションが見つかりません|모션 없음|Missing motion
+加载失败|読み込みエラー|불러오기 실패|Load failed
+单指旋转 · 双指缩放|1 本指で回転 · ピンチでズーム|한 손가락으로 회전 · 두 손가락으로 확대|Drag to orbit · Pinch to zoom
+当前服缺少此资源|選択中のサーバーにありません|현재 서버에서 찾을 수 없음|Unavailable in this region
+动作 C|モーション C|모션 C|Motion C
+面部与表情|顔と表情|얼굴 및 표정|Face & expression
+眼睛贴图|目のテクスチャ|눈 텍스처|Eye texture
+嘴型贴图|口のテクスチャ|입 텍스처|Mouth texture
+缺少眼睛贴图|目のテクスチャがありません|눈 텍스처 없음|Eye texture unavailable
+缺少嘴型贴图|口のテクスチャがありません|입 텍스처 없음|Mouth texture unavailable
+缺少面部贴图|顔のテクスチャがありません|얼굴 텍스처 없음|Face textures unavailable
+所选贴图不可用时，使用角色 A 的对应贴图。|選択したテクスチャがない場合、キャラ A のテクスチャを使います。|선택한 텍스처가 없으면 캐릭터 A의 해당 텍스처를 사용합니다.|If the selected texture is unavailable, the matching texture from Actor A is used.
+持握 IK|グリップ IK|손잡이 IK|Grip IK
+防穿模|めり込み防止|겹침 방지|Prevent clipping
+GPU 布料|GPU クロス|GPU 천 시뮬레이션|GPU cloth
+重力|重力|중력|Gravity
+风力|風の強さ|바람 세기|Wind strength
+风向|風向き|풍향|Wind direction
+工作室|スタジオ|스튜디오|Studio
+色键|クロマキー|크로마 키|Chroma key
+透明阈值|透明度のしきい値|투명도 임계값|Alpha cutoff
+外部 GLB|外部 GLB|외부 GLB|External GLB
+本地联合 GLB / .joint.br|ローカル GLB / .joint.br|로컬 GLB / .joint.br|Local GLB / .joint.br
+正在读取联合成员…|メンバーを読み込み中…|합동 멤버 불러오는 중…|Loading formation…
+播放互动|交流を再生|상호작용 재생|Play interaction
+已挂载道具|配置中の小物|장착된 소품|Mounted props
+仅挂载|配置のみ|장착만|Mount only
+已载入家具|家具を読み込みました|가구를 불러왔습니다|Furniture loaded
+已载入外部 GLB|外部 GLB を読み込みました|외부 GLB를 불러왔습니다|External GLB loaded
+自定义家具包缺少学生动作|家具パックに生徒のモーションがありません|가구 팩에 학생 모션이 없습니다|Furniture pack has no student animation
+家具包包含角色动作，请先选择演员 A|キャラモーションのある家具です。先にキャラ A を選んでください|캐릭터 모션이 포함된 가구 팩입니다. 먼저 캐릭터 A를 선택하세요|Select Actor A before opening a furniture pack with a character animation
+家具包需要一至两个 GLB 文件|家具パックには GLB ファイルが 1 つまたは 2 つ必要です|가구 팩에는 GLB 파일이 한두 개 필요합니다|A furniture pack needs one or two GLB files
+家具包中有多份 pack.json|家具パックに pack.json が複数あります|가구 팩에 pack.json 파일이 여러 개 있습니다|Multiple pack.json files in the furniture pack
+请在 pack.json 指定家具模型|pack.json で家具モデルを指定してください|pack.json에서 가구 모델을 지정하세요|Specify the furniture model in pack.json
+请选择学生|生徒を選んでください|학생을 선택하세요|Choose a student
+请选择角色|キャラを選んでください|캐릭터를 선택하세요|Choose a character
+请先选择角色 A|先にキャラ A を選んでください|먼저 캐릭터 A를 선택하세요|Choose Actor A first
+动作文件缺少演员模型|モーションファイルにキャラモデルがありません|모션 파일에 캐릭터 모델이 없습니다|The motion file has no character model
+搜索动作名…|モーション名を検索…|모션 이름 검색…|Search clips…
+EX 角色速选|EX キャラ選択|EX 캐릭터 선택|EX quick pick
+搜索 EX 角色…|EX キャラを検索…|EX 캐릭터 검색…|Search EX characters…
+有 EX 动画|EX 演出あり|EX 연출 있음|Has EX
+技能特写|スキルカットイン|스킬 컷인|Skill cut-in
+技能动作|スキルモーション|스킬 동작|Skill motion
+请重新选择本机 EX|端末の EX を選び直してください|기기의 EX를 다시 선택하세요|Select a local EX again
+此构建未包含 Unity 播放器|このビルドには Unity プレイヤーがありません|이 빌드에는 Unity 플레이어가 없습니다|Unity Player is unavailable in this build
+缺少对应的本机模型映射|端末モデルに対応するデータがありません|기기 모델 매핑 없음|No matching local model
+缺少本机模型|端末にモデルがありません|기기에 모델 없음|Missing local model
+缺少导演镜头|演出カメラがありません|연출 카메라 없음|Missing cut-in camera
+缺少导演时间轴|演出タイムラインがありません|연출 타임라인 없음|Missing cut-in timeline
+缺少 EX 导演时间轴|EX 演出タイムラインがありません|EX 연출 타임라인 없음|Missing EX timeline
+缺少镜头动作|カメラモーションがありません|카메라 모션 없음|Missing camera animation
+缺少战斗动作|戦闘モーションがありません|전투 모션 없음|Missing battle animation
+缺少联合片段|合同モーションがありません|합동 모션 없음|Missing joint clip
+缺少依赖包|依存バンドルがありません|종속 번들 없음|Missing dependency
+缺少角色|キャラがありません|캐릭터 없음|Missing character
+游戏包列表读取不完整|ゲームのパッケージ一覧が不完全です|게임 패키지 목록이 불완전합니다|Incomplete game package list
+本服目录未匹配角色预制体|このサーバーのカタログにキャラのプレハブがありません|이 서버 카탈로그에 캐릭터 프리팹이 없습니다|No actor prefab match in this region's catalog
+角色预制体未下载或不完整|キャラのプレハブが未取得または不完全です|캐릭터 프리팹이 없거나 불완전합니다|Actor prefab not downloaded or incomplete
+本服目录未匹配模型网格|このサーバーのカタログにモデルメッシュがありません|이 서버 카탈로그에 모델 메시가 없습니다|No model mesh match in this region's catalog
+模型网格未下载或不完整|モデルメッシュが未取得または不完全です|모델 메시가 없거나 불완전합니다|Model mesh not downloaded or incomplete
+导入本地文件无需额外权限。读取已安装游戏时才需要 Shizuku。|端末のファイルは権限なしで読み込めます。インストール済みゲームの読み取りにのみ Shizuku が必要です。|로컬 파일은 별도 권한 없이 가져올 수 있습니다. 설치된 게임을 읽을 때만 Shizuku가 필요합니다.|Local file import needs no extra permission. Shizuku is only needed to read an installed game.
+未授予游戏资源读取权限，仍可导入本地文件。|ゲームの読み取りは許可されていません。端末のファイルは引き続き読み込めます。|게임 읽기 권한이 없습니다. 로컬 파일은 계속 가져올 수 있습니다.|Game access not granted. Local file import is still available.
+只读游戏资源包和资源目录，不读取账号或存档。|ゲームのアセットとそのカタログのみ読み取ります。アカウントやセーブデータにはアクセスしません。|게임 리소스와 목록만 읽습니다. 계정이나 저장 데이터는 읽지 않습니다.|Only game assets and their catalogs are read, not account or save data.
+请选择本机文件|端末のファイルを選択してください|기기의 파일을 선택해 주세요|Choose a file on this device
+只允许读取游戏资源包和资源目录|ゲームのアセットとそのカタログのみ読み取れます|게임 리소스와 목록만 읽을 수 있습니다|Only game bundles and catalogs can be read
+资源路径无效|無効なアセットパス|잘못된 리소스 경로|Invalid asset path
+GLB 文件大小无效或超过限制|GLB のサイズが不正か上限を超えています|GLB 파일 크기가 잘못되었거나 제한을 초과했습니다|The GLB length is invalid or exceeds the limit
+一次最多选择 64 个联合文件|合同ファイルは一度に 64 個まで選択できます|합동 파일은 한 번에 64개까지 선택할 수 있습니다|Select up to 64 joint files at once
+请按成员名选择 GLB 或 .joint.br|メンバー名の GLB または .joint.br を選択してください|멤버 이름의 GLB 또는 .joint.br를 선택하세요|Choose a GLB or .joint.br named for its member
+联合文件中的成员重名|合同ファイルに同名のメンバーがいます|합동 파일의 멤버 이름이 중복됩니다|Two joint files have the same member name
+已选择联合文件|合同ファイルを選択しました|합동 파일 선택됨|Selected joint files
+请选择 glTF 2.0 二进制 GLB 文件|glTF 2.0 バイナリ GLB を選択してください|glTF 2.0 바이너리 GLB를 선택하세요|Choose a binary glTF 2.0 GLB
+仅动作|動作のみ|동작만|Motion only
+本机原镜头为空|端末内に元のカメラがありません|기기에 원본 카메라가 없습니다|No original camera on this device
+查看本机版本|端末のバージョンを表示|기기 버전 보기|Show local versions
+仅动作预览不支持连播|動作のみのプレビューは連続再生できません|동작 미리보기는 연속 재생할 수 없습니다|Motion-only previews cannot be chained
+工作台预览 · 仅动作，无原镜头|作業台で動作のみプレビュー（元カメラなし）|작업대에서 동작만 보기 (원본 카메라 없음)|Preview motion only (no original camera)
+原动作片段为空|元のモーションが空です|원본 동작이 비어 있습니다|The original motion clip is empty
+导出长时间没有进度，可尝试取消|書き出しが進んでいません。キャンセルを試してください|내보내기가 오래 지연되고 있습니다. 취소를 시도하세요.|Export has stalled. Try cancelling.
+已请求取消，正在等待编码器退出|キャンセルを要求しました。エンコーダーの終了を待っています|취소 요청됨. 인코더가 종료될 때까지 기다리는 중입니다.|Cancellation requested. Waiting for the encoder to exit.
+设备编码器不可用|端末のエンコーダーを使用できません|기기 인코더를 사용할 수 없습니다.|Device encoder unavailable
+正在检查编码器…|エンコーダーを確認中…|인코더 확인 중…|Checking encoders…
+本服目录没有匹配的联合动作|この地域のリストに一致する合同モーションはありません|현재 서버 목록에 맞는 합동 동작이 없습니다|No matching joint motion in this region’s catalog
+本服动作包没有精确匹配的片段|この地域のパックに一致するクリップがありません|현재 서버 동작 팩에 정확히 일치하는 클립이 없습니다|This region’s bundle has no exact clip
+请选择每名成员的完整 GLB|各メンバーのモデル入り GLB を選んでください|멤버마다 모델이 포함된 GLB를 선택하세요|Choose a complete GLB for each member
+仅动作文件需要本机游戏模型，或改选带模型的 GLB|モーションのみの場合は端末のゲームモデルが必要です。モデル入り GLB も使えます|동작 전용 파일에는 게임 모델이 필요합니다. 모델이 포함된 GLB를 선택해도 됩니다.|A motion-only file needs an installed game model. Alternatively, choose a GLB with a model.
+请为一名成员选择一个文件|メンバーごとにファイルを 1 つ選択してください|멤버당 파일 하나를 선택하세요|Select one file per member
+请选择联合成员|合同メンバーを選択してください|합동 멤버를 선택하세요|Select a joint member
+可以按成员指定文件，或按成员名批量导入。|個別にファイルを指定するか、メンバー名で一括読み込みできます。|멤버별로 파일을 지정하거나 멤버 이름으로 일괄 가져올 수 있습니다.|Assign files individually or import a batch by member name.
+仅用本地 GLB|ローカル GLB のみ|로컬 GLB만 사용|Use local GLBs only
+可用本地动作替换当前服成员的片段|この地域のモーションをローカルファイルで置き換えます|현재 서버의 멤버 동작을 로컬 동작으로 대체할 수 있습니다.|Override member motions with local files
+清除文件选择|ファイル選択をすべて解除|선택 파일 모두 해제|Clear file selections
+指定本地文件|ファイルを指定|로컬 파일 지정|Choose file
+替换文件|ファイルを変更|파일 교체|Replace file
+移除文件选择|選択を解除|선택 해제|Clear file
+系统动态配色|システムの動的カラー|시스템 동적 색상|System dynamic colors
+本机资源清单不可读|端末のリソース一覧を読み取れません|기기의 리소스 목록을 읽을 수 없습니다|Cannot read the local resource list
+本机游戏资源不可用|端末のゲームリソースは利用できません|기기 게임 리소스를 사용할 수 없습니다|Local game resources unavailable
+保留原资源目录|元のリソース一覧を維持|기존 리소스 목록 유지|Previous catalog retained
+已保留原舞台|元のステージを維持|기존 무대 유지|Previous stage kept
+已新建舞台|新しいステージを作成しました|새 무대를 만들었습니다|New stage created
+舞台来自其他服或版本，请先在角色 A 中选择新建舞台|別の地域またはバージョンのステージです。キャラ A で新規ステージを選択してください。|다른 서버 또는 버전의 무대입니다. 배우 A에서 새 무대를 선택하세요.|This stage uses another region or version. Choose a new stage under Actor A.
+用下一位本服角色新建舞台|次に選ぶこの地域のキャラで新規ステージを作成|다음에 고른 현재 서버 배우로 새 무대 만들기|Start a new stage with the next local actor
+载入成功后才替换整组角色和道具。|読み込み成功時のみ、全キャラと小物を置き換えます。|불러오기에 성공한 후에만 기존 배우와 소품이 교체됩니다.|All actors and props will be replaced only after the new model loads.
+本机游戏资源连接已断开|端末ゲームとの接続が切れました|기기 게임 리소스 연결이 끊겼습니다|Device game disconnected
+Shizuku 连接超时，请重试|Shizuku への接続がタイムアウトしました。再試行してください。|Shizuku 연결 시간이 초과되었습니다. 다시 시도하세요.|Shizuku connection timed out. Try again.
+资源包大小无效|リソースパックのサイズが無効です|리소스 번들 크기가 잘못되었습니다|Invalid bundle size
+资源包已变化，请刷新资源|リソースが変更されました。リストを更新してください。|리소스가 변경되었습니다. 목록을 새로 고치세요.|Bundle changed. Refresh the catalog.
+资源包来源不匹配|リソースの読み込み元が一致しません|리소스 번들의 출처가 일치하지 않습니다|Bundle source mismatch
+替换片段|クリップを差し替え|클립 바꾸기|Replace clip
+取消替换|差し替えを取り消す|바꾸기 취소|Cancel replacement
+衔接后续动作|続きのモーションを再生|후속 동작 이어 재생|Chain follow-up clips
+原角色|元のキャスト|원래 배역|Original actor
+本次导入|今回の読み込み|이번에 가져온 파일|Imported this session
+清除本次导入列表|今回の一覧をクリア|이번 목록 지우기|Clear imported list
+请重新选择本机文件|端末のファイルを選択し直してください|로컬 파일을 다시 선택하세요|Reselect the local file
+开启演出效果后，柔光使用可读取的本机灯光，工作室背景可显示原镜头景深。|演出効果がオンの場合、ソフト照明は端末のライトを参照し、スタジオ背景では元のカメラの被写界深度を使用できます。|연출 효과를 켜면 부드러운 조명에서 로컬 조명을 사용하고, 스튜디오 배경에서 원본 카메라의 피사계 심도를 적용할 수 있습니다.|With effects on, Soft-lit uses available local lights. Studio can show the original camera’s depth of field.
+灯光轨道缺少明确的本机 Animator 绑定|ライトの Animator の割り当てを特定できません|로컬 조명 트랙의 Animator 연결이 불분명합니다|No unambiguous local Animator binding for this light track
+独立灯光轨道需原包演出|独立したライトトラックは原本の再生が必要です|독립 조명 트랙은 원본 재생이 필요합니다|Separate light tracks require the original player
+粒子控制项|パーティクル制御|파티클 제어|Particle controls
+个需原包演出|件は原本の再生が必要です|개는 원본 재생이 필요합니다|require the original player
+个超出工作台资源预算|件がワークスペースの上限を超えました|개가 작업 공간 리소스 한도를 초과했습니다|exceed the workbench resource limit
+已跳过|スキップしました|건너뜀|Skipped
+粒子已超出工作台单镜头预算|カットのパーティクル上限を超えました|한 장면의 파티클 한도를 초과했습니다|Particle limit reached for this shot
+粒子挂点不存在|パーティクルのアタッチ先がありません|파티클 부착 위치가 없습니다|Particle attachment point not found
+粒子混合方式未支持|未対応のパーティクル合成方式|지원되지 않는 파티클 혼합 방식|Unsupported particle blend mode
+仅动作预览需要本机角色动作，且不能带入其他镜头|モーションのみのプレビューには端末の本人モーションが必要です。別のカメラは利用できません。|동작 전용 미리보기에는 로컬 원본 동작이 필요하며 다른 카메라는 사용할 수 없습니다.|Motion-only preview needs a local actor track and no other camera
+未应用 AvatarMask 动画层|AvatarMask のレイヤーは適用されませんでした|AvatarMask 애니메이션 레이어를 적용하지 않았습니다|AvatarMask animation layer not applied
+仅支持无事件的通用 Transform 动画|イベントなしの汎用 Transform アニメーションのみ対応|이벤트 없는 일반 Transform 애니메이션만 지원|Only generic Transform animations without events are supported
+动画根节点不唯一|モーションルートが複数あります|동작 루트가 중복됩니다|Ambiguous animation root
+资源未解析或类型不符|リソースが未解決または形式が異なります|리소스가 확인되지 않았거나 유형이 다릅니다|Unresolved resource or incorrect type
+骨架路径不唯一|スケルトンのパスが重複しています|스켈레톤 경로가 중복됩니다|Ambiguous rig path
+缺少 Transform 列表|Transform リストがありません|Transform 목록이 없습니다|Missing Transform list
+缺少动画根节点|モーションのルートがありません|동작 루트가 없습니다|Missing animation root
+缺少骨骼路径|ボーンパスがありません|본 경로가 없습니다|Missing bone path
+骨骼路径无效|ボーンパスが無効です|본 경로가 잘못되었습니다|Invalid bone path
+骨骼路径重复或冲突|ボーンパスが重複または競合しています|본 경로가 중복되거나 충돌합니다|Duplicate or conflicting bone paths
+非二值权重|ウェイトが 0 または 1 ではありません|가중치가 0 또는 1이 아닙니다|Weight is not 0 or 1
+非数值后处理参数|後処理の値が数値ではありません|후처리 값이 숫자가 아닙니다|Non-numeric post-processing parameter
+动画与配角或道具骨架不匹配|脇役または小物の骨格とモーションが一致しません|조연 또는 소품의 골격과 동작이 일치하지 않습니다|Animation does not match the supporting actor or prop rig
+多个子导演绑定同一对象|複数の子タイムラインが同じオブジェクトを参照しています|여러 하위 타임라인이 같은 객체에 연결되었습니다|Multiple nested directors target one object
+子导演资源未解析|子タイムラインを読み込めません|하위 타임라인 리소스를 확인하지 못했습니다|Unresolved nested timeline
+子动画片段未解析|子クリップを読み込めません|하위 동작 클립을 확인하지 못했습니다|Unresolved nested clip
+子动画轨道绑定不唯一|子トラックの割り当てを特定できません|하위 애니메이션 바인딩이 중복됩니다|Ambiguous nested track binding
+控制层级循环|コントロール階層が循環しています|제어 계층이 순환합니다|Control hierarchy cycle
+控制片段不管理显隐|制御クリップは表示を管理しません|제어 클립이 표시 상태를 관리하지 않습니다|Control clip does not own visibility
+父级另有动画绑定|親に別のモーションが設定されています|부모에 별도 동작이 연결되어 있습니다|Parent has a separate animation binding
+绑定对象不在原控制预制体内|対象が元の制御プレハブにありません|연결 대상이 원본 제어 프리팹 밖에 있습니다|Target lies outside the original control prefab
+缺少 Animator 对象|Animator がありません|Animator 객체가 없습니다|Missing Animator
+缺少 Transform|Transform がありません|Transform이 없습니다|Missing Transform
+缺少父节点|親ノードがありません|부모 노드가 없습니다|Missing parent node
+缺少已解析的本机贴图|端末のテクスチャを特定できません|로컬 텍스처를 확인하지 못했습니다|No resolved local texture
+控制父节点停用|制御元の親が無効です|제어 부모 노드가 비활성 상태입니다|Control parent disabled
+角色根节点停用|キャラクターのルートが無効です|캐릭터 루트가 비활성 상태입니다|Actor root disabled
+角色内部存在独立显隐轨道|キャラクター内に別の表示トラックがあります|캐릭터 내부에 독립 표시 트랙이 있습니다|Actor has a separate visibility track
+需要独立挂点，使用原包演出|独立したアタッチ先が必要です。原本を再生してください|별도 부착 위치가 필요합니다. 원본을 재생하세요|Requires a separate attachment point. Use original playback.
+请重新选择本机资源|端末のリソースを選び直してください|로컬 리소스를 다시 선택하세요|Select local resources again
+选角与演出角色不符|配役が演出の役と一致しません|지정한 배역이 연출과 맞지 않습니다|Cast does not match the roles in this performance
+未能读取 GLB 中的动作。|GLB のモーションを読み込めません。|GLB에서 동작을 읽을 수 없습니다.|Could not read motions in this GLB.
+独立景深权重轨道需原包演出|独立した被写界深度ウェイトは元のプレイヤーで再生してください|별도 피사계 심도 가중치 트랙은 원본 플레이어로 재생하세요|Separate depth-of-field weight tracks need the original player
+保存到本机下载|端末のダウンロードに保存|기기의 다운로드 폴더에 저장|Save to Downloads
+选择保存位置|保存先を選択|저장 위치 선택|Choose save location
+另存到本机下载|端末のダウンロードに保存|기기의 다운로드 폴더에 저장|Save to Downloads
+已保存到本机下载|端末のダウンロードに保存しました|기기의 다운로드 폴더에 저장했습니다|Saved to Downloads
+所选文件无写入权限，请重选位置|このファイルに書き込めません。保存先を選び直してください|선택한 파일에 쓸 권한이 없습니다. 다른 위치를 선택하세요|No write access to this file. Choose another location.
+所选位置保存失败，请重选位置|保存できません。保存先を選び直してください|저장하지 못했습니다. 다른 위치를 선택하세요|Save failed. Choose another location.
+原位置可能留下空文件|元の保存先に空のファイルが残っている場合があります|원래 위치에 빈 파일이 남아 있을 수 있습니다|An empty file may remain at the original location.
+已写入，无法回读核验|書き込みましたが、読み戻して確認できませんでした|기록했지만 다시 읽어 확인할 수 없습니다|Written, but unable to verify the saved file.
+打开时检查新增模型|起動時に新しいモデルを確認|앱을 열 때 새 모델 확인|Check for new models on open
+仅在 Shizuku 已授权且运行时检查本机两服，不下载资源。|Shizuku の実行中かつ許可済みの場合のみ、端末内の両サーバーを確認します。ダウンロードは行いません。|Shizuku가 실행 중이고 허용된 경우에만 기기의 두 서버를 확인합니다. 다운로드하지 않습니다.|Only checks installed versions while Shizuku is running and authorized. Nothing is downloaded.
+正在检查本机模型…|端末内のモデルを確認中…|기기의 모델 확인 중…|Checking local models…
+未连接已授权的 Shizuku，已跳过检查|許可済みの Shizuku に接続できないため、確認をスキップしました|허용된 Shizuku 연결이 없어 확인을 건너뛰었습니다|Skipped: no active, authorized Shizuku connection
+未能完成检查，请手动刷新|確認できませんでした。手動で更新してください|확인을 완료하지 못했습니다. 수동으로 새로 고침하세요|Check incomplete. Refresh manually.
+所选游戏当前未安装|選択したゲームは現在インストールされていません|선택한 게임이 설치되어 있지 않습니다|Selected game is not installed
+本机发现|端末で検出|기기에서 발견|Found on device
+本次新增|新着|새 모델|New
+模型索引|モデル索引|모델 색인|Indexed models
+切换到|切り替え|전환|Switch to
+未收录的模型在角色列表的「本机发现」中，名称可能仅显示 ID。|未登録のモデルはキャラクターの「端末で検出」に表示されます。ID のみの場合があります。|등록되지 않은 모델은 캐릭터의 ‘기기에서 발견’에 표시됩니다. ID만 보일 수 있습니다.|Unlisted models appear under Characters › Found on device. Some show only an ID.
+本机资源连接已变化，保留原目录|端末リソースの接続が変更されました。以前の索引を保持します|기기 리소스 연결이 변경되어 이전 색인을 유지합니다|Connection changed. Keeping the previous index.
+游戏当前未安装，保留原资源目录|ゲームがインストールされていません。以前の索引を保持します|게임이 설치되어 있지 않아 이전 색인을 유지합니다|Game not installed. Keeping the previous index.
+本机资源目录未就绪，保留原目录|端末のリソースが未準備です。以前の索引を保持します|기기 리소스가 준비되지 않아 이전 색인을 유지합니다|Local resources not ready. Keeping the previous index.
+本机资源清单不可读，保留原目录|端末の目録を読み込めません。以前の索引を保持します|기기 리소스 목록을 읽을 수 없어 이전 색인을 유지합니다|Cannot read local manifest. Keeping the previous index.
+游戏资源可能还在下载，保留原目录|ゲームのダウンロードが進行中の可能性があります。以前の索引を保持します|게임 리소스를 다운로드 중일 수 있어 이전 색인을 유지합니다|Game resources may still be downloading. Keeping the previous index.
+没有可读的本机资源包，保留原目录|読み取り可能なパッケージがありません。以前の索引を保持します|읽을 수 있는 패키지가 없어 이전 색인을 유지합니다|No readable local bundles. Keeping the previous index.
+网格包只有光环，缺少角色模型|メッシュにはヘイローのみで、キャラ本体がありません|메시에 헤일로만 있고 캐릭터 모델이 없습니다|Only a halo was found in the mesh bundle; the character model is missing.
+设备无法上传 GLB 贴图|端末で GLB テクスチャを GPU に転送できません|기기에서 GLB 텍스처를 GPU에 올릴 수 없습니다|This device cannot upload the GLB texture to the GPU
+无法解码 ASTC 贴图|ASTC テクスチャをデコードできません|ASTC 텍스처를 디코딩할 수 없습니다|Cannot decode the ASTC texture
+不支持的贴图格式|未対応のテクスチャ形式です|지원하지 않는 텍스처 형식입니다|Unsupported texture format
+设备无法采样此贴图|この端末ではテクスチャをサンプリングできません|이 기기에서 텍스처를 샘플링할 수 없습니다|This device cannot sample the texture
+无法绘制角色|キャラを描画できません|캐릭터를 그릴 수 없습니다|Cannot render the character
+无法创建 ES 3 离屏画布|ES 3 のオフスクリーン描画領域を作成できません|ES 3 오프스크린 캔버스를 만들 수 없습니다|Cannot create an ES 3 offscreen surface
+无法读取导出帧|書き出しフレームを読み取れません|내보낼 프레임을 읽을 수 없습니다|Cannot read the export frame
+EX 后处理帧缓冲不可用|EX 後処理用のフレームバッファが利用できません|EX 후처리용 프레임 버퍼를 사용할 수 없습니다|EX post-processing framebuffer unavailable
+控制骨架存在重复路径|制御リグのパスが重複しています|제어 리그에 중복 경로가 있습니다|Duplicate path in the control rig
+子动画轨道重复或循环|子アニメーショントラックが重複または循環しています|하위 애니메이션 트랙이 중복되거나 순환합니다|Duplicate or cyclic animation subtrack
+完整特效请用原包演出|すべてのエフェクトを見るには元データで再生してください|모든 효과를 보려면 원본 연출을 재생하세요|Use original playback for full effects
+不支持无镜头预览|カメラなしのプレビューには対応していません|카메라 없는 미리보기를 지원하지 않습니다|Preview without a camera is unavailable
+当前服缺少 EX 角色动作|このサーバーの EX キャラモーションがありません|현재 서버에 EX 캐릭터 동작이 없습니다|No EX character motion in this region
+当前服缺少 EX 镜头预制体|このサーバーの EX カメラプレハブがありません|현재 서버에 EX 카메라 프리팹이 없습니다|No EX camera prefab in this region
+当前服缺少匹配的 EX 镜头骨架|このサーバーに対応する EX カメラリグがありません|현재 서버에 일치하는 EX 카메라 리그가 없습니다|No matching EX camera rig in this region
+原背景挂点：当前服缺少唯一演员预制体|元の背景の接続先：このサーバーでキャラプレハブを特定できません|원본 배경 연결 지점: 현재 서버에서 캐릭터 프리팹을 특정할 수 없습니다|Original backdrop anchor: no unique actor prefab in this region
+原背景挂点：缺少当前时间轴 PPtr|元の背景の接続先：現在のタイムラインの PPtr がありません|원본 배경 연결 지점: 현재 타임라인의 PPtr이 없습니다|Original backdrop anchor: missing Timeline PPtr
+原背景挂点：无法核对唯一原 EX 导演|元の背景の接続先：元の EX ディレクターを特定できません|원본 배경 연결 지점: 원래 EX 디렉터를 특정할 수 없습니다|Original backdrop anchor: unable to identify a unique EX director
+原背景挂点：原导演中重复绑定|元の背景の接続先：元のディレクターに重複するバインドがあります|원본 배경 연결 지점: 원래 디렉터에 바인딩이 중복됩니다|Original backdrop anchor: duplicate director binding
+原背景挂点 PPtr 未解析|元の背景の接続先 PPtr を解決できません|원본 배경 연결 지점의 PPtr을 확인할 수 없습니다|Original backdrop anchor PPtr unresolved
+原背景挂点不是 GameObject|元の背景の接続先が GameObject ではありません|원본 배경 연결 지점이 GameObject가 아닙니다|Original backdrop anchor is not a GameObject
+原背景挂点不在当前演员预制体|元の背景の接続先が現在のキャラプレハブ内にありません|현재 캐릭터 프리팹에 원본 배경 연결 지점이 없습니다|Original backdrop anchor is outside the current actor prefab
+原背景挂点依赖暂未验证的角色骨架|元の背景の接続先が未確認のキャラリグを参照しています|원본 배경 연결 지점이 확인되지 않은 캐릭터 리그를 참조합니다|Original backdrop anchor needs an unverified character rig
+原背景挂点缺少原父级|元の背景の接続先に親ノードがありません|원본 배경 연결 지점에 상위 노드가 없습니다|Missing parent of original backdrop anchor
+本机场景组件未解析|端末内のシーンコンポーネントを解決できません|기기 내 장면 컴포넌트를 확인할 수 없습니다|Unresolved local scene component
+本机场景 Transform 未解析|端末内のシーンの Transform を解決できません|기기 내 장면의 Transform을 확인할 수 없습니다|Unresolved local scene Transform
+本机场景节点未解析|端末内のシーンノードを解決できません|기기 내 장면 노드를 확인할 수 없습니다|Unresolved local scene node
+原场景存在非刚体导演轨道|元のシーンに変形を伴うディレクタートラックがあります|원본 장면에 강체가 아닌 디렉터 트랙이 있습니다|The original scene has a non-rigid director track
+本机场景材质引用异常|端末内のシーンのマテリアル参照が無効です|기기 내 장면의 머티리얼 참조가 잘못됐습니다|Invalid local scene material reference
+本机场景贴图引用未解析|端末内のシーンのテクスチャ参照を解決できません|기기 내 장면의 텍스처 참조를 확인할 수 없습니다|Unresolved local scene texture reference
+本机场景贴图体积超出预算|端末内のシーンテクスチャが大きすぎます|기기 내 장면 텍스처가 너무 큽니다|A local scene texture exceeds the size limit
+本机场景贴图数量超出预算|端末内のシーンのテクスチャが多すぎます|기기 내 장면 텍스처가 너무 많습니다|Too many local scene textures
+本机场景贴图总量超出预算|端末内のシーンのテクスチャ合計容量が上限を超えています|기기 내 장면의 전체 텍스처 용량이 한도를 초과했습니다|Local scene textures exceed the total limit
+未找到本机钢琴控制根|端末内のピアノ制御ルートが見つかりません|기기에서 피아노 제어 루트를 찾을 수 없습니다|Local piano control root not found
+本机钢琴 Control 绑定不完整|端末内のピアノの Control バインドが不完全です|기기 내 피아노의 Control 바인딩이 불완전합니다|Incomplete local piano Control binding
+本机钢琴控制缺少明确的背景分支|端末内のピアノ制御で背景の分岐を特定できません|기기 내 피아노 제어에서 배경 분기를 특정할 수 없습니다|No unique backdrop branch in the local piano control
+本机房间存在多个同名粒子分支|端末内の部屋に同名のパーティクル分岐が複数あります|기기 내 방에 이름이 같은 파티클 분기가 여러 개 있습니다|Duplicate particle branch names in the local room
+本机场景层级重复或超出工作台预算|端末内のシーン階層が重複または上限を超えています|기기 내 장면 계층이 중복되거나 작업대 한도를 초과했습니다|Local scene hierarchy repeats or exceeds the workbench limit
+本机场景父变换引用不匹配|端末内のシーンの親 Transform 参照が一致しません|기기 내 장면의 상위 Transform 참조가 일치하지 않습니다|Local scene parent Transform mismatch
+本机背景粒子分支并非独立|端末内の背景のパーティクル分岐を分離できません|기기 내 배경의 파티클 분기를 분리할 수 없습니다|Local backdrop particle branch is not independent
+本机背景需独立动态组件|端末内の背景には個別の動的コンポーネントが必要です|기기 내 배경에 별도의 동적 컴포넌트가 필요합니다|Local backdrop needs a separate dynamic component
+本机场景网格引用未解析或超出预算|端末内のシーンメッシュを解決できないか、上限を超えています|기기 내 장면 메시 참조를 확인할 수 없거나 한도를 초과했습니다|Local scene mesh is unresolved or exceeds the limit
+本机场景材质引用未解析|端末内のシーンのマテリアル参照を解決できません|기기 내 장면의 머티리얼 참조를 확인할 수 없습니다|Unresolved local scene material reference
+本机背景没有可解析的带贴图网格|端末内の背景に読み込めるテクスチャ付きメッシュがありません|기기 내 배경에 읽을 수 있는 텍스처 메시가 없습니다|No readable textured mesh in the local backdrop
+本机背景层级和网格坐标不一致|端末内の背景の階層とメッシュ座標が一致しません|기기 내 배경의 계층과 메시 좌표가 일치하지 않습니다|Local backdrop hierarchy and mesh coordinates disagree
+本机背景变换无效|端末内の背景の変換が無効です|기기 내 배경의 변환이 잘못됐습니다|Invalid local backdrop transform
+本机背景模型不适合工作台刚体预览|端末内の背景は作業台での剛体プレビューに対応していません|기기 내 배경은 작업대의 강체 미리보기를 지원하지 않습니다|This local backdrop does not support a rigid workbench preview
+独立景深权重轨道|独立した被写界深度のウェイトトラック|독립 피사계 심도 가중치 트랙|Separate depth-of-field weight track
+独立灯光轨道|独立したライトトラック|독립 조명 트랙|Separate light track
+需原包演出|元データで再生してください|원본 연출로 재생하세요|Use original playback
+资源无效|リソースが無効です|리소스가 잘못됐습니다|Invalid asset
+不可用|利用不可|사용 불가|Unavailable
+随机颜色|ランダムカラー|임의 색상|Random color
+提起和放下必须使用同一演员|持ち上げるキャラと降ろすキャラは同じにしてください|들어 올릴 때와 내려놓을 때는 같은 캐릭터를 사용하세요|Pick-up and release must use the same actor
+换人索引字段不完整|配役変更の索引に必要な項目がありません|배역 변경 색인에 필요한 항목이 없습니다|Missing recast index fields
+换人索引有重复条目|配役変更の索引に重複があります|배역 변경 색인에 중복 항목이 있습니다|Duplicate recast entries
+本机动画时间无效|端末内のアニメーションの時間が無効です|기기 내 애니메이션 시간이 잘못됐습니다|Invalid local animation time
+缺少钢琴子时间轴绑定|ピアノのサブタイムラインがバインドされていません|피아노 하위 타임라인 바인딩이 없습니다|Missing piano sub-timeline binding
+动作曲线列数不匹配|モーションカーブの列数が一致しません|동작 곡선의 열 수가 일치하지 않습니다|Motion curve column count mismatch
+无法计算导演镜头的槽位变换|演出カメラのスロット変換を計算できません|연출 카메라의 슬롯 변환을 계산할 수 없습니다|Cannot calculate the director camera slot transform
+此角色缺少 EX 镜头|このキャラには EX カメラがありません|이 캐릭터에 EX 카메라가 없습니다|No EX camera for this character
+Unity 数据长度越界|Unity データの長さが範囲外です|Unity 데이터 길이가 범위를 벗어났습니다|Unity data length is out of range
+不支持的 UnityFS 资源包|未対応の UnityFS バンドルです|지원하지 않는 UnityFS 번들입니다|Unsupported UnityFS bundle
+未知 Unity serialized file 版本|不明な Unity シリアライズファイルのバージョンです|알 수 없는 Unity 직렬화 파일 버전입니다|Unknown Unity serialized file version
+资源缺少类型树|リソースに型ツリーがありません|리소스에 타입 트리가 없습니다|Asset type tree missing
+未知顶点分量|不明な頂点成分です|알 수 없는 정점 구성 요소입니다|Unknown vertex component
+请先退出当前 Unity 演出|現在の Unity 再生を終了してください|먼저 현재 Unity 연출을 종료하세요|Exit the current Unity playback first
+当前服缺少演出资源包|このサーバーに演出用バンドルがありません|현재 서버에 연출 번들이 없습니다|No cutscene bundle in this region
+请从工作室重新选择 EX Cut-in|スタジオで EX カットインを選び直してください|스튜디오에서 EX 컷인을 다시 선택하세요|Select the EX cut-in again in the studio
+演员 A 缺少面部材质|キャラ A に顔のマテリアルがありません|캐릭터 A에 얼굴 머티리얼이 없습니다|Actor A is missing the face material
+缺少面部材质|顔のマテリアルがありません|얼굴 머티리얼이 없습니다|Missing face material
+演员 A 缺少眼睛贴图|キャラ A に目のテクスチャがありません|캐릭터 A에 눈 텍스처가 없습니다|Actor A is missing the eye texture
+动作 C 缺少嘴型图集|モーション C に口形のアトラスがありません|동작 C에 입 모양 아틀라스가 없습니다|Motion C is missing the mouth atlas
+缺少本机嘴型图集|端末内に口形のアトラスがありません|기기에 입 모양 아틀라스가 없습니다|Local mouth atlas missing
+演员 A 缺少双眼 UV 数据|キャラ A に両目の UV データがありません|캐릭터 A에 두 눈의 UV 데이터가 없습니다|Actor A is missing UV data for both eyes
+缺少本机面部贴图|端末内に顔のテクスチャがありません|기기에 얼굴 텍스처가 없습니다|Local face texture missing
+无法解码 GLB 面部贴图|GLB の顔テクスチャをデコードできません|GLB 얼굴 텍스처를 디코딩할 수 없습니다|Cannot decode the GLB face texture
+GLB 面部贴图尺寸不匹配|GLB の顔テクスチャのサイズが一致しません|GLB 얼굴 텍스처 크기가 일치하지 않습니다|GLB face texture dimensions do not match
+不支持的面部贴图格式|未対応の顔テクスチャ形式です|지원하지 않는 얼굴 텍스처 형식입니다|Unsupported face texture format
+面部贴图解码失败|顔テクスチャのデコードに失敗しました|얼굴 텍스처 디코딩에 실패했습니다|Face texture decoding failed
+演出目录中没有此资源|演出カタログにリソースがありません|연출 목록에 이 리소스가 없습니다|Asset not found in the cutscene catalog
+无效面部贴图尺寸|顔テクスチャのサイズが無効です|얼굴 텍스처 크기가 잘못됐습니다|Invalid face texture size
+面部贴图数据不完整|顔テクスチャのデータが不完全です|얼굴 텍스처 데이터가 불완전합니다|Incomplete face texture data
+无法从游戏目录读取 UnityFS 文件头|ゲームのフォルダーから UnityFS ヘッダーを読み取れません|게임 폴더에서 UnityFS 헤더를 읽을 수 없습니다|Cannot read the UnityFS header from the game directory
+UnityFS 文件可读|UnityFS ファイルを読み取れます|UnityFS 파일을 읽을 수 있습니다|UnityFS file is readable
+缺少本机演出映射|端末内の演出の対応情報がありません|기기 내 연출 매핑이 없습니다|Missing local cutscene mapping
+缺少本机镜头|端末内にカメラがありません|기기에 카메라가 없습니다|Missing local camera
+{id} 秒|{id} 秒|{id}초|{id} s
+使用工作室标准 URP，游戏的全局渲染配置尚未载入|スタジオの標準 URP を使用しています。ゲーム全体の描画設定は読み込まれていません。|스튜디오의 기본 URP를 사용합니다. 게임의 전역 렌더링 설정은 적용되지 않았습니다.|Using Studio’s standard URP. The game’s global rendering settings are unavailable.
+{n} 个原角色组件缺少游戏脚本|元のキャラクターのコンポーネント {n} 件にゲームのスクリプトがありません|원본 캐릭터의 구성 요소 {n}개에 게임 스크립트가 없습니다|Game scripts missing for {n} components of the original character
+{n} 条显隐轨没有绑定对象|表示切替トラック {n} 本に対象がありません|표시 전환 트랙 {n}개에 대상이 없습니다|Visibility tracks with no target · {n}
+找不到原角色的动作轨道|元のキャラクターのモーショントラックが見つかりません|원본 캐릭터의 동작 트랙을 찾지 못했습니다|Could not find the original character’s animation track
+多条轨道使用了相同的角色动作|複数のトラックで同じモーションが使われています|여러 트랙이 같은 캐릭터 동작을 사용합니다|Several tracks use the same character motion
+原动作没有绑定到角色骨架|元のモーションがキャラクターの骨格に紐付いていません|원본 동작이 캐릭터의 골격에 연결되지 않았습니다|The original motion is not bound to the character’s rig
+多个模型匹配同一套角色骨架|複数のモデルが同じ骨格に一致します|여러 모델이 같은 캐릭터 골격과 일치합니다|Several models match the same rig
+无法换人，请用原角色播放|キャラクターを変更できません。元のキャラクターで再生してください。|캐릭터를 교체할 수 없습니다. 원래 캐릭터로 재생하세요.|Could not switch characters. Play with the original character.
+仅身体预览|ボディのみのプレビュー|신체만 미리 보기|Body preview only
+换入演员光环未能核实，暂不导出|変更後のキャラクターのヘイローを確認できないため、書き出せません|교체한 캐릭터의 헤일로를 확인할 수 없어 내보낼 수 없습니다|Cannot export because the new character’s halo could not be verified
+原演出没有已证光环显隐，暂不导出|元の演出のヘイロー表示を確認できないため、書き出せません|원본 연출의 헤일로 표시 여부를 확인할 수 없어 내보낼 수 없습니다|Cannot export because the original halo’s visibility is unknown
+个人光环绑定或材质未能核实，暂不导出|ヘイローの取り付け位置またはマテリアルを確認できないため、書き出せません|헤일로의 연결 위치 또는 재질을 확인할 수 없어 내보낼 수 없습니다|Cannot export because the halo attachment or material is unknown
+正在准备演出镜头|演出カメラを準備中|연출 카메라 준비 중|Preparing cutscene camera
+正在读取本机演出依赖|端末内の演出に必要なデータを読み込み中|기기 내 연출에 필요한 데이터를 읽는 중|Reading local cutscene dependencies
+请先选择供体模型 C|先に参照モデル C を選択してください|먼저 제공 모델 C를 선택하세요|Select donor model C first
+正在读取本机国服|端末内の中国版を読み込み中|기기 내 중국 서버 데이터를 읽는 중|Reading local CN assets
+正在读取本机日服|端末内の日本版を読み込み中|기기 내 일본 서버 데이터를 읽는 중|Reading local JP assets
+正在读取本机国服 EX|端末内の中国版 EX を読み込み中|기기 내 중국 서버 EX 데이터를 읽는 중|Reading local CN EX assets
+正在读取本机日服 EX|端末内の日本版 EX を読み込み中|기기 내 일본 서버 EX 데이터를 읽는 중|Reading local JP EX assets
+{n} 个节点|{n} ノード|노드 {n}개|Nodes: {n}
+{n} 个导演时间轴|演出タイムライン {n} 件|연출 타임라인 {n}개|Director timelines: {n}
+本机房间独立粒子发射器 {n} 个；完整特效请用原包演出|部屋の独立パーティクル放出元：{n} 個。すべての効果を見るには元データで再生してください|방의 독립 파티클 방출기 {n}개. 모든 효과를 보려면 원본 연출을 재생하세요|Separate particle emitters in this room: {n}. Use original playback for full effects.
+演员 {id} 不属于当前服，请使用工作台预览|キャラ {id} は別サーバーです。作業台でプレビューしてください|캐릭터 {id}의 서버가 다릅니다. 작업대에서 미리 보세요|Actor {id} is from another region. Preview it in the workbench.
+供体 {id} 不属于当前服，请使用工作台预览|参照モデル {id} は別サーバーです。作業台でプレビューしてください|제공 모델 {id}의 서버가 다릅니다. 작업대에서 미리 보세요|Donor {id} is from another region. Preview it in the workbench.
+道具动画与 {id} 不匹配|小物のアニメーションが {id} と一致しません|소품 애니메이션이 {id}와 일치하지 않습니다|The prop animation does not match {id}
+不支持的 UnityFS 压缩方式 {n}|未対応の UnityFS 圧縮方式：{n}|지원하지 않는 UnityFS 압축 방식: {n}|Unsupported UnityFS compression method: {n}
+未知 Unity 公共字符串偏移 {n}|不明な Unity 共通文字列オフセット：{n}|알 수 없는 Unity 공용 문자열 오프셋: {n}|Unknown Unity common string offset: {n}
+不支持的面部贴图格式 {n}|未対応の顔テクスチャ形式：{n}|지원하지 않는 얼굴 텍스처 형식: {n}|Unsupported face texture format: {n}
+编码器长时间没有响应|エンコーダーが長時間応答しません|인코더가 오랫동안 응답하지 않습니다|The encoder stopped responding.
+实际帧数|出力フレーム数：|출력 프레임 수:|Output frames:
+H.264 帧时间无效|H.264 のフレーム時刻が不正です|H.264 프레임 타임스탬프가 올바르지 않습니다|Invalid H.264 frame timestamp.
+H.264 输入画布不完整|H.264 の入力サーフェスを準備できません|H.264 입력 서피스를 준비하지 못했습니다|Couldn't prepare the H.264 input surface.
+无法复制 H.264 输入帧|H.264 の入力フレームをコピーできません|H.264 입력 프레임을 복사하지 못했습니다|Couldn't copy the H.264 input frame.
+设备没有可录制的 ES 3 画布|この端末に録画可能な OpenGL ES 3 サーフェスがありません|이 기기에서 녹화에 사용할 OpenGL ES 3 서피스를 찾을 수 없습니다|This device has no recordable OpenGL ES 3 surface.
+H.264 尚未提供输出格式|H.264 エンコーダーから出力形式が通知されていません|H.264 인코더가 출력 형식을 제공하지 않았습니다|The H.264 encoder didn't report an output format.
+VP8 帧时间无效|VP8 のフレーム時刻が不正です|VP8 프레임 타임스탬프가 올바르지 않습니다|Invalid VP8 frame timestamp.
+VP8 颜色与透明通道未同步|VP8 の色とアルファのフレームが同期していません|VP8 색상 프레임과 알파 프레임이 서로 맞지 않습니다|VP8 color and alpha frames are out of sync.
+VP8 首帧不是关键帧|VP8 の先頭フレームがキーフレームではありません|VP8의 첫 프레임이 키프레임이 아닙니다|The first VP8 frame isn't a keyframe.
+设备编码器未提供 YUV 输入面|端末のエンコーダーから YUV 入力画像を取得できません|기기 인코더가 YUV 입력 이미지를 제공하지 않았습니다|The device encoder didn't provide a YUV input image.
+捕获帧尺寸与导出设置不匹配|キャプチャしたフレームのサイズが書き出し設定と一致しません|캡처한 프레임 크기가 내보내기 설정과 다릅니다|The captured frame size doesn't match the export settings.
+导出任务仍在结束，请稍后再试|前の書き出しを終了しています。少し待ってからお試しください|이전 내보내기 작업을 마치는 중입니다. 잠시 후 다시 시도하세요.|Finishing the previous export. Try again shortly.
+Unity 演出加载失败|Unity の演出を読み込めませんでした|Unity 연출을 불러오지 못했습니다|Couldn't load the Unity cut-in.
+不支持的 GLB 属性|この GLB 属性には対応していません|지원하지 않는 GLB 속성입니다|Unsupported GLB attribute.
+未知 GLB 分量类型|不明な GLB コンポーネント型です|알 수 없는 GLB 구성 요소 형식입니다|Unknown GLB component type.
+GLB sparse 索引无效|GLB のスパースインデックスが不正です|GLB 희소 인덱스가 올바르지 않습니다|Invalid GLB sparse indices.
+GLB 节点层级无效|GLB のノード階層が不正です|GLB 노드 계층 구조가 올바르지 않습니다|Invalid GLB node hierarchy.
+无法解码 GLB 贴图|GLB のテクスチャをデコードできません|GLB 텍스처를 디코딩하지 못했습니다|Couldn't decode a GLB texture.
+当前 GLB 仅支持三角网格|GLB では三角形メッシュのみ利用できます|GLB는 삼각형 메시만 지원합니다|Only triangle meshes are supported in GLB files.
+GLB 未包含可用的骨骼动作|この GLB に利用できるボーンアニメーションがありません|이 GLB에 사용할 수 있는 뼈대 애니메이션이 없습니다|No usable skeletal animations in this GLB.
+GLB 未包含角色网格|この GLB にキャラクターメッシュがありません|이 GLB에 캐릭터 메시가 없습니다|This GLB has no character mesh.
+日服缺少 Unity 依赖目录|日本版の Unity 依存関係カタログがありません|일본 서버의 Unity 종속성 카탈로그가 없습니다|JP Unity dependency catalog missing
+国服缺少 Unity 依赖目录|中国版の Unity 依存関係カタログがありません|중국 서버의 Unity 종속성 카탈로그가 없습니다|CN Unity dependency catalog missing
+日服缺少此资源|日本版にこのリソースがありません|일본 서버에 이 리소스가 없습니다|This asset is unavailable in JP
+国服缺少此资源|中国版にこのリソースがありません|중국 서버에 이 리소스가 없습니다|This asset is unavailable in CN
+日服缺少依赖包|日本版に必要なバンドルがありません|일본 서버에 필요한 번들이 없습니다|Dependency bundle missing in JP
+国服缺少依赖包|中国版に必要なバンドルがありません|중국 서버에 필요한 번들이 없습니다|Dependency bundle missing in CN
+缺少预制体包|プレハブのバンドルがありません|프리팹 번들이 없습니다|Prefab bundle missing
+缺少预制体|プレハブがありません|프리팹이 없습니다|Prefab missing
+缺少本机网格包|端末にメッシュバンドルがありません|기기에 메시 번들이 없습니다|Local mesh bundle missing
+缺少子时间轴绑定|子タイムラインのバインド先がありません|하위 타임라인 바인딩이 없습니다|Nested timeline binding missing
+缺少对应的模型根节点|対応するモデルのルートノードがありません|일치하는 모델 루트 노드가 없습니다|Matching model root node missing
+日服 Unity 依赖目录缺少资源|日本版の Unity 依存関係カタログにリソースがありません|일본 서버의 Unity 종속성 카탈로그에 리소스가 없습니다|Asset not found in the JP Unity dependency catalog
+国服 Unity 依赖目录缺少资源|中国版の Unity 依存関係カタログにリソースがありません|중국 서버의 Unity 종속성 카탈로그에 리소스가 없습니다|Asset not found in the CN Unity dependency catalog
+当前服缺少模型根节点|現在のサーバーにモデルのルートノードがありません|현재 서버에 모델 루트 노드가 없습니다|Model root node missing in this region
+当前服缺少角色骨架|現在のサーバーにキャラクターのリグがありません|현재 서버에 캐릭터 리그가 없습니다|Character rig missing in this region
+当前服缺少网格|現在のサーバーにメッシュがありません|현재 서버에 메시가 없습니다|Mesh missing in this region
+当前服缺少光环跟随节点|現在のサーバーに光輪の追従先がありません|현재 서버에 헤일로 추적 노드가 없습니다|Halo attachment node missing in this region
+当前服缺少材质|現在のサーバーにマテリアルがありません|현재 서버에 머티리얼이 없습니다|Material missing in this region
+当前服缺少可渲染网格|現在のサーバーに表示できるメッシュがありません|현재 서버에 렌더링할 수 있는 메시가 없습니다|No renderable mesh in this region
+当前服缺少贴图|現在のサーバーにテクスチャがありません|현재 서버에 텍스처가 없습니다|Texture missing in this region
+缺少顶点位置|メッシュに頂点位置データがありません|메시에 정점 위치 데이터가 없습니다|Mesh vertex positions missing
+暂不支持此网格拓扑|このメッシュのトポロジーには未対応です|이 메시 토폴로지는 아직 지원하지 않습니다|This mesh topology is not supported
+当前服缺少嘴型图集|現在のサーバーに口形テクスチャアトラスがありません|현재 서버에 입 모양 텍스처 아틀라스가 없습니다|Mouth texture atlas missing in this region
+不支持多帧形态|複数フレームのブレンドシェイプには未対応です|다중 프레임 블렌드 셰이프는 지원하지 않습니다|Multi-frame blend shapes are not supported
+当前服缺少 EX 依赖包|現在のサーバーに EX の依存バンドルがありません|현재 서버에 EX 종속 번들이 없습니다|EX dependency bundle missing in this region
+不支持的 Addressables 二进制目录版本|この Addressables バイナリカタログのバージョンには未対応です|이 Addressables 바이너리 카탈로그 버전은 지원하지 않습니다|Unsupported Addressables binary catalog version
+国服 Unity 依赖目录缺少 catalog_Remote.json|中国版の Unity 依存関係カタログに catalog_Remote.json がありません|중국 서버의 Unity 종속성 카탈로그에 catalog_Remote.json이 없습니다|catalog_Remote.json is missing from the CN Unity dependency catalog
+家具包缺少片段|家具パックにクリップがありません|가구 팩에 클립이 없습니다|Clip missing from the furniture pack
+家具包缺少角色片段|家具パックにキャラクターのクリップがありません|가구 팩에 캐릭터 클립이 없습니다|Character clip missing from the furniture pack
+家具包缺少文件|家具パックにファイルがありません|가구 팩에 파일이 없습니다|File missing from the furniture pack
+镜面帧缓冲不可用|鏡の描画バッファを使用できません|거울 반사용 프레임 버퍼를 사용할 수 없습니다|Mirror framebuffer unavailable
+联合补片缺少本服来源|追加の連携クリップに現在のサーバーの出典がありません|추가 연계 클립의 현재 서버 원본이 없습니다|Supplemental joint clip has no source in this region
+联合补片与动作源不匹配|追加の連携クリップがモーション提供元と一致しません|추가 연계 클립이 모션 원본과 일치하지 않습니다|Supplemental joint clip does not match its motion source
+联合成员|連携メンバー|연계 멤버|Joint member
+H.264 实际帧数 {n} / {total}|H.264 の出力フレーム数：{n} / {total}|H.264 출력 프레임 수: {n} / {total}|H.264 output frames: {n} / {total}
+VP8 实际帧数 {n} / {total}|VP8 の出力フレーム数：{n} / {total}|VP8 출력 프레임 수: {n} / {total}|VP8 output frames: {n} / {total}
+槽 {n}|スロット {n}|슬롯 {n}|Slot {n}
+联合成员 {n}|合同メンバー {n}|합동 멤버 {n}|Joint member {n}
+缺少预制体 {path}|プレハブがありません：{path}|프리팹 없음: {path}|Missing prefab: {path}
+缺少联合片段 {id}|合同クリップがありません：{id}|합동 클립 없음: {id}|Missing joint clip: {id}
+缺少角色 {id}|キャラクターがありません：{id}|캐릭터 없음: {id}|Missing actor: {id}
+缺少战斗动作 {id}|戦闘モーションがありません：{id}|전투 모션 없음: {id}|Missing battle motion: {id}
+缺少导演时间轴 {id}|ディレクターのタイムラインがありません：{id}|디렉터 타임라인 없음: {id}|Missing director timeline: {id}
+缺少家具动画 {id}|家具アニメーションがありません：{id}|가구 애니메이션 없음: {id}|Missing furniture animation: {id}
+缺少子时间轴绑定 {id}|子タイムラインのバインドがありません：{id}|하위 타임라인 바인딩 없음: {id}|Missing child timeline binding: {id}
+房间录制轨不是原生 AnimationTrack|背景の記録トラックがネイティブの AnimationTrack ではありません|배경 기록 트랙이 원본 AnimationTrack이 아닙니다|The recorded room track is not a native AnimationTrack
+房间录制轨含独立混合或非默认位置偏移|背景トラックに個別のブレンドまたは位置オフセットがあります|배경 트랙에 별도 블렌드 또는 위치 오프셋이 있습니다|The room track has independent blending or a position offset
+房间录制轨需要 AvatarMask|背景トラックには AvatarMask が必要です|배경 트랙에 AvatarMask가 필요합니다|The room track requires an AvatarMask
+房间录制轨含旋转偏移|背景トラックに回転オフセットがあります|배경 트랙에 회전 오프셋이 있습니다|The room track has a rotation offset
+房间录制轨需原生外推|背景トラックにはネイティブの外挿が必要です|배경 트랙에 원본 외삽 처리가 필요합니다|The room track needs native extrapolation
+原房间录制片段未解析|背景の記録クリップを解決できません|배경 기록 클립을 확인할 수 없습니다|The recorded room clip could not be resolved
+原房间录制片段类型或大小异常|背景の記録クリップの型またはサイズが不正です|배경 기록 클립의 유형 또는 크기가 올바르지 않습니다|Invalid room clip type or size
+原房间录制含事件或旧版动画语义|背景の記録にはイベントまたは旧形式のアニメーションが含まれます|배경 기록에 이벤트나 레거시 애니메이션이 있습니다|The room clip contains events or legacy animation
+本机房间录制路径不唯一|背景の記録パスを一意に特定できません|배경 기록 경로가 여러 개입니다|The room track path is ambiguous
+本机房间录制曲线数量异常|背景のアニメーションカーブ数が不正です|배경 애니메이션 곡선 수가 올바르지 않습니다|Invalid number of room animation curves
+原房间录制目标 CRC32 未解析|背景の記録対象を CRC32 から特定できません|배경 기록 대상의 CRC32를 확인할 수 없습니다|Could not resolve the recorded room target by CRC32
+原房间录制有尚未支持的属性|背景の記録に未対応のプロパティがあります|배경 기록에 아직 지원하지 않는 속성이 있습니다|The room clip uses unsupported properties
+原房间录制没有实际建筑曲线|建物のアニメーションカーブがありません|건물 애니메이션 곡선이 없습니다|No building animation curves in this recording
+原房间录制采样时长或曲线无效|背景記録のサンプリング時間またはカーブが無効です|배경 기록의 샘플 시간 또는 곡선이 올바르지 않습니다|Invalid room animation timing or curve
+本机房间存在不唯一的原录制绑定|背景の記録先が複数あります|배경 기록 바인딩이 여러 개입니다|Multiple original room track bindings found
+本机背景需独立动态组件 class{n}|ローカル背景に個別の動的コンポーネントが必要です（クラス {n}）|로컬 배경에 별도 동적 컴포넌트가 필요합니다(클래스 {n})|The local backdrop needs a separate dynamic component (class {n})
+{n} 字节|{n} バイト|{n}바이트|{n} bytes
+缺少武器|武器がありません|무기 없음|Missing weapon
+缺少光环|ヘイローがありません|헤일로 없음|Missing halo
+{id} 缺少武器|{id} に武器がありません|{id}에 무기가 없습니다|{id} has no weapon
+{id} 缺少光环|{id} にヘイローがありません|{id}에 헤일로가 없습니다|{id} has no halo
+正在读取本机|ローカルデータを読み込み中|기기 리소스 읽는 중|Reading local assets
+本机原演员绑定不明确|元の出演者をこの端末のデータから一意に特定できません|기기의 원본 출연자 연결을 하나로 확인할 수 없습니다|The original performer binding could not be uniquely identified
+未验证本机原演员挂点|元の出演者のアタッチ先を確認できません|기기에 있는 원본 출연자의 부착점을 확인하지 못했습니다|The original local performer’s attachment point could not be verified
+原嵌套演员与战斗骨架不同，暂不支持连播|元の演出と戦闘ではリグが異なるため、連続再生には未対応です|원본 연출과 전투에 쓰이는 리그가 달라 연속 재생을 지원하지 않습니다|The original cut-in and battle animation use different rigs and cannot be chained
+用原角色播放|元のキャラクターで再生|원래 캐릭터로 재생|Play original cast
+用当前角色播放|現在のキャラクターで再生|현재 캐릭터로 재생|Play current cast
+单独播放技能动作|スキル動作だけを再生|스킬 동작만 재생|Play skill motion separately
+连播 EX 特写与技能|EX カットインとスキルを連続再生|EX 컷인과 스킬 이어 재생|Chain EX cut-in and skill
+Unity 原生单段|Unity で単独再生|Unity 기본 단일 재생|Native Unity clip
+工作台连播|ワークスペースで連続再生|작업대 이어 재생|Workbench sequence
+工作台技能动作|ワークスペースでスキル動作|작업대 스킬 동작|Workbench skill motion
+工作台动作预览|ワークスペースで動作をプレビュー|작업대 동작 미리보기|Workbench motion preview
+优先 Unity 原生单段，缺镜头时可尝试工作台预览|単独再生は Unity 優先。カメラがない場合はワークスペースでプレビューを試みます。|단일 재생은 Unity를 우선 사용합니다. 카메라가 없으면 작업대 미리보기를 시도합니다.|Prefer native Unity for one clip. If the camera is missing, try a workbench preview.
+工作台连播 EX 特写与技能|ワークスペースで EX カットインとスキルを連続再生|작업대에서 EX 컷인과 스킬 이어 재생|Chain EX cut-in and skill on the workbench
+可拖动和导出，暂不支持 Unity 原生连播|シーク・書き出しに対応。Unity での連続再生には未対応です。|탐색 및 내보내기 가능. Unity 기본 이어 재생은 아직 지원하지 않습니다.|Scrub and export here. Native Unity sequences are not supported yet.
+在工作台单独播放技能动作|ワークスペースでスキル動作のみを再生|작업대에서 스킬 동작만 재생|Play skill motion alone on the workbench
+技能特写（优先 Unity）|スキルカットイン（Unity 優先）|스킬 컷인 (Unity 우선)|Skill cut-in (prefer Unity)
+在工作台连播，可拖动和导出|ワークスペースで連続再生します。シークや書き出しもできます。|작업대에서 이어 재생하며 탐색과 내보내기를 지원합니다.|Play both clips on the workbench, scrub the timeline and export.
+此构建未包含 Unity 播放器，不能播放本机原演出|このビルドでは元の演出用の Unity プレイヤーが利用できません。|이 빌드에는 원본 연출에 필요한 Unity 플레이어가 없습니다.|This build has no Unity player for original cut-ins.
+此入口不能启动本机原演出|この画面から元の演出を起動できません。|이 화면에서는 원본 연출을 시작할 수 없습니다.|This entry cannot launch an original cut-in.
+缺少本机演出或技能动作|元の演出またはスキル動作がありません。|원본 연출 또는 스킬 동작이 없습니다.|No original cut-in or separate skill motion was selected.
+原演出暂只支持更换选中的主角|元の演出では現在、選択した主役のみ変更できます。|원본 연출에서는 현재 선택한 주역만 바꿀 수 있습니다.|Original cut-ins currently support replacing only the selected lead.
+原演出换人需要同服已安装角色|元の演出のキャスト変更には同じサーバーにインストールされたキャラクターが必要です。|원본 연출의 캐스트를 바꾸려면 같은 서버에 설치된 캐릭터가 필요합니다.|Replacing the cast in an original cut-in requires a character installed for the same server.
+Unity 播放器版本不支持本机原演出换人|この Unity プレイヤーは元の演出のキャスト変更に対応していません。|이 Unity 플레이어는 원본 연출의 캐스트 변경을 지원하지 않습니다.|This Unity player version does not support recasting original cut-ins.
+预览格式|プレビュー形式|미리 보기 형식|Preview format
+透明底（保留布景）|透明背景（セットは残す）|투명 배경 (세트 유지)|Clear backdrop (keep scenery)
+仅角色（透明贴纸）|キャラのみ（透明ステッカー）|캐릭터만 (투명 스티커)|Character only (transparent sticker)
+仅导出所选角色和已确认属于该角色的光环，不含舞台、配角和额外道具。|選択したキャラと本人のものと確認できたヘイローのみを書き出します。ステージ、他のキャラ、追加の小道具は含みません。|선택한 캐릭터와 해당 캐릭터의 것으로 확인된 헤일로만 내보냅니다. 무대, 다른 캐릭터, 추가 소품은 제외됩니다.|Exports only the selected character and their verified halo. No stage, other characters or extra props.
+当前镜头无法单独导出角色，请改用原场景导出。|このカットではキャラのみの書き出しができません。元のシーンを書き出してください。|이 장면에서는 캐릭터만 내보낼 수 없습니다. 원본 장면으로 내보내세요.|This shot cannot isolate the character. Export the original scene instead.
+未验证本机剧情场景绑定|端末内のストーリーシーンとの紐付けを確認できません|기기 내 스토리 장면 연결을 확인하지 못했습니다|Could not verify the local story scene binding.
+UnityFS 展开大小超限|UnityFS の展開サイズが上限を超えています|UnityFS 압축 해제 크기가 제한을 초과했습니다|The uncompressed UnityFS data exceeds the size limit.
+缺少本机原 EX 时间轴|端末内に元の EX タイムラインがありません|기기에 원본 EX 타임라인이 없습니다|The original EX timeline is missing on this device.
+原 EX 时间轴与当前安装资源不一致，请重新选择本机资源|元の EX タイムラインがインストール済みのデータと一致しません。端末内のデータを選び直してください。|원본 EX 타임라인이 설치된 리소스와 일치하지 않습니다. 기기에서 리소스를 다시 선택하세요.|The original EX timeline does not match the installed data. Select the local resources again.
+本机原 EX 时间轴所在包与游戏目录不一致|端末内の元の EX タイムラインのバンドルがゲームのカタログと一致しません|기기 내 원본 EX 타임라인 번들이 게임 카탈로그와 일치하지 않습니다|The local EX timeline bundle does not match the game catalog.
+当前服缺少唯一原演出资源包|このサーバーの元の演出のバンドルを一つに特定できません|현재 서버에서 원본 연출의 번들을 하나로 특정할 수 없습니다|Could not identify a unique original cut-in bundle for this server.
+缺少本机原角色或时间轴的准确地址。|端末内の元のキャラまたはタイムラインの正確なアドレスがありません。|기기 내 원본 캐릭터 또는 타임라인의 정확한 주소가 없습니다.|The exact local address of the original character or timeline is missing.
+找不到唯一的本机原角色预制体或原 EX 时间轴。|端末内の元のキャラのプレハブまたは元の EX タイムラインを一つに特定できません。|기기 내 원본 캐릭터 프리팹 또는 원본 EX 타임라인을 하나로 특정할 수 없습니다.|Could not identify a unique original character prefab or EX timeline on this device.
+找不到唯一的原 EX 导演节点。|元の EX ディレクターノードを一つに特定できません。|원본 EX 디렉터 노드를 하나로 특정할 수 없습니다.|Could not identify a unique original EX director node.
+缺少原 EX 时间轴或预制体。|元の EX タイムラインまたはプレハブがありません。|원본 EX 타임라인 또는 프리팹이 없습니다.|The original EX timeline or prefab is missing.
+缺少本机原 EX 资源包归属，请重新选择演出。|端末内の元の EX のバンドルを特定できません。演出を選び直してください。|기기 내 원본 EX 번들을 확인할 수 없습니다. 연출을 다시 선택하세요.|Could not identify the local source bundles for the original EX. Select the cut-in again.
+动漫日光|アニメ日光|애니메이션 햇빛|Anime daylight
+日光方向|日光の方向|햇빛 방향|Sun direction
+暗面强度|影の濃さ|그림자 강도|Shade strength
+边缘光|リムライト|림 라이트|Rim light
+曝光|露出|노출|Exposure
+仅镜头|カメラのみ|카메라 전용|Camera only
+保留动作原有背包|モーション元のバッグを表示|원래 동작의 가방 표시|Keep original bag visibility

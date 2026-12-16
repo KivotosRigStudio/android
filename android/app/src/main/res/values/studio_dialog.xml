@@ -1,0 +1,10 @@
+<resources>
+    <style name="StudioPlayerDialogDark" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#68D1FF</item>
+        <item name="android:colorBackgroundFloating">#141E30</item>
+    </style>
+    <style name="StudioPlayerDialogLight" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#007ABD</item>
+        <item name="android:colorBackgroundFloating">#FFFFFF</item>
+    </style>
+</resources>

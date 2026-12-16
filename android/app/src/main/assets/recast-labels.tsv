@@ -1,0 +1,103 @@
+剧情	ストーリー	스토리	Story
+结算	勝利	승리	Victory
+动作	動作	동작	Moves
+同台	共演	합동	Lineup
+演出场次	シーン	장면	Scenes
+单人动作	ソロ動作	개별 동작	Solo clips
+模型内置剧情	モデル内のシーン	모델 내장 장면	Built-in story clips
+多人结算	合同勝利	합동 승리	Group victories
+单人结算	勝利の個別動作	개별 승리 동작	Solo victory clips
+编队提起	つまみ上げ	편성 들기	Pick up
+编队待机	編成待機	편성 대기	Formation idle
+角色动作	キャラ動作	캐릭터 동작	Character
+小游戏	ミニゲーム	미니 게임	Minigames
+猜拳	じゃんけん	가위바위보	Rock paper scissors
+地图动作	フィールド	필드	Field
+潜入行动	潜入作戦	잠입 작전	Undercover
+NPC 动作	NPC 動作	NPC 동작	NPCs
+大厅动作	ロビー	로비	Lobby
+咖啡厅动作	カフェ動作	카페 동작	Cafe moves
+家具互动	家具モーション	가구 상호작용	Furniture
+载具协同	搭乗動作	탑승 동작	Rides
+EX 特写	EX カットイン	EX 컷인	EX cut-ins
+技能施放	スキル発動	스킬 사용	Skills
+模型内置动作	モデル内の動作	모델 내장 동작	Built-in clips
+动作分类	動作の種類	동작 분류	Clip category
+搜索场景、角色或动作…	シーン・キャラ・動作を検索…	장면, 캐릭터, 동작 검색…	Search scenes, actors, clips…
+搜索替换角色…	キャラを検索…	교체할 캐릭터 검색…	Search actors…
+没有匹配的演出	該当する演出はありません	일치하는 연출이 없습니다	No matching clips
+加载更多	さらに表示	더 보기	Load more
+原阵容	元の配役	원본 배역	Original cast
+沿用选角	配役を引継ぐ	배역 유지	Keep cast
+优先保留相同角色，其余按画面顺序分配。单人动作使用当前角色。	同じ役を優先し、残りは表示順に引き継ぎます。ソロは選択中のキャラで再生します。	같은 역할을 먼저 유지하고 나머지는 표시 순서대로 배정합니다. 1인 동작에는 현재 캐릭터를 씁니다.	Keep matching roles, then fill in screen order. Solo clips use the selected actor.
+同章补配	同章から補完	같은 장 보완	Matched set
+估算站位	推定位置	추정 위치	Approx. marks
+播放演出	演出を再生	연출 재생	Play scene
+重新播放	最初から再生	처음부터 재생	Replay
+正在载入演出…	演出を読込中…	연출 불러오는 중…	Loading scene…
+目录加载失败，请重试。	一覧を読み込めません。再試行してください。	목록을 불러올 수 없습니다. 다시 시도하세요.	Could not load the list. Try again.
+演出加载失败，请重试或选择其他片段。	演出を読み込めません。再試行するか別の演出を選んでください。	연출을 불러올 수 없습니다. 다시 시도하거나 다른 장면을 선택하세요.	Could not load this scene. Retry or choose another.
+角色加载失败，请重试或更换角色。	キャラを読み込めません。再試行するか別のキャラを選んでください。	캐릭터를 불러올 수 없습니다. 다시 시도하거나 다른 캐릭터를 선택하세요.	Actor unavailable. Retry or pick another.
+还原头部	頭部を戻す	머리 복원	Reset head
+当前模型的头部无法单独替换，请先换角色。	このモデルは頭部のみの変更に対応していません。先にキャラを変更してください。	이 모델은 머리를 따로 바꿀 수 없습니다. 캐릭터를 먼저 바꿔 주세요.	This model has no separate head. Choose another actor first.
+没有匹配的可替换头部	交換できる頭部が見つかりません	교체 가능한 머리가 없습니다	No matching detachable heads
+头部不兼容或加载失败，已保留原头部。	頭部が非対応か読込に失敗しました。元の頭部を表示中です。	호환되지 않거나 불러올 수 없어 원래 머리를 표시합니다.	Incompatible or unavailable. Original head shown.
+裁剪范围内没有该角色的片段。	指定範囲にこの役の出番がありません。	잘라낸 범위에 캐릭터가 없습니다.	This actor is outside the trim range.
+链接中的演出未能载入，请重新选择。	リンクの演出を読み込めません。選び直してください。	링크의 연출을 불러올 수 없습니다. 다시 선택하세요.	This link did not load. Pick a clip below.
+返回列表	一覧に戻る	목록으로	Back to list
+当前演出	再生中の演出	현재 연출	On stage
+上一个演出	前の演出	이전 연출	Previous clip
+下一个演出	次の演出	다음 연출	Next clip
+出演角色	キャスト	출연 캐릭터	Cast
+换角色	キャラ変更	캐릭터 교체	Actor
+换头	頭部変更	머리 교체	Head
+还原	戻す	복원	Restore
+互换角色	役を交換	배역 교환	Swap actors
+左	左	왼쪽	Left
+右	右	오른쪽	Right
+前排	手前	앞	Front
+主角	主役	주역	Lead
+分身	分身	분신	Copy
+搭档	相手	파트너	Partner
+出场中	出演中	등장 중	Active
+跳到出场	出番へ移動	등장 시점으로	Jump to entry
+演出镜头	演出カメラ	연출 카메라	Scene camera
+角色跟拍	追従カメラ	캐릭터 추적	Track actor
+原始镜头	元のカメラ	원본 카메라	Original camera
+自由镜头	自由カメラ	자유 카메라	Free camera
+全身检查	全身を確認	전신 확인	Inspect body
+面部特写	顔を確認	얼굴 확대	Inspect face
+返回演出	演出に戻る	연출로 복귀	Exit inspection
+原镜头可能对准未载入的另一位角色。	別の役が映ることがあります。	다른 배역을 비출 수 있습니다.	The original camera may point at another role.
+按住学生拖动，松手放下。拖动空白处可旋转视角。	生徒をドラッグして離すと降ろします。背景をドラッグすると視点が回ります。	학생을 끌다가 놓으면 내려옵니다. 빈 곳을 끌면 시점이 회전합니다.	Drag the student to lift them. Release to set them down. Drag the background to orbit.
+提起	つまむ	들기	Lift
+放下	降ろす	내리기	Release
+高度	高さ	높이	Height
+左右	左右	좌우	Across
+添加动作	動作を追加	동작 추가	Add clip
+移除动作	動作を外す	동작 삭제	Remove clip
+编辑同台	共演を編集	합동 편집	Edit lineup
+同台播放	一緒に再生	함께 재생	Play lineup
+选 1 至 4 个动作。同一镜头或同一组结算会自动匹配站位。	動作を1〜4つ選択。同一カットや合同勝利の立ち位置を自動で合わせます。	동작을 1~4개 고르세요. 같은 장면이나 승리 조합은 위치가 자동으로 맞춰집니다.	Pick 1–4 clips. Matching shots and victory groups use their own positions.
+自由同台	自由共演	자유 합동	Custom lineup
+选择动作	動作を選択	동작 선택	Choose clip
+当前角色	選択中のキャラ	현재 캐릭터	Current actor
+查看对应场次	元のシーンへ	원본 장면 보기	Open linked scene
+来源	元の役	원본	Source
+换人	配役	배역	Recast
+提起学生	生徒をつまむ	학생 들기	Pick up student
+换演目录暂不可用	配役一覧を開けません	배역 목록을 열 수 없음	Recast list unavailable
+选择片段	動作を選択	동작 선택	Choose clip
+匹配本机片段	端末の動作を検索	기기 동작 찾기	Find local clip
+本机未安装此资源	端末にこのデータがありません	기기에 리소스가 없음	Not installed on device
+本机动画缺少可用轨道	端末のトラックが見つかりません	기기에 사용 가능한 트랙이 없음	No usable local track
+菜单时长仅供参考，以本机资源为准。	再生時間は端末内のデータに従います。	재생 시간은 기기 데이터에 따라 다릅니다.	Playback uses the installed version.
+上移	上へ	위로	Move up
+下移	下へ	아래로	Move down
+移除片段	動作を削除	동작 제거	Remove clip
+原服没有匹配的剧情镜头	この版に対応するカメラがありません	이 버전에는 일치하는 카메라가 없음	No matching local camera
+未找到本机剧情场景	端末内にシーンがありません	기기에서 장면을 찾을 수 없음	Local story scene unavailable
+同台需要一至四个片段	動作を1〜4個選択	동작 1~4개 선택	Choose 1–4 clips
+已换人	配役を変更しました	배역 변경됨	Cast updated
+当前服缺少所选片段	現在の版にこの動作がありません	현재 서버에 동작이 없음	Selected clip is unavailable on this server
+片段不在同一镜头	クリップは同じカットではありません	클립이 같은 장면에 속하지 않습니다	Clips do not share a shot

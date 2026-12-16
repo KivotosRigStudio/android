@@ -1,0 +1,11 @@
+gradle.beforeProject { p ->
+    if (p.path == ':app') p.pluginManager.withPlugin('com.android.application') {
+        p.androidComponents.finalizeDsl { dsl ->
+            assert dsl.defaultConfig.applicationId == 'io.github.kivotos.studio'
+            dsl.defaultConfig.manifestPlaceholders['studioAppLabel'] = 'Kivotos 验收 ScopedR7'
+            dsl.defaultConfig.applicationId = 'io.github.kivotos.studio.scopedr7.validation'
+            dsl.defaultConfig.manifestPlaceholders['studioUriScheme'] = 'kivotosrig-scopedr7'
+            dsl.defaultConfig.buildConfigField('String','STUDIO_URI_SCHEME','"kivotosrig-scopedr7"')
+        }
+    }
+}
