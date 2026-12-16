@@ -174,13 +174,25 @@ namespace Kivotos
                 bones.Count(p => p == paths[0]) != 1 || proof.emptyBranchSize != 0)
                 throw new InvalidDataException("个人光环没有唯一已证原生网格路径");
             var item = ExactHaloRenderer(FollowRelative(actor, paths[0], proof.head));
-            if (!item || !Contains(socket, item.transform) || !SameRig(item.transform) ||
-                socket.GetComponentsInChildren<Renderer>(true).Count(r => r is MeshRenderer or SkinnedMeshRenderer &&
+            if (!item || !Contains(socket, item.transform))
+                throw new InvalidDataException($"个人光环网格路径不匹配 · {paths[0]}");
+            if (socket.GetComponentsInChildren<Renderer>(true).Count(r => r is MeshRenderer or SkinnedMeshRenderer &&
                     MeshAt(r.transform) == r) != 1)
                 throw new InvalidDataException("个人光环挂点下有额外网格");
             var authored = prefab ? FollowRelative(prefab, paths[0], proof.head) : null;
             if (!MatchesHalo(item, proof.leaves[0], authored, prefab, true))
                 throw new InvalidDataException($"光环网格或材质不匹配 · {paths[0]}");
+            // A rigid halo can have its own Animator inside the verified follower.
+            // Require the same controller node on the authored prefab.
+            if (!SameRig(item.transform))
+            {
+                var driver = item.GetComponentInParent<Animator>(true);
+                var reference = authored ? authored.GetComponentInParent<Animator>(true) : null;
+                if (!driver || !reference || !Contains(socket, driver.transform) ||
+                    driver.transform.parent != socket || reference.transform.parent != UniqueRelative(prefab, "HaloRoot") ||
+                    driver.name != reference.name)
+                    throw new InvalidDataException($"个人光环动画挂点不匹配 · {driver?.name} / {reference?.name}");
+            }
             return new[] { item };
         }
 

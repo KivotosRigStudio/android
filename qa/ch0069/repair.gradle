@@ -9,8 +9,8 @@ gradle.beforeProject { p ->
             assert signing.storeFile.canonicalFile.toPath().startsWith(home.toPath())
             dsl.buildTypes.getByName('release').signingConfig = signing
             if (p.hasProperty('studioRc')) {
-                dsl.defaultConfig.versionCode = 6
-                dsl.defaultConfig.versionName = '0.5-rc.1'
+                dsl.defaultConfig.versionCode = 7
+                dsl.defaultConfig.versionName = '0.5-rc.2'
                 dsl.defaultConfig.manifestPlaceholders['studioAppLabel'] = 'Kivotos Rig Studio RC'
             } else {
                 dsl.defaultConfig.versionName = '0.5-Repair1216'

@@ -259,6 +259,17 @@ namespace Kivotos
                 Reject(() => Build(namesA, namesB, ownRing, donorRing), "ambiguous additional scene visual");
                 Need(!extra.forceRenderingOff && !nativeHalo.forceRenderingOff, "no mutation while rejecting");
                 DestroyImmediate(extra.gameObject);
+                player.originalModel = donorPrefab;
+                var localAnimator = nativeHalo.gameObject.AddComponent<Animator>();
+                Reject(() => Build(namesA, namesB, ownRing, donorRing), "unmatched halo Animator");
+                var restAnimator = rest.gameObject.AddComponent<Animator>();
+                fixtureCast = Build(namesA, namesB, ownRing, donorRing);
+                player.PresentLiveCast(fixtureCast);
+                Need(nativeHalo.forceRenderingOff && fixtureCast.personalHaloPose != null, "authored halo Animator");
+                DisposeCast();
+                DestroyImmediate(localAnimator);
+                DestroyImmediate(restAnimator);
+                player.originalModel = null;
                 Reject(() => Build(new[] { "missing renderer" }, namesB, none, none), "unproven body");
                 var duplicate = Rigid(original, "Proven Body");
                 Reject(() => Build(namesA, namesB, none, none), "duplicate exact path");

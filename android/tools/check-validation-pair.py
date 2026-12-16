@@ -48,7 +48,7 @@ def identity(path,expected,main=False,abi='universal',validation=VALIDATION,sche
         require(not fields(tree,'android:targetPackage'),'Main package must not target another app')
         require("application-label:'Kivotos 验收 " in badging,'Distinct launcher label missing')
         if validation==BASE+'.repair1216.validation':
-            require(fields(tree,'android:versionName') in (['0.5-Repair1216'],['0.5-rc.1']),'Wrong repair version')
+            require(fields(tree,'android:versionName') in (['0.5-Repair1216'],['0.5-rc.1'],['0.5-rc.2']),'Wrong repair version')
         elif validation==BASE+'.scopedr7.validation':
             require(fields(tree,'android:versionName') in (['0.5'],['0.5-ScopedR7']),'Wrong R7 version')
         else:

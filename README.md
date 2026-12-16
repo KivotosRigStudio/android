@@ -6,7 +6,7 @@
 
 在手机上预览《蔚蓝档案》的 3D 动作，替换 EX 演员，调整镜头并导出片段。
 
-**Android 11+**　·　**ARM64**　·　**0.5-rc.1 早期测试版**
+**Android 11+**　·　**ARM64**　·　**0.5-rc.2 早期测试版**
 
 </div>
 
@@ -16,11 +16,11 @@
 > **非官方粉丝同人作品**　本项目与游戏开发商、发行商及各地区运营方无隶属或合作关系。原作角色、模型、美术、动画、音乐及商标等权利归各自权利人所有。公开源码及 APK 不附带游戏资源。分享作品前请确认相关使用规则。
 
 > [!IMPORTANT]
-> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。公开的 ARM64 RC.1 安装包尚未完成真机验证。
+> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。公开的 ARM64 RC.2 安装包尚未完成真机验证。
 
 <div align="center">
 
-**[下载 ARM64 APK · 0.5-rc.1](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android/resolve/main/Kivotos-Rig-Studio-0.5-rc.1-arm64-v8a.apk?download=true)**　·　[Hugging Face](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://github.com/KivotosRigStudio/web)
+**[下载 ARM64 APK · 0.5-rc.2](https://github.com/KivotosRigStudio/android/releases/download/v0.5-rc.2/Kivotos-Rig-Studio-0.5-rc.2-arm64-v8a.apk)**　·　[Hugging Face · RC.1](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://github.com/KivotosRigStudio/web)
 
 </div>
 
@@ -49,7 +49,7 @@
 | 逐帧处理、透明合成 | PNG 序列（ZIP） | 支持时可选择透明角色贴纸。长片段需要较多存储空间 |
 | 用于支持 WebM 的播放器 | WebM | 可用宽高和帧率取决于设备编码器 |
 
-**下载包与 main 分支有差异。** 本页下载的是 RC.1。当前源码还包含两项调整，双服均可读取时首次连接优先日服，EX 导出默认使用当前窗口的像素尺寸。视频宽高按编码要求对齐为偶数。使用 RC.1 时请在导出前核对面板显示的尺寸。
+**[RC.2 更新说明](https://github.com/KivotosRigStudio/android/releases/tag/v0.5-rc.2)**　双服均可读取时，首次连接或重新连接优先日服。EX 默认按当前窗口尺寸导出，点击“屏幕”可恢复原始精度。视频宽高向下对齐到偶数。
 
 ## 常见问题
 
@@ -127,7 +127,7 @@ python android/tools/source-manifest.py
 
 在仅供测试的独立 ANDROID_USER_HOME 下，用 `-I qa/ch0069/repair.gradle` 构建已混淆的 Release，签名只取该目录的测试签名，应用 ID 固定为 `io.github.kivotos.studio.repair1216.validation`，不会替换原先的 Studio。必须同时提供与当前 C# 源码匹配的本地 Unity 0.5 AAR 和 SHA-256。以 `--validation-slot repair1216 --qa-tag Repair1216` 运行独立包校验。不作为正式发布签名或发布目标。
 
-构建 ARM64 测试包时，使用 `-I qa/ch0069/repair.gradle` 并添加 `-PstudioRc -PstudioAbi=arm64-v8a -PstudioPackaging=compact`。对应的校验参数为 `--validation-slot repair1216 --qa-tag rc.1`。公开下载包沿用 Repair1216 的包名与测试签名，自行构建时使用本地签名。
+构建 ARM64 测试包时，使用 `-I qa/ch0069/repair.gradle` 并添加 `-PstudioRc -PstudioAbi=arm64-v8a -PstudioPackaging=compact`。对应的校验参数为 `--validation-slot repair1216 --qa-tag rc.2`。公开下载包沿用 Repair1216 的包名与测试签名，自行构建时使用本地签名。
 
 </details>
 

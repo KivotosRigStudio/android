@@ -83,7 +83,7 @@ def check(args):
     badging = run("aapt", "dump", "badging", apk)
     require(args.validation_slot != "c17" or args.qa_tag,"C17 requires an explicit QA tag")
     if args.validation_slot == "repair1216":
-        require(args.qa_tag in ("Repair1216","rc.1"),"Unexpected repair tag")
+        require(args.qa_tag in ("Repair1216","rc.1","rc.2"),"Unexpected repair tag")
     if args.validation_slot == "scopedr7":
         require(args.qa_tag in (None,"ScopedR7"), "Unexpected scoped R7 tag")
     package = offline["validation_identity"](args.validation_slot)[0] if args.validation_slot or args.qa_tag else BASE
