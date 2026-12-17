@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """No SDK, credentials, APK, signing key, emulator or game data required."""
 from pathlib import Path
+import re
 import runpy
 import struct
 import unittest
@@ -32,7 +33,12 @@ class AcceptanceToolsTest(unittest.TestCase):
         self.assertEqual(bridge, "io.github.kivotos.studio.UnityBundleBridge")
         self.assertIn("CutInActorSticker.cs", partials)
         self.assertIn("CutInLiveReplacement.cs", partials)
-        self.assertGreaterEqual(len(expected), 41)
+        source = TOOLS.parent / "app/src/main/java/io/github/kivotos/studio/UnityBundleBridge.kt"
+        exported = set(re.findall(r"@JvmStatic\s+fun\s+(\w+)", source.read_text(encoding="utf-8")))
+        # These older entry points are retained for previous Unity players.
+        legacy = {"sourceModelRootName", "replacementModelRootName", "sourceHaloRendererPaths",
+                  "replacementHaloRendererPaths", "liveHaloEvidence", "originalActorStickerProof"}
+        self.assertEqual(set(expected), exported - legacy)
         self.assertEqual(expected["readBundle"], "(Ljava/lang/String;)[B")
         self.assertEqual(expected["replacementPoseFromUnity"], "(FI[F)[F")
         self.assertEqual(expected["captureFailed"], "(ILjava/lang/String;)V")
