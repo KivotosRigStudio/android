@@ -82,13 +82,15 @@ def check(args):
     xml = run("aapt", "dump", "xmltree", apk, "AndroidManifest.xml")
     badging = run("aapt", "dump", "badging", apk)
     require(args.validation_slot != "c17" or args.qa_tag,"C17 requires an explicit QA tag")
-    if args.validation_slot == "repair1216":
+    if args.rc_version:
+        require(args.validation_slot == "repair1216" and not args.qa_tag, "Use the RC slot without a QA tag")
+    elif args.validation_slot == "repair1216":
         require(args.qa_tag in ("Repair1216","rc.1","rc.2"),"Unexpected repair tag")
     if args.validation_slot == "scopedr7":
         require(args.qa_tag in (None,"ScopedR7"), "Unexpected scoped R7 tag")
     package = offline["validation_identity"](args.validation_slot)[0] if args.validation_slot or args.qa_tag else BASE
     require(fields(xml, "package") == [package], "Incorrect package")
-    require(fields(xml, "android:versionName") == ["0.5" + ("-" + args.qa_tag if args.qa_tag else "")],
+    require(fields(xml, "android:versionName") == [args.rc_version or "0.5" + ("-" + args.qa_tag if args.qa_tag else "")],
             "Wrong version or Unity fallback")
     require("launchable-activity: name='" + BASE + ".MainActivity'" in badging, "Wrong launcher")
     require(not fields(xml, "split") and not fields(xml, "android:splitName")
@@ -184,6 +186,7 @@ if __name__ == "__main__":
     p.add_argument("--local-guide", action="store_true", help="Expect the native guide instead of guide/ images")
     p.add_argument("--debug", action="store_true", help="Expect debug code and test fixtures")
     p.add_argument("--qa-tag", help="Expect validation application ID and exact QA version tag")
+    p.add_argument("--rc-version", help="Expected release candidate version from the Git tag")
     p.add_argument("--validation-slot",choices=("c17","scopedr7","repair1216"))
     p.add_argument("--signer-apk", type=Path, help="Require same signing certificate as this trusted APK")
     p.add_argument("--unsigned", action="store_true", help="Skip signature preflight for production release")

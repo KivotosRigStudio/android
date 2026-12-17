@@ -3,14 +3,25 @@ gradle.beforeProject { p ->
         p.androidComponents.finalizeDsl { dsl ->
             assert dsl.defaultConfig.applicationId == 'io.github.kivotos.studio'
             assert dsl.defaultConfig.versionName == '0.5'
-            // Isolated QA only. Never read the release signing key or reuse the installed package.
-            def home = new File(System.getenv('ANDROID_USER_HOME')).canonicalFile
-            def signing = dsl.signingConfigs.getByName('debug')
-            assert signing.storeFile.canonicalFile.toPath().startsWith(home.toPath())
-            dsl.buildTypes.getByName('release').signingConfig = signing
-            if (p.hasProperty('studioRc')) {
-                dsl.defaultConfig.versionCode = 7
-                dsl.defaultConfig.versionName = '0.5-rc.2'
+            def version = p.findProperty('studioRcVersion')
+            if (version) {
+                // CI signs the unsigned APK after Gradle has exited.
+                def match = version =~ /^(0|[1-9][0-9]{0,2})\.(0|[1-9][0-9]{0,2})-rc\.([1-9][0-9]{0,2})$/
+                assert match.matches()
+                def parts = match[0].drop(1).collect { it.toInteger() }
+                dsl.defaultConfig.versionCode = parts[0] * 1000000 + parts[1] * 1000 + parts[2]
+                dsl.defaultConfig.versionName = version
+            } else {
+                def home = new File(System.getenv('ANDROID_USER_HOME')).canonicalFile
+                def signing = dsl.signingConfigs.getByName('debug')
+                assert signing.storeFile.canonicalFile.toPath().startsWith(home.toPath())
+                dsl.buildTypes.getByName('release').signingConfig = signing
+                if (p.hasProperty('studioRc')) {
+                    dsl.defaultConfig.versionCode = 7
+                    dsl.defaultConfig.versionName = '0.5-rc.2'
+                }
+            }
+            if (version || p.hasProperty('studioRc')) {
                 dsl.defaultConfig.manifestPlaceholders['studioAppLabel'] = 'Kivotos Rig Studio RC'
             } else {
                 dsl.defaultConfig.versionName = '0.5-Repair1216'

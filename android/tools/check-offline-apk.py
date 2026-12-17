@@ -60,7 +60,8 @@ def main_apk(path, validation_slot=None):
     expect(re.search(r'android:usesCleartextTraffic\(.*?\)=\(type 0x12\)0x0\b',xml),"Cleartext not disabled")
     expected=scheme if package==isolated else "kivotosrig"
     if validation_slot=="repair1216":
-        expect(fields(xml,"android:versionName") in (["0.5-Repair1216"],["0.5-rc.1"],["0.5-rc.2"]),"Unexpected repair version")
+        version, = fields(xml, "android:versionName")
+        expect(version == "0.5-Repair1216" or re.fullmatch(r"\d+\.\d+-rc\.[1-9]\d*", version), "Unexpected repair version")
     if validation_slot=="scopedr7":
         expect(fields(xml,"android:versionName") in (["0.5"],["0.5-ScopedR7"]),"Unexpected R7 version")
     expect(fields(xml,"android:scheme")==[expected] and fields(xml,"android:host")==["studio"],
