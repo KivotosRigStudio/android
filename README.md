@@ -6,7 +6,7 @@
 
 在手机上预览《蔚蓝档案》的 3D 动作，替换 EX 演员，调整镜头并导出片段。
 
-**Android 11+**　·　**ARM64**　·　**0.5-rc.2 早期测试版**
+**Android 11+**　·　**ARM64 / x86_64 / 通用包**　·　**RC 早期测试版**
 
 </div>
 
@@ -16,13 +16,28 @@
 > **非官方粉丝同人作品**　本项目与游戏开发商、发行商及各地区运营方无隶属或合作关系。原作角色、模型、美术、动画、音乐及商标等权利归各自权利人所有。公开源码及 APK 不附带游戏资源。分享作品前请确认相关使用规则。
 
 > [!IMPORTANT]
-> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。公开的 ARM64 RC.2 安装包尚未完成真机验证。
+> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。云端构建通过不代表已在你的设备上验证。
 
 <div align="center">
 
-**[下载 ARM64 APK · 0.5-rc.2](https://github.com/KivotosRigStudio/android/releases/download/v0.5-rc.2/Kivotos-Rig-Studio-0.5-rc.2-arm64-v8a.apk)**　·　[GitHub Releases](https://github.com/KivotosRigStudio/android/releases)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://kivotosrigstudio.github.io/web/)
+**[下载最新测试版 APK](https://github.com/KivotosRigStudio/android/releases)**　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://kivotosrigstudio.github.io/web/)
 
 </div>
+
+## 选择安装包
+
+打开 [Releases](https://github.com/KivotosRigStudio/android/releases)，找到最新的预发布版本，展开 **Assets**，下载一个以 `.apk` 结尾的文件。三个包都包含 Unity EX 播放器。
+
+| 文件后缀 | 适用设备 |
+| --- | --- |
+| `arm64-v8a.apk` | 主流 64 位 ARM 手机和平板 |
+| `x86_64.apk` | 支持 x86_64 的安卓模拟器 |
+| `universal.apk` | 同时包含以上两种架构，体积较大，适合不确定设备架构时使用 |
+
+仅支持 32 位 ARM 或 x86 的设备无法安装。Actions 中标注 `debug-no-unity` 的调试包用于测试工作台，日常使用请选择 Release 附件。
+
+> [!IMPORTANT]
+> **从 RC.1 或 RC.2 升级**　自 0.5-rc.3 起改用独立发布签名，包名不变。请先将作品和希望保留的数据保存到应用目录之外，再卸载旧版 Studio，安装新版。卸载会清除应用本地数据。无需卸载游戏。此后同签名的更高版本可直接升级。
 
 ## 先选资源来源
 
@@ -49,7 +64,7 @@
 | 逐帧处理、透明合成 | PNG 序列（ZIP） | 支持时可选择透明角色贴纸。长片段需要较多存储空间 |
 | 用于支持 WebM 的播放器 | WebM | 可用宽高和帧率取决于设备编码器 |
 
-**[RC.2 更新说明](https://github.com/KivotosRigStudio/android/releases/tag/v0.5-rc.2)**　双服均可读取时，首次连接或重新连接优先日服。EX 默认按当前窗口尺寸导出，点击“屏幕”可恢复原始精度。视频宽高向下对齐到偶数。
+**服区与画幅**　双服均可读取时，首次连接或重新连接优先日服。EX 默认按当前窗口尺寸导出，点击“屏幕”可恢复原始精度。视频宽高向下对齐到偶数。
 
 ## 常见问题
 
@@ -127,7 +142,7 @@ python android/tools/source-manifest.py
 
 在仅供测试的独立 ANDROID_USER_HOME 下，用 `-I qa/ch0069/repair.gradle` 构建已混淆的 Release，签名只取该目录的测试签名，应用 ID 固定为 `io.github.kivotos.studio.repair1216.validation`，不会替换原先的 Studio。必须同时提供与当前 C# 源码匹配的本地 Unity 0.5 AAR 和 SHA-256。以 `--validation-slot repair1216 --qa-tag Repair1216` 运行独立包校验。不作为正式发布签名或发布目标。
 
-构建 ARM64 测试包时，使用 `-I qa/ch0069/repair.gradle` 并添加 `-PstudioRc -PstudioAbi=arm64-v8a -PstudioPackaging=compact`。对应的校验参数为 `--validation-slot repair1216 --qa-tag rc.2`。公开下载包沿用 Repair1216 的包名与测试签名，自行构建时使用本地签名。
+组织通过 [Android RC](https://github.com/KivotosRigStudio/android/actions/workflows/release.yml) 发布。推送 `v主版本.次版本-rc.序号` 标签触发三种架构的构建。三份 APK 全部通过签名、ABI、JNI 和离线资源检查后，工作流才会创建预发布。Unity 工程变更需要先更新匹配的播放器依赖。自行构建请使用自己的签名。
 
 </details>
 
