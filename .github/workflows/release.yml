@@ -64,9 +64,9 @@ jobs:
           persist-credentials: false
       - name: Test and build unsigned APK
         run: |
-          gradle --no-daemon -p android -I qa/ch0069/repair.gradle \
+          gradle --no-daemon -p android -I "$GITHUB_WORKSPACE/qa/ch0069/repair.gradle" \
             -PstudioRcVersion="$VERSION" -PstudioAbi="$ABI" -PstudioPackaging=compact \
-            -PunityRepo=unity-export/host-maven -PstudioUnitySha256="$UNITY_SHA256" \
+            -PunityRepo="$GITHUB_WORKSPACE/android/unity-export/host-maven" -PstudioUnitySha256="$UNITY_SHA256" \
             :app:testDebugUnitTest :app:assembleRelease
           echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
           echo "APK=Kivotos-Rig-Studio-$VERSION-$ABI.apk" >> "$GITHUB_ENV"
