@@ -1,4 +1,4 @@
-73d6020873bd75b63755d527964c9e08261ecb9cc17bca0238da54ba8db91834  .github/workflows/ci.yml
+bb0a6b47029895d3d8c04d7ead69661a10de849f79caaed3a49b24ac964fdd0a  .github/workflows/ci.yml
 bc8d41baca5067d21244bc7c58ad8f0992f96fb852f9c63ae660e4f62eac8ddd  .gitignore
 d88e1765269f7c7f68427a6f1acd194c68b183cc36b22ba5f1d6338585adc75b  README.md
 8efc6e99be8cd7a516cfe5421298fb3d614d77581f511e453806899c05a1e617  android/app/build.gradle.kts
