@@ -3,22 +3,22 @@
   "updated": "2026-12-23",
   "jp": {
     "region": "jp",
-    "revision": 202612232,
-    "gameVersion": "1.75.479435",
-    "packing": "r98-25",
+    "revision": 202612233,
+    "gameVersion": "1.76.488433",
+    "packing": "r99-10",
     "index": "jp/index.json.gz",
-    "bytes": 765819,
+    "bytes": 769433,
     "counts": {
-      "actors": 900,
-      "clips": 12806,
-      "ex": 292,
+      "actors": 902,
+      "clips": 12851,
+      "ex": 294,
       "scenes": 104,
       "joint": 22,
-      "cafe": 215,
+      "cafe": 216,
       "props": 217,
       "music": 414
     },
-    "changes": "日服 1.75.479435 r98-25 学生、服装和 NPC 的本机头像映射"
+    "changes": "日服 1.76.488433 r99-10 · 育美、麻美的模型、头像、动作、EX 和咖啡厅互动"
   },
   "cn": {
     "region": "cn",
