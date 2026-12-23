@@ -3,11 +3,11 @@
   "updated": "2026-12-23",
   "jp": {
     "region": "jp",
-    "revision": 202612231,
+    "revision": 202612232,
     "gameVersion": "1.75.479435",
     "packing": "r98-25",
     "index": "jp/index.json.gz",
-    "bytes": 761097,
+    "bytes": 765819,
     "counts": {
       "actors": 900,
       "clips": 12806,
@@ -18,15 +18,15 @@
       "props": 217,
       "music": 414
     },
-    "changes": "日服 1.75.479435 r98-25 演出与骨架映射"
+    "changes": "日服 1.75.479435 r98-25 学生、服装和 NPC 的本机头像映射"
   },
   "cn": {
     "region": "cn",
-    "revision": 202612231,
+    "revision": 202612232,
     "gameVersion": "3.0.2",
     "packing": "",
     "index": "cn/index.json.gz",
-    "bytes": 669265,
+    "bytes": 673801,
     "counts": {
       "actors": 830,
       "clips": 11529,
@@ -37,6 +37,6 @@
       "props": 207,
       "music": 414
     },
-    "changes": "国服 3.0.2 演出、乘员与本机音乐映射"
+    "changes": "国服 3.0.2 学生、服装和 NPC 的本机头像映射"
   }
 }
