@@ -23,7 +23,7 @@ internal fun Context.characterLabels()=assets.open("character-names.json").buffe
     JSONObject(it.readText()).apply {fillCharacterLabels(::optJSONArray){key,row->put(key,row)}}
 }
 
-internal class StudioLabels(context:Context,val language:String) {
+internal class StudioLabels(context:Context,val language:String,additional:String?=null) {
     val characters=context.characterLabels()
     private val modelKeys by lazy {
         context.assets.open("local-keys.json").bufferedReader().use {JSONObject(it.readText()).getJSONObject("actors")}
@@ -65,7 +65,7 @@ internal class StudioLabels(context:Context,val language:String) {
                 val v=line.split('\t');words[v[0]]=v[column]
             }
         }
-        context.assets.open("native-labels.tsv").bufferedReader().useLines { lines ->
+        for(asset in listOfNotNull("native-labels.tsv",additional))context.assets.open(asset).bufferedReader().useLines { lines ->
             lines.filter { it.isNotBlank() }.forEach { line ->
                 val v=line.split('|');words[v[0]]=v[column]
             }
@@ -74,6 +74,7 @@ internal class StudioLabels(context:Context,val language:String) {
     private val statuses=if(language=="zh")null else StudioStatusText(words)
     fun text(s:String):String {
         if(language=="zh")return s
+        if('\n' in s)return s.lines().joinToString("\n"){text(it)}
         statuses?.translate(s)?.let {return it}
         if(" · " in s)return s.split(" · ").joinToString(" · "){text(it)}
         return dynamic.replace(s) {m-> words[m.value] ?: m.value}

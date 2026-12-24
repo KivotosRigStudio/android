@@ -1,0 +1,4 @@
+-keep class io.github.kivotos.studio.StudioActivity { public *; protected *; }
+-keep class com.unity3d.player.** { *; }
+-dontwarn com.android.org.conscrypt.SSLParametersImpl
+-dontwarn org.apache.harmony.xnet.provider.jsse.SSLParametersImpl

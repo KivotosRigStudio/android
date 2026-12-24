@@ -104,6 +104,20 @@
 
 ## 从源码构建
 
+### Unity 原生工作台
+
+[竖屏工作台](unity-native/Android/src/main) · [Unity 渲染与换件](unity-native/Android/Unity) · [日服和国服索引](index)
+
+原生工作台使用独立包名 `io.github.kivotos.studio.nativeplayer`，可与 RC 版共存。准备 Unity 6000.3.27f2（含 Android Build Support、SDK、NDK 和 OpenJDK）、Android SDK 36 和 Gradle 8.14.3。在 PowerShell 7 中将以下变量设为本机 Unity.exe、Android SDK 目录和 gradle.bat 的路径，从仓库根目录执行。
+
+```powershell
+pwsh -NoProfile -File .\unity-native\tools\android.ps1 -Editor $EditorPath -Sdk $SdkPath -Gradle $GradlePath
+```
+
+ARM64 本地测试包生成在 `unity-native/builds/Android/`。首次构建完成后，仅修改 Kotlin 或索引时可加 `-Step Host`。
+
+### RC 工作台
+
 [Android 工作台](android/app/src/main) · [Unity 宿主](android/app/src/unity) · [Unity 播放器](unity-player/Assets) · [验收工具](android/tools)
 
 调试工作台可以单独构建。完整 EX 播放器依赖本地 Unity 导出和渲染输入，无法只凭公开仓库复现完整 Release。

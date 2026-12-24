@@ -7,6 +7,7 @@
 *.iml
 .kotlin/
 unity-export/
+unity-native/builds/
 src/data/
 unity-player/Assets/PlayerBuild/
 unity-player/Library/

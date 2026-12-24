@@ -6,7 +6,7 @@ import java.nio.file.LinkOption
 import java.util.concurrent.atomic.AtomicBoolean
 
 private val swept=AtomicBoolean()
-private val cacheExport=Regex("""studio-(?:ex-)?[0-9]+\.(?:gif|mp4|webm|zip)""")
+private val cacheExport=Regex("""studio-(?:ex-)?[0-9]+\.(?:gif|mp4|webm|zip|png)""")
 
 /** A dead process cannot run its finally. Only sweep once per process on
  * startup, never on each export, and never descend into any directory. */

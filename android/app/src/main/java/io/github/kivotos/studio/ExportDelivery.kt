@@ -10,6 +10,8 @@ import java.util.UUID
 
 /** A save belongs to one completed export, never to the currently displayed cast. */
 internal class ExportDraft(val file:File,val kind:OutputKind,val title:String,val summary:String) {
+    val still=kind==OutputKind.PNG && file.extension=="png"
+    val mime get()=if(still)"image/png" else kind.mime
     val bookmark=PreviewBookmark()
     private val bytes=file.length()
     private var readers=0

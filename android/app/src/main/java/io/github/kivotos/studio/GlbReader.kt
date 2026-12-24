@@ -74,6 +74,7 @@ class GlbReader private constructor(input:ByteBuffer) {
         it.map(java.nio.channels.FileChannel.MapMode.READ_ONLY,0,it.size())
     })
     private val doc:JSONObject
+    internal val hasMeshes get()=doc.optJSONArray("meshes")?.length()?.let { it>0 }==true
     private val binary:ByteBuffer
     init {
         input.order(ByteOrder.LITTLE_ENDIAN)

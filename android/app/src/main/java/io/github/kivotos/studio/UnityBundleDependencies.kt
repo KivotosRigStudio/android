@@ -155,14 +155,12 @@ private fun MutableMap<String,String?>.observe(target:String,address:String) {
 // each bucket, suffix semantics for bare names, and the caller's spelling.
 internal class UnityAddressSuffixes(private val targets:List<String>) {
     private val byName=if(targets.size>=4 && targets.all {'/' in it})
-        targets.groupByTo(java.util.TreeMap<String,MutableList<String>>(String.CASE_INSENSITIVE_ORDER)){
-            it.substringAfterLast('/')
-        } else null
+        targets.groupBy {it.substringAfterLast('/').lowercase()} else null
     private val names=if(byName==null)targets.map {it.substringAfterLast('/')} else emptyList()
     fun mayMatch(last:String):Boolean =
-        byName?.containsKey(last.substringAfterLast('/')) ?: names.any {last.endsWith(it,true)}
+        byName?.containsKey(last.substringAfterLast('/').lowercase()) ?: names.any {last.endsWith(it,true)}
     fun match(asset:String):String? {
-        val candidates=if(byName!=null)byName[asset.substringAfterLast('/')] ?: return null else targets
+        val candidates=if(byName!=null)byName[asset.substringAfterLast('/').lowercase()] ?: return null else targets
         return candidates.firstOrNull {asset.endsWith(it,true)}
     }
 }
@@ -191,6 +189,7 @@ private fun binaryDependencies(bytes:ByteArray,targets:List<String>,observed:Mut
 
     val entries=DependencyRows()
     val visited=BitSet()
+    val bundleNames=HashMap<Int,String>()
     val keys=number(8)
     val suffixes=UnityAddressSuffixes(targets)
     for(keyOffset in keys until keys+number(keys-4) step 8) {
@@ -208,7 +207,8 @@ private fun binaryDependencies(bytes:ByteArray,targets:List<String>,observed:Mut
             val dependencies=number(location+12)
             if(dependencies==-1)continue
             entries.add(target,(dependencies until dependencies+number(dependencies-4) step 4).map {
-                lastPart(number(number(it)+4)).substringAfterLast('/')
+                val id=number(number(it)+4)
+                bundleNames.getOrPut(id){lastPart(id).substringAfterLast('/')}
             })
         }
     }

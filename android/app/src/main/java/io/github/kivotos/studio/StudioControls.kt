@@ -39,6 +39,7 @@ internal enum class Mark(val lines:String) {
     PLUS("M12 4v16M4 12h16"), CLOSE("M5 5l14 14M19 5L5 19"),
     DOWN("M6 9l6 6 6-6"), UP("M6 15l6-6 6 6"), NEXT("M9 6l6 6-6 6"),
     SWAP("M4 8h16l-4-4M20 16H4l4 4"),
+    UNDO("M9 4 3 10l6 6M3 10h11a7 7 0 0 1 7 7v2"),
     FRONT("M12 2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M4 7l8 2 8-2M12 9v5l-4 7m4-7 4 7"),
     CUBE("M12 2l9 5v10l-9 5-9-5V7z M3 7l9 5 9-5M12 12v10"),
     FACE("M8 3H5Q3 3 3 5v3 M16 3h3q2 0 2 2v3M21 16v3q0 2-2 2h-3M8 21H5q-2 0-2-2v-3M8 9v1m8-1v1m-8 4q4 5 8 0"),

@@ -168,19 +168,19 @@ internal fun readFurniture(files:Map<String,ByteArray>):Furniture {
 }
 
 @Composable
-internal fun PlacementFields(p:Placement,independent:Boolean=false,change:(Placement)->Unit) {
-    Axes("位置",listOf(p.x,p.y,p.z),3f){i,v->change(when(i){0->p.copy(x=v);1->p.copy(y=v);else->p.copy(z=v)})}
-    Axes("旋转",listOf(p.pitch,p.yaw,p.roll),180f){i,v->change(when(i){0->p.copy(pitch=v);1->p.copy(yaw=v);else->p.copy(roll=v)})}
-    if(independent)Axes("缩放",List(3){p.axisScale(it)},3f){i,v->change(p.withAxisScale(i,v))}
-    else StudioSliderRow("缩放","%.2f".format(p.scale),p.scale,{change(p.copy(scale=it))},valueRange=.01f..4f)
-    TextButton({change(Placement(flipX=p.flipX))}){Label("重置变换")}
+internal fun PlacementFields(p:Placement,independent:Boolean=false,showReset:Boolean=true,finish:(()->Unit)?=null,change:(Placement)->Unit) {
+    Axes("位置",listOf(p.x,p.y,p.z),3f,finish){i,v->change(when(i){0->p.copy(x=v);1->p.copy(y=v);else->p.copy(z=v)})}
+    Axes("旋转",listOf(p.pitch,p.yaw,p.roll),180f,finish){i,v->change(when(i){0->p.copy(pitch=v);1->p.copy(yaw=v);else->p.copy(roll=v)})}
+    if(independent)Axes("缩放",List(3){p.axisScale(it)},3f,finish){i,v->change(p.withAxisScale(i,v))}
+    else StudioSliderRow("缩放","%.2f".format(p.scale),p.scale,{change(p.copy(scale=it))},valueRange=.01f..4f,defaultValue=1f)
+    if(showReset)TextButton({change(Placement(flipX=p.flipX))}){Label("重置变换")}
 }
 
 
 internal fun Placement.axisScale(axis:Int):Float=(when(axis){0->scaleX;1->scaleY;else->scaleZ}) ?: scale
 internal fun Placement.withAxisScale(axis:Int,value:Float):Placement {
-    val scale=if(kotlin.math.abs(value)<.001f){if(value<0f)-.001f else .001f} else value
-    return when(axis){0->copy(scaleX=scale);1->copy(scaleY=scale);else->copy(scaleZ=scale)}
+    val next=if(kotlin.math.abs(value)<.001f){if(value<0f)-.001f else .001f} else value.takeUnless {it==scale}
+    return when(axis){0->copy(scaleX=next);1->copy(scaleY=next);else->copy(scaleZ=next)}
 }
 
 @Composable

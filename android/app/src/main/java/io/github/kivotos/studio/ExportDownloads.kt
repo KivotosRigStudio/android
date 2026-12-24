@@ -17,10 +17,11 @@ internal class ExportDownloads private constructor(override val source:ExportDra
         val collection=MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
         // If the preview was evicted don't insert an empty entry.
         check(source.available()){SAVE_FAILED}
-        val name=downloadName(source.title,source.kind,UUID.randomUUID())
+        val generated=downloadName(source.title,source.kind,UUID.randomUUID())
+        val name=if(source.still)generated.substringBeforeLast('.')+".png" else generated
         val initial=ContentValues().apply{
             put(MediaStore.MediaColumns.DISPLAY_NAME,name)
-            put(MediaStore.MediaColumns.MIME_TYPE,source.kind.mime)
+            put(MediaStore.MediaColumns.MIME_TYPE,source.mime)
             put(MediaStore.MediaColumns.RELATIVE_PATH,Environment.DIRECTORY_DOWNLOADS + "/KivotosStudio/")
             put(MediaStore.MediaColumns.IS_PENDING,1)
         }

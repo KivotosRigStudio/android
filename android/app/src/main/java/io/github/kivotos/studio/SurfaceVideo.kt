@@ -12,7 +12,7 @@ import java.io.File
 import java.nio.ByteBuffer
 
 internal fun writeMp4(file:File,grid:SampleGrid,progress:(Int)->Unit,frame:(Int)->StageFrame) {
-    encodeMp4(file,grid,progress) {
+    encodeMp4(file,grid,progress) {_,_->
         val renderer=ActorRenderer()
         renderer.onSurfaceCreated(null,null)
         renderer.onSurfaceChanged(null,grid.options.width,grid.options.height)
@@ -40,32 +40,67 @@ internal class MediaPhase {
 }
 
 internal fun writePixelMp4Traced(file:File,grid:SampleGrid,progress:(Int)->Unit,capture:(Int)->IntArray,
-                                 observe:((Mp4Boundary)->Unit)?,trace:MediaPhase?) {
+                                 observe:((Mp4Boundary)->Unit)?,trace:MediaPhase?,
+                                 share:android.opengl.EGLContext=EGL14.EGL_NO_CONTEXT,
+                                 texture:((Int)->Int)?=null,consumed: (()->Unit)?=null,
+                                 route:((MediaCodecInfo,Boolean)->Unit)?=null) {
     val (w,h)=grid.options.let {it.width to it.height}
-    val bitmap=android.graphics.Bitmap.createBitmap(w,h,android.graphics.Bitmap.Config.ARGB_8888)
+    var bitmap:android.graphics.Bitmap?=null
     try {
         // GLES blits into the codec window require a single-sampled draw framebuffer.
-        encodeMp4(file,grid,progress,observe,trace,multisample=false) {
-            val texture=IntArray(1);val fbo=IntArray(1)
-            glGenTextures(1,texture,0)
-            glGenFramebuffers(1,fbo,0)
+        encodeMp4(file,grid,progress,observe,trace,multisample=false,share=share) {egl,codec->
+            // Sampling the Unity sRGB target returns linear colour. MediaCodec expects display values.
+            val program=if(egl.shared && texture!=null)localDirectorProgram("""#version 300 es
+                void main(){
+                    vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);
+                    gl_Position=vec4(p*2.0-1.0,0.0,1.0);
+                }""","""#version 300 es
+                precision highp float;
+                uniform highp sampler2D source;
+                out vec4 outputColor;
+                void main(){
+                    vec3 c=texelFetch(source,ivec2(gl_FragCoord.xy),0).rgb;
+                    vec3 display=mix(1.055*pow(c,vec3(1.0/2.4))-0.055,12.92*c,lessThanEqual(c,vec3(0.0031308)));
+                    outputColor=vec4(display,1.0);
+                }""") else 0
+            val direct=program!=0
+            route?.invoke(codec,direct)
+            val upload=IntArray(1);val fbo=IntArray(1)
+            if(direct){
+                glViewport(0,0,w,h)
+                glUseProgram(program)
+                glDeleteProgram(program)
+            }else{
+                glGenTextures(1,upload,0)
+                glGenFramebuffers(1,fbo,0)
+                bitmap=android.graphics.Bitmap.createBitmap(w,h,android.graphics.Bitmap.Config.ARGB_8888)
+            }
             val draw:(Int)->Unit={i->
-                bitmap.setPixels(capture(i),0,w,0,0,w,h)
-                glBindTexture(GL_TEXTURE_2D,texture[0])
-                android.opengl.GLUtils.texImage2D(GL_TEXTURE_2D,0,bitmap,0)
-                glBindFramebuffer(GL_READ_FRAMEBUFFER,fbo[0])
-                glFramebufferTexture2D(GL_READ_FRAMEBUFFER,GL_COLOR_ATTACHMENT0,GL_TEXTURE_2D,texture[0],0)
-                check(glCheckFramebufferStatus(GL_READ_FRAMEBUFFER)==GL_FRAMEBUFFER_COMPLETE){"H.264 输入画布不完整"}
-                glBlitFramebuffer(0,h,w,0,0,0,w,h,GL_COLOR_BUFFER_BIT,GL_NEAREST)
+                if(direct){
+                    glBindTexture(GL_TEXTURE_2D,texture!!(i))
+                    glDrawArrays(GL_TRIANGLES,0,3)
+                    consumed?.invoke()
+                }else{
+                    val image=checkNotNull(bitmap)
+                    image.setPixels(capture(i),0,w,0,0,w,h)
+                    glBindTexture(GL_TEXTURE_2D,upload[0])
+                    android.opengl.GLUtils.texImage2D(GL_TEXTURE_2D,0,image,0)
+                    glBindFramebuffer(GL_READ_FRAMEBUFFER,fbo[0])
+                    glFramebufferTexture2D(GL_READ_FRAMEBUFFER,GL_COLOR_ATTACHMENT0,GL_TEXTURE_2D,upload[0],0)
+                    check(glCheckFramebufferStatus(GL_READ_FRAMEBUFFER)==GL_FRAMEBUFFER_COMPLETE){"H.264 输入画布不完整"}
+                    glBlitFramebuffer(0,h,w,0,0,0,w,h,GL_COLOR_BUFFER_BIT,GL_NEAREST)
+                }
                 check(glGetError()==GL_NO_ERROR){"无法复制 H.264 输入帧"}
             }
             draw
         }
-    } finally {bitmap.recycle()}
+    } finally {bitmap?.recycle()}
 }
 
 private fun encodeMp4(file:File,grid:SampleGrid,progress:(Int)->Unit,
-                      observe:((Mp4Boundary)->Unit)?=null,probe:MediaPhase?=null,multisample:Boolean=true,prepare:()->(Int)->Unit):Unit=videoService {
+                      observe:((Mp4Boundary)->Unit)?=null,probe:MediaPhase?=null,multisample:Boolean=true,
+                      share:android.opengl.EGLContext=EGL14.EGL_NO_CONTEXT,
+                      prepare:(ExportEgl,MediaCodecInfo)->(Int)->Unit):Unit=videoService {
     val trace=probe ?: ExportStop.active.get()?.trace
     exportCheckpoint()
     val o=grid.options
@@ -88,14 +123,14 @@ private fun encodeMp4(file:File,grid:SampleGrid,progress:(Int)->Unit,
             trace?.phase="CODEC_START"
             codec.start()
             trace?.phase="EGL_INIT"
-            val egl=ExportEgl(recording=true,multisample=multisample){display,config->
+            val egl=ExportEgl(recording=true,multisample=multisample,share=share){display,config->
                 EGL14.eglCreateWindowSurface(display,config,input,intArrayOf(EGL14.EGL_NONE),0)
             }
             try {
                 val display=egl.display
                 val window=egl.surface
                 trace?.phase="PREPARE"
-                val draw=prepare()
+                val draw=prepare(egl,codec.codecInfo)
                 trace?.phase="MUX_CREATE"
                 val mux=MediaMuxer(file.absolutePath,MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
                 try {

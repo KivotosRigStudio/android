@@ -1,0 +1,260 @@
+{
+  "guidePrevious": {
+    "zh": "上一步",
+    "ja": "前の手順",
+    "ko": "이전 단계",
+    "en": "Previous"
+  },
+  "guideNext": {
+    "zh": "下一步",
+    "ja": "次の手順",
+    "ko": "다음 단계",
+    "en": "Next"
+  },
+  "guideDone": {
+    "zh": "完成",
+    "ja": "完了",
+    "ko": "완료",
+    "en": "Done"
+  },
+  "source": {
+    "zh": "本机资源",
+    "ja": "端末内のデータ",
+    "ko": "기기 리소스",
+    "en": "Local files"
+  },
+  "file": {
+    "zh": "从 GLB 开始",
+    "ja": "GLB から始める",
+    "ko": "GLB로 시작",
+    "en": "Start with a GLB"
+  },
+  "fileText": {
+    "zh": "在资源与设置中导入内嵌贴图的 GLB。家具也可以从 ZIP 文件打开。只看本地模型无需 Shizuku。",
+    "ja": "データと設定でテクスチャ内蔵の GLB を開きます。家具の ZIP も使用できます。端末のモデルだけなら Shizuku は不要です。",
+    "ko": "자료 및 설정에서 텍스처가 포함된 GLB나 가구 ZIP을 여세요. 로컬 모델에는 Shizuku가 필요 없습니다.",
+    "en": "Open a GLB with embedded textures or a furniture ZIP in Assets & settings. Local imports work without Shizuku."
+  },
+  "device": {
+    "zh": "使用已安装的游戏",
+    "ja": "インストール済みゲームを使う",
+    "ko": "설치된 게임 사용",
+    "en": "Use an installed game"
+  },
+  "deviceText": {
+    "zh": "先在游戏中下载资源，启动 Shizuku，点连接并授权。选择日服或国服。游戏更新后可刷新资源并检查索引。",
+    "ja": "ゲーム内でデータを取得し、Shizuku を起動して接続を許可します。日本版か中国版を選択し、更新後は再読込と索引の確認を行います。",
+    "ko": "게임 데이터를 받은 다음 Shizuku를 시작하고 연결을 승인하세요. 일본판이나 중국판을 고르고 게임 업데이트 후 자료와 색인을 새로 고치세요.",
+    "en": "Download assets in the game. Start Shizuku, tap Connect, grant access and choose JP or CN. Refresh after a game update and check the index."
+  },
+  "casting": {
+    "zh": "选角",
+    "ja": "配役",
+    "ko": "캐스팅",
+    "en": "Casting"
+  },
+  "actor": {
+    "zh": "选择出镜的角色 A",
+    "ja": "アクター A を選ぶ",
+    "ko": "배우 A 선택",
+    "en": "Choose Actor A"
+  },
+  "actorText": {
+    "zh": "按名字、学院或服装筛选学生。换造型时选择对应的头像卡。",
+    "ja": "名前・学校・衣装で生徒を絞り込み、目的の姿のカードを選びます。",
+    "ko": "이름, 학교, 의상으로 학생을 찾고 원하는 모습의 카드를 선택하세요.",
+    "en": "Filter by name, school or outfit. Choose the card matching the look you want."
+  },
+  "motion": {
+    "zh": "给 A 配上动作 B",
+    "ja": "A にモーション B を設定",
+    "ko": "A에 모션 B 적용",
+    "en": "Choose Motion B for A"
+  },
+  "motionText": {
+    "zh": "点「动作 B」选来源，在「动作」里选片段，搜索可跨角色查找。暂停换 A 会保留动作和时间。「过渡到」可以衔接下一段。",
+    "ja": "「モーション B」で動作元を選び、「モーション」からクリップを選択します。全キャラを検索できます。一時停止中に A を変更しても動作と時間は維持されます。「次の動作」で続けて再生できます。",
+    "ko": "‘모션 B’에서 출처를 선택하고 ‘모션’에서 클립을 고르세요. 모든 캐릭터의 모션을 검색할 수 있습니다. 일시 정지 중 A를 바꿔도 모션과 시간은 유지됩니다. ‘다음 동작’으로 이어서 재생하세요.",
+    "en": "Tap Motion B to choose a source, then pick a clip in Motion. Search covers all actors. Swap A while paused to keep the clip and time. Use Blend to for a second clip."
+  },
+  "ex": {
+    "zh": "EX 动画",
+    "ja": "EX 演出",
+    "ko": "EX 연출",
+    "en": "EX"
+  },
+  "exPlay": {
+    "zh": "选择演出和席位",
+    "ja": "演出と配役を選択",
+    "ko": "연출과 배역 선택",
+    "en": "Choose a scene and slot"
+  },
+  "exPlayText": {
+    "zh": "点 EX 整行，沿用模型 A 和已选部件。用「原始阵容」恢复原班演员。多人演出可点舞台下方的席位分别换人。有战斗动作时可开启「EX 连播」。",
+    "ja": "EX の行をタップすると、モデル A と選択中のパーツで再生します。「元の配役」で全員を元に戻せます。複数人の演出ではステージ下の各枠で配役を変更できます。戦闘動作がある場合は「EX 連続再生」を選べます。",
+    "ko": "EX 행을 누르면 모델 A와 선택한 파츠로 재생됩니다. ‘원래 배역’으로 모두 복원할 수 있습니다. 여러 명이 등장할 때는 무대 아래에서 자리를 선택하세요. 전투 동작이 있으면 ‘EX 연속 재생’을 켤 수 있습니다.",
+    "en": "Tap an EX row to keep model A and its parts. Original cast restores all actors. Use the seats below the stage to recast each actor. Chain EX adds the battle motion when available."
+  },
+  "timing": {
+    "zh": "检查镜头切换",
+    "ja": "カメラの切替を確認",
+    "ko": "카메라 전환 확인",
+    "en": "Check a camera cut"
+  },
+  "timingText": {
+    "zh": "拖动时间轴定位。暂停后在播放条上方逐帧查看。拖动画面转镜头，双指缩放或平移，双击复位。全屏时轻点画面显示播放与退出按钮。",
+    "ja": "タイムラインをドラッグして移動します。一時停止すると再生バーの上でコマ送りができます。ドラッグで回転、二本指でズーム・移動、ダブルタップでリセット。全画面ではタップして再生・終了ボタンを表示します。",
+    "ko": "타임라인을 드래그해 이동하세요. 일시 정지하면 재생 바 위에 프레임 이동 버튼이 나타납니다. 드래그로 회전하고 두 손가락으로 확대하거나 이동하세요. 두 번 누르면 초기화됩니다. 전체 화면을 누르면 재생 및 종료 버튼이 나타납니다.",
+    "en": "Drag the timeline to seek. Pause to step through frames above the playback bar. Drag to orbit, use two fingers to pan or zoom, and double-tap to reset. Tap in full screen to show playback and exit controls."
+  },
+  "cafe": {
+    "zh": "咖啡厅",
+    "ja": "カフェ",
+    "ko": "카페",
+    "en": "Café"
+  },
+  "furniture": {
+    "zh": "选学生和家具",
+    "ja": "生徒と家具を選ぶ",
+    "ko": "학생과 가구 선택",
+    "en": "Choose a student and furniture"
+  },
+  "furnitureText": {
+    "zh": "在咖啡厅按家具或角色名搜索。点家具播放互动。有多组动作时，再选角色组合。",
+    "ja": "カフェで家具名やキャラ名を検索します。家具をタップし、複数の動作があれば組合せを選択します。",
+    "ko": "카페에서 가구나 이름을 검색하고 가구를 누르세요. 동작이 여러 개면 조합을 고르세요.",
+    "en": "Search by furniture or actor in Café. Tap the furniture, then choose a cast if multiple interactions are available."
+  },
+  "partner": {
+    "zh": "更换同伴",
+    "ja": "パートナーを変更",
+    "ko": "파트너 교체",
+    "en": "Change partners"
+  },
+  "partnerText": {
+    "zh": "筛选多人家具，分别更换每个座位的学生。换人保留座位与动作；重置可回到原始搭档。",
+    "ja": "複数人用の家具で各席の生徒を選べます。席と動きはそのままです。リセットで元の組み合わせに戻せます。",
+    "ko": "다인용 가구에서 각 자리에 앉을 학생을 고르세요. 교체 후에도 자리와 동작은 유지되며 초기화하면 원래 조합으로 돌아갑니다.",
+    "en": "Filter to group furniture and choose each seat separately. New partners keep the seat and action. Reset restores the original cast."
+  },
+  "recast": {
+    "zh": "换人",
+    "ja": "配役変更",
+    "ko": "배역 변경",
+    "en": "Recast"
+  },
+  "story": {
+    "zh": "三维演出换人",
+    "ja": "3D演出の交代",
+    "ko": "3D 연출 교체",
+    "en": "Recast a 3D scene"
+  },
+  "storyText": {
+    "zh": "选择完整场次或分段。有席位的演出可以换人、锁定、随机或恢复阵容。固定演员演出按原阵容播放。",
+    "ja": "全編または一部を選択します。配役の交代、固定、ランダム、リセットが使えます。固定キャストの作品は元のまま再生します。",
+    "ko": "전체 또는 구간을 선택하세요. 배역이 있으면 교체, 잠금, 무작위 배정 및 복원이 가능합니다. 고정 배역은 원래대로 재생됩니다.",
+    "en": "Choose a full scene or a part. Recast, lock, shuffle or restore its slots. Fixed scenes play with the original cast."
+  },
+  "pickup": {
+    "zh": "提起和放下学生",
+    "ja": "生徒をつまんで離す",
+    "ko": "학생 들기와 내려놓기",
+    "en": "Pick up and release"
+  },
+  "pickupText": {
+    "zh": "选择编队提起动作，按住角色拖动，松开后切到配套待机。再次按住可重新提起。拖动空白处旋转镜头。",
+    "ja": "編成のつまむ動作を選び、キャラをドラッグします。離すと対応する待機に戻ります。余白のドラッグはカメラ回転です。",
+    "ko": "편성 들기 동작을 선택하고 캐릭터를 끌어 보세요. 놓으면 대기로 돌아갑니다. 빈 곳을 끌면 시점이 회전합니다.",
+    "en": "Choose Formation_Pickup and drag the actor. Release for the matching idle. Hold again to lift, or drag empty space to rotate the camera."
+  },
+  "joint": {
+    "zh": "联合",
+    "ja": "合同",
+    "ko": "합동",
+    "en": "Joint"
+  },
+  "slots": {
+    "zh": "替换成员，保留站位",
+    "ja": "立ち位置を保ってメンバーを変更",
+    "ko": "위치를 유지한 채 멤버 교체",
+    "en": "Replace a member in place"
+  },
+  "slotsText": {
+    "zh": "载入组合后，选成员对应的槽位，再更换角色 A。该席沿用原编舞，其他成员不动。",
+    "ja": "組み合わせを読み込み、対象の枠でアクター A を変更します。その枠の動きと他のメンバーは変わりません。",
+    "ko": "조합을 불러오고 해당 슬롯에서 배우 A를 바꾸세요. 그 자리의 안무와 다른 멤버는 유지됩니다.",
+    "en": "Load a group, choose a member slot and change Actor A. Its choreography and the other members stay in place."
+  },
+  "pair": {
+    "zh": "自由同台",
+    "ja": "自由共演",
+    "ko": "자유 합동",
+    "en": "Free staging"
+  },
+  "pairText": {
+    "zh": "自由同台可为每个席位单独选择动作来源。在「换件」中调整站位、转向和大小。联合胜利沿用原始站位。",
+    "ja": "自由共演では枠ごとに動作元を選べます。「パーツ」で位置、向き、大きさを調整できます。合同勝利では元の配置を使用します。",
+    "ko": "자유 합동에서는 자리마다 모션 출처를 선택하세요. ‘파츠’에서 위치, 방향, 크기를 조정합니다. 합동 승리는 원래 배치를 사용합니다.",
+    "en": "In a custom lineup, choose a motion source for each seat. Use Parts for position, facing and size. Joint victories use their original formation."
+  },
+  "stage": {
+    "zh": "调整与道具",
+    "ja": "調整と小物",
+    "ko": "조정 및 소품",
+    "en": "Adjust & props"
+  },
+  "adjust": {
+    "zh": "分开调整表情和装备",
+    "ja": "表情と装備を個別に調整",
+    "ko": "표정과 장비 따로 조정",
+    "en": "Adjust faces and equipment"
+  },
+  "adjustText": {
+    "zh": "分别选择身体、头部、武器、光环、眼睛和口型。在高级调整中按身体部位混合姿态，修正握持、肩部、附件和骨骼映射。",
+    "ja": "身体、頭、武器、ヘイロー、目、口を別々に選びます。詳細調整では部位ごとにポーズを組み合わせ、握りや肩、パーツ位置とボーン割当を補正できます。",
+    "ko": "몸, 머리, 무기, 헤일로, 눈과 입 모양을 따로 선택하세요. 고급 조정에서 부위별로 자세를 섞고 그립, 어깨, 부착 위치, 본 매핑을 바꿀 수 있습니다.",
+    "en": "Pick body, head, weapon, halo, eyes and mouth separately. In Advanced, mix poses by body region and adjust grip, shoulders, attachments and bone mapping."
+  },
+  "attach": {
+    "zh": "借用和挂载道具",
+    "ja": "小物を借りて配置",
+    "ko": "소품 빌리기 및 부착",
+    "en": "Borrow and mount a prop"
+  },
+  "attachText": {
+    "zh": "先选模型 A。在「舞台」的「道具挂载」中点道具或武器名称，选择网格和挂点。可保留当前动作，或载入配套动作。",
+    "ja": "モデル A を選び、「ステージ」の「小物の装着」で小物か武器の名前をタップします。メッシュと装着先を選び、現在の動作を維持するか対応する動作を読み込みます。",
+    "ko": "모델 A를 선택한 뒤 ‘스테이지’의 ‘소품 장착’에서 소품이나 무기 이름을 누르세요. 메시와 장착 지점을 고르고 현재 모션을 유지하거나 전용 모션을 불러오세요.",
+    "en": "Select model A, then open Attach props in Stage. Tap a prop or weapon, choose a mesh and mount point, and keep the current motion or load its matching clip."
+  },
+  "export": {
+    "zh": "导出",
+    "ja": "書き出し",
+    "ko": "내보내기",
+    "en": "Export"
+  },
+  "trim": {
+    "zh": "裁剪和取景",
+    "ja": "トリミングと構図",
+    "ko": "구간과 구도 조정",
+    "en": "Trim and frame"
+  },
+  "trimText": {
+    "zh": "选择画幅和分辨率，点裁剪画面后拖动取景、双指缩放。拖动滑块或输入起止秒数。当前 PNG 保存点导出时的画面。",
+    "ja": "比率と解像度を選び、切り抜きでドラッグとピンチ操作を使います。範囲はスライダーか秒数で指定します。現在の PNG は出力を開いた時のフレームです。",
+    "ko": "비율과 해상도를 고르고 화면 자르기에서 끌거나 두 손가락으로 확대하세요. 슬라이더 또는 초 단위 입력으로 구간을 정하세요. 현재 PNG는 내보내기를 연 시점의 화면을 저장합니다.",
+    "en": "Choose the aspect and resolution. In Crop, drag the frame and pinch to resize it. Set the range with the handles or type the times in seconds. Current PNG saves the frame shown when you opened Export."
+  },
+  "save": {
+    "zh": "保存到本地文件",
+    "ja": "端末に保存",
+    "ko": "기기에 저장",
+    "en": "Save a local file"
+  },
+  "saveText": {
+    "zh": "MP4 可合成配乐及可读取的音效。透明图片选 PNG。成品可保存到 Download/KivotosStudio 或选择其他位置。",
+    "ja": "MP4 は音楽や読み取り可能な効果音を合成できます。透明画像は PNG を選択し、Download/KivotosStudio または指定先に保存します。",
+    "ko": "MP4에 음악과 읽을 수 있는 효과음을 넣을 수 있습니다. 투명 이미지는 PNG로 선택하세요. Download/KivotosStudio 또는 지정한 위치에 저장합니다.",
+    "en": "MP4 can mix music and readable effects. Use PNG for a transparent image. Save to Download/KivotosStudio or choose a location."
+  }
+}

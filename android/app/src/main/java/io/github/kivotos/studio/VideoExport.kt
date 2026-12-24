@@ -28,7 +28,9 @@ internal fun ExportOptions.acceptsDeclaredCodecCapacity(instances:()->Int):Boole
 
 internal fun ExportOptions.videoEncoder():String? {
     val mime=if(kind==OutputKind.MP4)MediaFormat.MIMETYPE_VIDEO_AVC else MediaFormat.MIMETYPE_VIDEO_VP8
-    return firstExportEncoder(MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos){info->
+    val candidates=MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos
+    candidates.sortByDescending {it.isHardwareAccelerated && !it.isSoftwareOnly}
+    return firstExportEncoder(candidates){info->
         if(!info.isEncoder || mime !in info.supportedTypes)return@firstExportEncoder null
         val caps=info.getCapabilitiesForType(mime)
         val input=if(kind==OutputKind.MP4)MediaCodecInfo.CodecCapabilities.COLOR_FormatSurface in caps.colorFormats

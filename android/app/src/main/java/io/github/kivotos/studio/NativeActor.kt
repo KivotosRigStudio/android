@@ -56,7 +56,7 @@ internal fun Map<String, Any>.vector(key: String, names: String): FloatArray {
     val fields = getValue(key).fields()
     return FloatArray(names.length) { fields.f(names[it].toString()) }
 }
-private class Packed(private val fields: Map<String, Any>) {
+internal class Packed(private val fields: Map<String, Any>) {
     private val count = fields.i("m_NumItems")
     private val bits = fields.i("m_BitSize")
     private val data = fields["m_Data"] as ByteArray
@@ -82,6 +82,65 @@ private class Packed(private val fields: Map<String, Any>) {
         val step = if (bits == 0) 0.0 else fields.f("m_Range").toDouble() / ((1L shl bits) - 1)
         return FloatArray(raw.size) { (start + (raw[it].toLong() and 0xffffffffL) * step).toFloat() }
     }
+}
+
+internal data class UnityGeometry(val positions:FloatArray,val uv:FloatArray,val colors:FloatArray,
+    val weights:FloatArray,val joints:IntArray,val faces:List<IntArray>,val raw:UnityVertices?)
+
+internal fun unityGeometry(data:Map<String,Any>,library:UnityLibrary):UnityGeometry {
+    val packed = data["m_CompressedMesh"].fields()
+    fun vector(name: String) = Packed(packed.getValue(name).fields())
+    val packedPositions=vector("m_Vertices").floats()
+    val rawVertices=if(packedPositions.isEmpty())UnityVertices(data,library) else null
+    val positions=rawVertices?.get(0,3) ?: packedPositions
+    require(positions.isNotEmpty()){"缺少顶点位置 · ${data["m_Name"]}"}
+    val vertices=positions.size/3
+    val uv=rawVertices?.get(4,2) ?: vector("m_UV").floats().copyOf(vertices*2)
+    val colors=rawVertices?.get(3,4) ?: vector("m_FloatColors").floats()
+    val rawSkin=rawVertices?.get(12,4)
+    val weights=rawSkin ?: FloatArray(vertices*4)
+    val indexChannel=rawVertices?.get(13,4)
+    val joints=if(indexChannel!=null)IntArray(indexChannel.size){indexChannel[it].toInt()} else IntArray(vertices*4)
+    val rawWeights = vector("m_Weights").ints()
+    val rawJoints = vector("m_BoneIndices").ints()
+    var wi = 0
+    var ji = 0
+    if(rawSkin==null)for (v in 0 until vertices) {
+        if (rawWeights.isEmpty()) {
+            weights[v * 4] = 1f
+            if (rawJoints.isNotEmpty()) joints[v * 4] = rawJoints[ji++]
+        } else {
+            var sum = 0
+            for (lane in 0..3) {
+                val weight = if (lane == 3) 31 - sum else rawWeights[wi++]
+                joints[v * 4 + lane] = rawJoints[ji++]
+                weights[v * 4 + lane] = weight / 31f
+                sum += weight
+                if (sum >= 31) break
+            }
+        }
+    }
+    val indexSize = if (data.i("m_IndexFormat") == 0) 2 else 4
+    val raw = data["m_IndexBuffer"] as ByteArray
+    val tris = if (raw.isEmpty()) vector("m_Triangles").ints() else {
+        val buf = ByteBuffer.wrap(raw).order(ByteOrder.LITTLE_ENDIAN)
+        IntArray(raw.size / indexSize) { if (indexSize == 2) buf.short.toInt() and 65535 else buf.int }
+    }
+    val faces = data["m_SubMeshes"].rows().map { sub ->
+        val start = sub.i("firstByte") / indexSize
+        val count = sub.i("indexCount")
+        val base = sub.i("baseVertex")
+        when(val topology=sub.i("topology")) {
+            0 -> IntArray(count) { tris[start + it] + base }
+            2 -> {
+                // Unity quads and triangles can share a mesh, as on Ayane's halo.
+                val corners=intArrayOf(0,1,2,0,2,3)
+                IntArray(count/4*6) { tris[start + it/6*4 + corners[it%6]] + base }
+            }
+            else -> error("暂不支持此网格拓扑 · ${data["m_Name"]} · $topology")
+        }
+    }
+    return UnityGeometry(positions,uv,colors,weights,joints,faces,rawVertices)
 }
 
 internal fun uniqueClipKey(name:String,sourceId:String,used:Set<String>):String {
@@ -337,57 +396,8 @@ class ActorReader(private val library: UnityLibrary,private val cafe:Boolean=fal
     }
 
     private fun mesh(node: Int, data: Map<String, Any>, bones: IntArray, rendererType:Int, materials: List<UnityObject>, story:Boolean=false): RigMesh {
-        val packed = data["m_CompressedMesh"].fields()
-        fun vector(name: String) = Packed(packed.getValue(name).fields())
-        val packedPositions=vector("m_Vertices").floats()
-        val rawVertices=if(packedPositions.isEmpty())UnityVertices(data,library) else null
-        val positions=rawVertices?.get(0,3) ?: packedPositions
-        require(positions.isNotEmpty()){"缺少顶点位置 · ${data["m_Name"]}"}
-        val vertices=positions.size/3
-        val uv=rawVertices?.get(4,2) ?: vector("m_UV").floats().copyOf(vertices*2)
-        val colors=rawVertices?.get(3,4) ?: vector("m_FloatColors").floats()
-        val rawSkin=rawVertices?.get(12,4)
-        val weights=rawSkin ?: FloatArray(vertices*4)
-        val indexChannel=rawVertices?.get(13,4)
-        val joints=if(indexChannel!=null)IntArray(indexChannel.size){indexChannel[it].toInt()} else IntArray(vertices*4)
-        val rawWeights = vector("m_Weights").ints()
-        val rawJoints = vector("m_BoneIndices").ints()
-        var wi = 0
-        var ji = 0
-        if(rawSkin==null)for (v in 0 until vertices) {
-            if (rawWeights.isEmpty()) {
-                weights[v * 4] = 1f
-                if (rawJoints.isNotEmpty()) joints[v * 4] = rawJoints[ji++]
-            } else {
-                var sum = 0
-                for (lane in 0..3) {
-                    val weight = if (lane == 3) 31 - sum else rawWeights[wi++]
-                    joints[v * 4 + lane] = rawJoints[ji++]
-                    weights[v * 4 + lane] = weight / 31f
-                    sum += weight
-                    if (sum >= 31) break
-                }
-            }
-        }
-        val indexSize = if (data.i("m_IndexFormat") == 0) 2 else 4
-        val raw = data["m_IndexBuffer"] as ByteArray
-        val tris = if (raw.isEmpty()) vector("m_Triangles").ints() else {
-            val buf = ByteBuffer.wrap(raw).order(ByteOrder.LITTLE_ENDIAN)
-            IntArray(raw.size / indexSize) { if (indexSize == 2) buf.short.toInt() and 65535 else buf.int }
-        }
-        val parts = data["m_SubMeshes"].rows().mapIndexed { i, sub ->
-            val start = sub.i("firstByte") / indexSize
-            val count = sub.i("indexCount")
-            val base = sub.i("baseVertex")
-            val indices = when(val topology=sub.i("topology")) {
-                0 -> IntArray(count) { tris[start + it] + base }
-                2 -> {
-                    // Unity quads and triangles can share a mesh, as on Ayane's halo.
-                    val corners=intArrayOf(0,1,2,0,2,3)
-                    IntArray(count/4*6) { tris[start + it/6*4 + corners[it%6]] + base }
-                }
-                else -> error("暂不支持此网格拓扑 · ${data["m_Name"]} · $topology")
-            }
+        val (positions,uv,colors,weights,joints,faces)=unityGeometry(data,library)
+        val parts=faces.mapIndexed { i,indices ->
             // Match the winding of X-reflected glTF meshes for back-face outlines.
             for(j in indices.indices step 3){
                 val b=indices[j+1]

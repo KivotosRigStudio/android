@@ -192,6 +192,10 @@ class GameFiles(private val app:Context):Closeable {
             List(input.readInt()){AdbFile(input.readUTF(),input.readLong(),input.readBoolean(),input.readLong())}
         }
     fun list(pkg:String,path:String)=list(requireNotNull(service),pkg,path)
+    internal fun openAsset(region:GameRegion,path:String):ParcelFileDescriptor {
+        check(connected && alreadyAuthorized()){"请先启动并授权 Shizuku"}
+        return requireNotNull(service?.open(region.packageId,path)){"本机资源不存在 · $path"}
+    }
     private fun stream(remote:IGameFiles,pkg:String,path:String)=remote.open(pkg,path)?.let {ParcelFileDescriptor.AutoCloseInputStream(it)}
     private fun stream(pkg:String,path:String)=stream(requireNotNull(service),pkg,path)
     private fun canReadBundle(remote:IGameFiles,pkg:String,path:String)=stream(remote,pkg,path)?.use {input->

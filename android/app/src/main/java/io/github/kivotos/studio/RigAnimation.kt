@@ -469,7 +469,7 @@ private fun ordinaryBranchPairs(actor:NativeActor,driver:NativeActor,ids:List<St
         }
     }
 }
-private fun group(key:String):BoneGroup = when {
+internal fun rigBoneGroup(key:String):BoneGroup = when {
     "weapon" in key -> BoneGroup.WEAPON
     faceJoint.containsMatchIn(key) -> BoneGroup.FACE
     key in listOf("bip001_head","bip001_neck","haloroot") -> BoneGroup.HEAD
@@ -565,7 +565,7 @@ class RigPlayback(val actor: NativeActor, val driver: NativeActor, animation: Sa
     private val names = (if(animation is UnityLivePose)animation.bodyNodes else driver.nodes.indices)
         .associateBy { canonical(driver.nodes[it].name) }
     private val ids=actor.nodes.map { canonical(it.name) }
-    private val groups=ids.map(::group)
+    private val groups=ids.map(::rigBoneGroup)
     private val sameModel=actor===driver || actor.key==driver.key && actor.origin==driver.origin
     internal val ordinaryBorrow=!sameModel && this.animation.ordinaryFor(driver)
     private val ordinaryBranches=if(ordinaryBorrow)

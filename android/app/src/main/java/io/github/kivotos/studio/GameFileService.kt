@@ -14,7 +14,12 @@ class GameFileService : IGameFiles.Stub() {
         LocalGamePaths.file(File("/sdcard/Android/data/$pkg/files"),pkg,relative,listing)
     override fun open(pkg:String,relative:String):ParcelFileDescriptor? {
         val f=file(pkg,relative,false)
-        return if(f.isFile) ParcelFileDescriptor.open(f,ParcelFileDescriptor.MODE_READ_ONLY) else null
+        if(!f.isFile)return null
+        if(relative.startsWith("MediaPatch/")){
+            val magic=java.io.DataInputStream(f.inputStream()).use {it.readInt()}
+            require(magic==0x4f676753){"此资源不是可直接播放的 Ogg 音频"}
+        }
+        return ParcelFileDescriptor.open(f,ParcelFileDescriptor.MODE_READ_ONLY)
     }
     /** stat on already-allowlisted resource paths, with no recursive traversal or file read. */
     override fun assetMarks(pkg:String,dirs:Array<out String>,files:Array<out String>):LongArray {

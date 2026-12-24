@@ -12,7 +12,7 @@ import java.util.concurrent.CancellationException
 /** Ask the system picker for local documents only. The provider still owns its backing storage. */
 internal fun ExportDraft.createDocumentIntent()=Intent(Intent.ACTION_CREATE_DOCUMENT)
     .addCategory(Intent.CATEGORY_OPENABLE)
-    .setType(kind.mime)
+    .setType(mime)
     .putExtra(Intent.EXTRA_LOCAL_ONLY,true)
     .putExtra(Intent.EXTRA_TITLE,title)
 

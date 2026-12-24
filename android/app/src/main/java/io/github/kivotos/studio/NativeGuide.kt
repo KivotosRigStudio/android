@@ -1,6 +1,9 @@
 package io.github.kivotos.studio
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -8,6 +11,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -32,35 +36,39 @@ internal val nativeGuidePages=listOf(
 
 /** Native guide, including file-only use. All steps are informational until
  * tapped; a tap opens one local panel only, never a picker or a permission. */
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable internal fun StudioHelp(close:()->Unit,navigate:(String)->Unit){
+@Composable internal fun StudioHelp(close:()->Unit,guide:String="guideMessages.json",navigate:(String)->Unit){
     val context=LocalContext.current
     val lang=LocalLabels.current.language
-    val words=remember(context){context.assets.open("guideMessages.json").bufferedReader().use {JSONObject(it.readText())}}
+    val words=remember(context,guide){context.assets.open(guide).bufferedReader().use {JSONObject(it.readText())}}
     fun msg(key:String)=words.getJSONObject(key).getString(lang)
     var idx by rememberSaveable {mutableIntStateOf(0)}
     val page=nativeGuidePages[idx]
     val colors=MaterialTheme.colorScheme
-    StudioModalSheet("使用说明",close,fraction=.94f) {
-        PrimaryScrollableTabRow(selectedTabIndex=idx,edgePadding=8.dp,
-            containerColor=colors.surface,contentColor=colors.primary) {
-            for((i,item) in nativeGuidePages.withIndex()){
-                Tab(selected=i==idx,onClick={idx=i},modifier=Modifier.testTag("guide-section-"+item.title),
-                    text={Text(msg(item.title),style=MaterialTheme.typography.labelLarge)})
+    val portrait=LocalConfiguration.current.orientation==android.content.res.Configuration.ORIENTATION_PORTRAIT
+    StudioModalSheet("使用说明",close,fraction=if(portrait).78f else .94f,wrap=portrait) {
+        val tabs=rememberLazyListState()
+        LaunchedEffect(idx){
+            val layout=tabs.layoutInfo
+            if(layout.visibleItemsInfo.none {it.index==idx && it.offset>=0 && it.offset+it.size<=layout.viewportEndOffset})
+                tabs.animateScrollToItem(idx)
+        }
+        LazyRow(state=tabs,contentPadding=PaddingValues(horizontal=12.dp,vertical=7.dp),horizontalArrangement=Arrangement.spacedBy(6.dp)){
+            itemsIndexed(nativeGuidePages){i,item->
+                Chip(msg(item.title),{idx=i},idx==i,modifier=Modifier.testTag("guide-section-"+item.title))
             }
         }
         key(page.title){
-            Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(14.dp),
+            Column(Modifier.weight(1f,fill=!portrait).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal=12.dp,vertical=5.dp),
                 verticalArrangement=Arrangement.spacedBy(10.dp)){
                 for(step in page.steps){
-                    Surface(onClick={navigate(step.destination)},shape=MaterialTheme.shapes.large,
+                    Surface(onClick={navigate(if(guide=="guideMessages.json")step.destination else step.key)},shape=MaterialTheme.shapes.large,
                         modifier=Modifier.fillMaxWidth().testTag("guide-action-"+step.key),
-                        color=colors.surfaceContainerLow){
+                        color=colors.surface){
                         Column(Modifier.padding(14.dp),verticalArrangement=Arrangement.spacedBy(7.dp)){
                             Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(9.dp)){
                                 Glyph(step.icon,colors.primary,18.dp)
                                 Text(msg(step.key),Modifier.weight(1f),style=MaterialTheme.typography.titleSmall,
-                                    color=colors.onSurface,fontWeight=FontWeight.Bold)
+                                    color=colors.onSurface,fontWeight=FontWeight.SemiBold)
                                 Glyph(Mark.NEXT,colors.primary,14.dp)
                             }
                             Text(msg(step.key+"Text"),style=MaterialTheme.typography.bodyMedium,color=colors.onSurfaceVariant)
@@ -69,14 +77,13 @@ internal val nativeGuidePages=listOf(
                 }
             }
         }
-        HorizontalDivider(color=colors.outlineVariant)
-        Row(Modifier.fillMaxWidth().padding(horizontal=10.dp,vertical=3.dp),
-            horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically){
-            TextButton({if(idx>0)idx--},enabled=idx>0,modifier=Modifier.testTag("guide-previous")){
+        HorizontalDivider(thickness=.5.dp,color=colors.outlineVariant)
+        Box(Modifier.fillMaxWidth().padding(horizontal=12.dp,vertical=6.dp)){
+            TextButton({if(idx>0)idx--},enabled=idx>0,modifier=Modifier.align(Alignment.CenterStart).testTag("guide-previous")){
                 Text(msg("guidePrevious"))
             }
-            Text("${idx+1} / ${nativeGuidePages.size}",style=MaterialTheme.typography.labelMedium)
-            Button({if(idx==nativeGuidePages.lastIndex)close() else idx++},modifier=Modifier.testTag("guide-next")){
+            Text("${idx+1} / ${nativeGuidePages.size}",Modifier.align(Alignment.Center),style=MaterialTheme.typography.labelMedium,color=colors.onSurfaceVariant)
+            TextButton({if(idx==nativeGuidePages.lastIndex)close() else idx++},modifier=Modifier.align(Alignment.CenterEnd).testTag("guide-next")){
                 Text(msg(if(idx==nativeGuidePages.lastIndex)"guideDone" else "guideNext"))
             }
         }
