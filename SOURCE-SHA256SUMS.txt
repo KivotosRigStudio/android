@@ -160,7 +160,7 @@ f3fb30470969ac81079658c45f385509cf259535184cc966262a9fe66e3cbcd9  android/app/sr
 ff34854d5b903d9f7d6e1c9b70cc18752fc93b9a4b2da4892476874582d52c6a  android/app/src/main/java/io/github/kivotos/studio/StoryEnvironment.kt
 517ddd7c4dc6ba0ded5e438e54625fcdae89560eb3ba0ee38e50f00d61a6351b  android/app/src/main/java/io/github/kivotos/studio/StoryFocus.kt
 eaf601e26f3391bd8e06ef4bfc702e670804e285ff984a68ef5dbf27e9e4b5e1  android/app/src/main/java/io/github/kivotos/studio/StudioControls.kt
-7a16eddcf76a8d8350ecc81587bb2ebfbefb631bc1e4be03a69b6040e6f02b0c  android/app/src/main/java/io/github/kivotos/studio/StudioDesign.kt
+ccb8960d97a25182723bf9a250d58f94ffd9e3f2fa93154bd591c22b967dd1c7  android/app/src/main/java/io/github/kivotos/studio/StudioDesign.kt
 7a0f8e2d2bea4c5ce16226995420606cb12ea2ad504e0fbd3a3552c51d07db09  android/app/src/main/java/io/github/kivotos/studio/StudioLanguage.kt
 f1d78f1174df4ead8e2ebfc9e96f471fe5c5ae0dc8357200a1144b41fb17c5a4  android/app/src/main/java/io/github/kivotos/studio/StudioLoads.kt
 063b0f21b7085308cb7eef353b2fd4bf9274b760a14bbaeb23c4d229f57b48a8  android/app/src/main/java/io/github/kivotos/studio/StudioStatusText.kt
@@ -349,7 +349,7 @@ b1462fa4806e0ea059002e549b3211913236bb86deceb133b6f733ee2b81264f  unity-native/A
 69dda76280f7b78f6dbe424afbd207677ad697986bf07b4a30c9cedd7b89366a  unity-native/Android/src/main/assets/bgm-titles.tsv
 bb302de945d05a0682a945d1521d6b11e7c4e096c8a7b18b01041c9584524c9e  unity-native/Android/src/main/assets/phone-guide.json
 dd25682173ed009b2a48915d1ec342ea46e5b40bfd8d57a454e76c0cb138d13b  unity-native/Android/src/main/assets/phone-labels.tsv
-24aabfdf0b09ecfad133d0b380327bee85cd3c11a65c2639d76599da1284ec75  unity-native/Android/src/main/java/io/github/kivotos/studio/CastingPane.kt
+61428febaa1e0a4ce72b3eba967f8b9c3470c86fa2df2e650d6d2e4d3adb5d52  unity-native/Android/src/main/java/io/github/kivotos/studio/CastingPane.kt
 d5fe7d163d06b1bce3a549e3bc2a7189f64fed9e63f24f6b87fcc6c7b2a97270  unity-native/Android/src/main/java/io/github/kivotos/studio/DeviceMesh.kt
 1cbafcdd08ea8fdb4dddfa4df62b6550fc3c7cd1980b531670e6c7188f15f2fb  unity-native/Android/src/main/java/io/github/kivotos/studio/ExportPane.kt
 90ba4acf473dd0de93431989ad1581a0e45155791151e96e079007a6cfef5ecd  unity-native/Android/src/main/java/io/github/kivotos/studio/GroupPane.kt
@@ -367,7 +367,7 @@ ddc6fa86eacfaa830905696ec2ef84baa564b5381319d64980ca2ad6cd96a23a  unity-native/A
 1ce8b44321442fb584d2c9b3871017eddc064c5cc311febbc1796b605d9d8dea  unity-native/Android/src/main/java/io/github/kivotos/studio/PhoneTake.kt
 8e91ab17bf85ec6dcf81a5698bbe6c5c035968e8f292f469020c31faed760f51  unity-native/Android/src/main/java/io/github/kivotos/studio/PhoneTuning.kt
 4cbc35a5e17952f986f45f9773036c18b7e50c06781c8f5fa7a68aad57bc1877  unity-native/Android/src/main/java/io/github/kivotos/studio/PhoneWorkbench.kt
-cca2f61c00eab346a004522ab1f121693a1ccc5867ccec61b0b83ec7eafb82ab  unity-native/Android/src/main/java/io/github/kivotos/studio/PortraitWorkbench.kt
+375283ad7240ff9dc5039a23fe1001023600513c52956e09ed27ca6f5acde940  unity-native/Android/src/main/java/io/github/kivotos/studio/PortraitWorkbench.kt
 59e295a0e3fad89fcbb8116122591f73f8097d96f5bd25eb5d392a6cf792c09a  unity-native/Android/src/main/java/io/github/kivotos/studio/StudioActivity.kt
 ad60a71132c8aacfd2931ae9c1b89d1015539032ea809e0f43f5fc065f82d4da  unity-native/Android/src/main/java/io/github/kivotos/studio/StudioPerformance.kt
 bed99cf6da43e23d7ae5772d43af2cc90b524608c673d5593f8b139288ccbca8  unity-native/KivotosNative/Assets/Editor/NativePipeline.cs

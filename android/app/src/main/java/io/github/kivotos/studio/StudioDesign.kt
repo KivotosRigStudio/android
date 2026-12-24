@@ -14,6 +14,8 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
@@ -39,6 +41,7 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
@@ -180,6 +183,7 @@ private val LocalInsetGroup=staticCompositionLocalOf {false}
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable internal fun Axes(label:String,values:List<Float>,limit:Float,finish:(()->Unit)?=null,change:(Int,Float)->Unit){
     val c=MaterialTheme.colorScheme
     val view=LocalView.current
@@ -189,10 +193,15 @@ private val LocalInsetGroup=staticCompositionLocalOf {false}
     val rate=if(limit==180f).5f else .005f
     val done by rememberUpdatedState(finish)
     Label(label,Modifier.padding(top=6.dp,bottom=3.dp),style=MaterialTheme.typography.labelMedium)
-    Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(5.dp)){
+    val row=remember {BringIntoViewRequester()}
+    Row(Modifier.fillMaxWidth().bringIntoViewRequester(row),horizontalArrangement=Arrangement.spacedBy(5.dp)){
         for(i in 0..2){
             val request=remember {FocusRequester()}
             var editing by remember {mutableStateOf(false)}
+            if(editing){
+                val ime=WindowInsets.ime.getBottom(LocalDensity.current)
+                LaunchedEffect(ime){if(ime>0)row.bringIntoView()}
+            }
             var sliding by remember {mutableStateOf(false)}
             var input by remember {mutableStateOf(TextFieldValue())}
             var layout by remember {mutableStateOf<TextLayoutResult?>(null)}

@@ -563,7 +563,15 @@ private fun motionTitle(clip:JSONObject,type:String):String {
     fun change(role:CastRole){if(!s.loading){s.editRole(role);s.open()}}
     Column(Modifier.fillMaxSize()){
         SwitchTabs(listOf("演员部件","高级调整"),if(s.advanced)"高级调整" else "演员部件"){s.advanced=it=="高级调整"}
-        key(s.advanced,s.seat){LazyColumn(Modifier.weight(1f),contentPadding=PaddingValues(vertical=10.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
+        key(s.advanced,s.seat){
+            val list=rememberLazyListState()
+            if(portrait && s.advanced && WindowInsets.ime.getBottom(LocalDensity.current)>0){
+                DisposableEffect(list){
+                    val offset=list.firstVisibleItemScrollOffset
+                    onDispose {list.requestScrollToItem(0,offset)}
+                }
+            }
+            LazyColumn(Modifier.weight(1f),state=list,contentPadding=PaddingValues(vertical=10.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
             if(s.advanced){
                 item {Box(Modifier.padding(horizontal=12.dp)){AdvancedRig(s)}}
                 return@LazyColumn

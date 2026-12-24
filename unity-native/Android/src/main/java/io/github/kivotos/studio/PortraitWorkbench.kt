@@ -143,6 +143,7 @@ internal fun Modifier.stageGlass(dark:Boolean):Modifier {
     val view=LocalView.current
     LaunchedEffect(s){snapshotFlow {s.drawer}.drop(1).collect {view.studioTick()}}
     val typing=imeVisible && LocalWorkSheet.current.value==null
+    val editingRig=typing && s.panel=="换件" && s.advanced
     val labels=LocalLabels.current
     val c=MaterialTheme.colorScheme
     BackHandler(!typing && (s.drawer>0 || s.pickingPart)){
@@ -156,15 +157,16 @@ internal fun Modifier.stageGlass(dark:Boolean):Modifier {
     BoxWithConstraints(Modifier.fillMaxSize()){
         val density=LocalDensity.current
         val looking=sheet=="镜头与画面"
-        val nav=if(typing)0.dp else NavigationHeight
+        val nav=if(typing && !editingRig)0.dp else NavigationHeight
         val safe=WindowInsets.systemBars.union(WindowInsets.displayCutout).asPaddingValues()
         val top=safe.calculateTopPadding()
         val available=maxHeight-top-safe.calculateBottomPadding()
         val height=available-nav
         val header=HandleHeight+PortraitPlaybackHeight
         val seats=s.hasSeats && !looking && !typing
-        val seatBar=if(seats)SeatHeight else 0.dp
-        val expanded=(height-116.dp-seatBar).coerceAtLeast(header)
+        val seatBar=if(seats || editingRig && s.hasSeats)SeatHeight else 0.dp
+        val minPreview=if(s.editable)168.dp else 116.dp
+        val expanded=(height-minPreview-seatBar).coerceAtLeast(header)
         val motion=s.panel=="动作" || s.panel=="EX 演出"
         val extraSkills=s.panel=="EX 演出" && (s.cut?.optJSONArray("battles")?.length()?:0)>1
         val listSpace=if(motion)380.dp+(if(extraSkills)37.dp else 0.dp) else 0.dp
@@ -177,31 +179,44 @@ internal fun Modifier.stageGlass(dark:Boolean):Modifier {
         LaunchedEffect(stop,dragging){
             if(!dragging)settled.animateTo(stop,spring(dampingRatio=.86f,stiffness=460f))
         }
+        // Keep the list no taller than before focus, so its bottom doesn't jump up.
+        val aboveIme=if(editingRig)maxHeight-top-with(density){WindowInsets.ime.getBottom(this).toDp()} else 0.dp
         val drawer=when {
+            editingRig->minOf(stop-header,aboveIme-(aboveIme*.32f).coerceAtMost(150.dp)).coerceAtLeast(0.dp)
             typing->height
             looking->available*LookFraction-nav
             dragging->(settled.value-with(density){delta.toDp()}).coerceIn(header,expanded)
             else->settled.value.coerceIn(header,expanded)
         }
         val drag=rememberDraggableState {delta+=it}
-        val preview=height-drawer-seatBar
+        val preview=if(editingRig)aboveIme-drawer else height-drawer-seatBar
         val cinema=s.cinema
         val backdrop=if(cinema)CinemaBlack else s.look.backdrop
         // In a narrow studio preview, fit the actor between the title and the drawer.
         val inset=if(s.hasSeats || s.cut!=null || looking)0.dp else ((196.dp-preview)/2).coerceIn(0.dp,40.dp)
-        val underlap=if(cinema || looking || seats)0.dp else (28.dp-inset).coerceAtLeast(0.dp)
-        if(!typing){
+        val underlap=if(cinema || looking || seats || editingRig)0.dp else (28.dp-inset).coerceAtLeast(0.dp)
+        if(!typing || editingRig){
             val frame=Modifier.fillMaxWidth().height(top+preview+underlap)
             Column(frame){
-                val margin=if(cinema)top+StageHeaderHeight else inset+top*(inset/40.dp)
+                val margin=when {
+                    editingRig->top
+                    cinema->top+StageHeaderHeight
+                    seats && s.editable->(top+StageHeaderHeight)*((minPreview+104.dp-preview)/104.dp).coerceIn(0f,1f)
+                    else->inset+top*(inset/40.dp)
+                }
                 Spacer(Modifier.fillMaxWidth().height(margin).background(backdrop))
-                StageView(s,Modifier.fillMaxSize(),cinema){s.drawer=if(s.drawer==0)1 else 0}
+                StageView(s,Modifier.fillMaxSize(),cinema){if(!typing)s.drawer=if(s.drawer==0)1 else 0}
             }
             if(!s.ready || cinema && s.loading && s.cut==null && s.stage==null)
                 Spacer(frame.background(backdrop))
         }
-        val controls=if(typing)Modifier.background(c.surfaceContainerLow).safeDrawingPadding() else Modifier
+        val controls=when {
+            editingRig->Modifier.safeDrawingPadding()
+            typing->Modifier.background(c.surfaceContainerLow).safeDrawingPadding()
+            else->Modifier
+        }
         Column(Modifier.fillMaxSize().then(controls)){
+            if(editingRig)Spacer(Modifier.weight(1f))
             if(!typing){
                 Box(Modifier.fillMaxWidth().weight(1f)){
                     val short=preview<120.dp
