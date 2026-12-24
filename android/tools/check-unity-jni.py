@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail if a Unity→Kotlin call lost its public static bridge in an app APK.
+"""Fail if a Unity→Kotlin call lost its public bridge in an app APK.
 Compares the provided project's call sites with DEX signatures. Does not run
 the app, verify native loading, or assume the supplied AAR matches its sources.
 """
@@ -66,10 +66,34 @@ def bridge_calls(player):
     return bridge, expected, parts
 
 
-def check(dexdump, apk, player):
-    bridge, expected, parts = bridge_calls(player)
+def native_calls():
+    root = Path(__file__).resolve().parents[2] / "unity-native/Android/Unity"
+    expected = {
+        "onStudioReady": f"({STRING}{STRING})V", "onStudioClosed": "()V",
+        "onStudioOpened": f"({STRING}{STRING}I)V", "onStudioError": f"({STRING})V",
+        "onStudioLoad": "(II)V", "onStudioTime": "(FFZ)V", "onFormationPose": "(I)V",
+        "readStudioTake": f"(){STRING}", "openStudioAsset": f"({STRING})I",
+        "readStudioModel": "(I)[B", "readStudioPose": "(IF)[F", "readStudioSkin": f"({STRING}{STRING})[B",
+        "onStudioPortrait": f"(I{STRING}II[I)V", "onStudioPortraitUnavailable": f"(I{STRING})V",
+        "studioBuffer": "()Ljava/nio/ByteBuffer;", "onStudioFrame": f"({STRING})V",
+        "onStudioSound": "([FIIFFF)V", "studioTexture": "(I)V", "studioSchedule": "(I)Z",
+        "studioWork": "(J)V", "studioRenderThread": "()V",
+    }
+    calls, parts = set(), []
+    for path in sorted(root.glob("*.cs")):
+        names = re.findall(r'\b(?:host|target|android)\.Call(?:<[^>]+>)?\("(\w+)"', path.read_text(encoding="utf-8-sig"))
+        if names:
+            parts.append(path.name)
+            calls.update(names)
+    if calls != set(expected):
+        raise ValueError("Review native JNI calls: " + str(sorted(calls ^ set(expected))))
+    return "io.github.kivotos.studio.StudioActivity", expected, parts
+
+
+def check(dexdump, apk, player, native_workbench=False):
+    bridge, expected, parts = native_calls() if native_workbench else bridge_calls(player)
     target="L"+bridge.replace(".","/")+";"
-    public_static=set()
+    methods=set()
     # Windows dexdump cannot mmap APK-embedded deflated DEX files. Give it
     # individual DEX members (never assets), including all secondary DEXes.
     with zipfile.ZipFile(apk) as z, tempfile.TemporaryDirectory(prefix="studio-jni-") as tmp:
@@ -78,17 +102,18 @@ def check(dexdump, apk, player):
                 continue
             dex = Path(tmp) / entry.filename
             dex.write_bytes(z.read(entry))
-            public_static.update(read_static(dexdump, dex, target))
-    missing=set(expected.items())-public_static
+            methods.update(read_methods(dexdump, dex, target, static=not native_workbench))
+    missing=set(expected.items())-methods
     if missing:raise RuntimeError("Absent JNI methods: "+str(sorted(missing)))
     with apk.open("rb") as stream:
         sha=hashlib.file_digest(stream,"sha256").hexdigest()
-    return {"apk":apk.name,"apkSha256":sha,"bridge":bridge,"verifiedStaticDescriptors":len(expected),"sourceParts":parts}
+    key = "verifiedInstanceDescriptors" if native_workbench else "verifiedStaticDescriptors"
+    return {"apk":apk.name,"apkSha256":sha,"bridge":bridge,key:len(expected),"sourceParts":parts}
 
 
-def read_static(dexdump,dex,target):
+def read_methods(dexdump,dex,target,static):
     selected=False
-    public_static=set()
+    methods=set()
     with subprocess.Popen([str(dexdump),"-e",str(dex)],stdout=subprocess.PIPE,text=True,
                           encoding="utf-8",errors="replace") as proc:
         for line in proc.stdout:
@@ -102,10 +127,10 @@ def read_static(dexdump,dex,target):
             field=field.strip();value=value.strip().strip("'")
             if field=="name": name=value
             if field=="type": sig=value
-            if field=="access" and "PUBLIC STATIC" in value and name and sig:
-                public_static.add((name,sig))
+            if field=="access" and "PUBLIC" in value and ("STATIC" in value)==static and name and sig:
+                methods.add((name,sig))
         if proc.wait():raise RuntimeError("dexdump could not read this APK")
-    return public_static
+    return methods
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)

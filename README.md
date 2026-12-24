@@ -50,7 +50,7 @@
 ## 从选角到第一段视频
 
 1. **启动 Shizuku。** 从 [官方 Releases](https://github.com/RikkaApps/Shizuku/releases) 安装，按[中文使用指南](https://shizuku.rikka.app/zh-hans/guide/setup/)完成启动。确认服务显示正在运行。
-2. **读取目录。** 打开 Kivotos Rig Studio RC，在资源面板连接 Shizuku。核对授权请求来自本应用，允许后等待扫描完成，检查服区和版本。
+2. **读取目录。** 在原生工作台打开「更多」→「资源与设置」，连接 Shizuku。核对授权请求来自本应用，允许后等待扫描完成。日服和国服各有内置索引，可在此联网检查 GitHub 上的索引更新。
 3. **换演员。** 先试播一个普通动作。角色 A 决定谁出镜，动作 B 决定播放谁的动作。若要看 EX，在 EX 面板选择演出和一名出演角色。同一角色跨分镜沿用这次选择。
 4. **检查画面。** 拖动时间轴，看看手部、光环和随身道具是否跟得上动作。普通动作可调整自由镜头，带原镜头的 EX 则跟随演出。乐队爱理的背包可在调整面板恢复。
 5. **导出短片。** 先截取 3 秒，选 MP4、长边 720 和 30 FPS，确认宽高后导出。选“保存到本机下载”可在 `Download/KivotosStudio` 查找成品，也可以自行选择保存位置。
@@ -64,7 +64,7 @@
 | 逐帧处理、透明合成 | PNG 序列（ZIP） | 支持时可选择透明角色贴纸。长片段需要较多存储空间 |
 | 用于支持 WebM 的播放器 | WebM | 可用宽高和帧率取决于设备编码器 |
 
-**服区与画幅**　双服均可读取时，首次连接或重新连接优先日服。EX 默认按当前窗口尺寸导出，点击“屏幕”可恢复原始精度。视频宽高向下对齐到偶数。
+**画幅**　原生工作台默认以 16∶9 导出 EX 和三维演出，普通竖屏角色默认以 9∶16 导出。手动选择比例后沿用你的选择。
 
 ## 常见问题
 
@@ -85,7 +85,7 @@
 <details>
 <summary>预览卡顿，或者视频导出失败怎么办？</summary>
 
-先把片段缩到 3 秒、长边降到 480、帧率调到 24。用相同时间段试导 PNG 序列。如果只有视频失败，请在反馈中注明格式、宽高和帧率。
+先把片段缩到 3 秒、分辨率降到 720p、帧率调到 24。用相同时间段试导 PNG 序列。如果只有视频失败，请在反馈中注明格式、宽高和帧率。
 
 </details>
 
@@ -108,15 +108,15 @@
 
 [竖屏工作台](unity-native/Android/src/main) · [Unity 渲染与换件](unity-native/Android/Unity) · [日服和国服索引](index)
 
-原生工作台使用独立包名 `io.github.kivotos.studio.nativeplayer`，可与 RC 版共存。准备 Unity 6000.3.27f2（含 Android Build Support、SDK、NDK 和 OpenJDK）、Android SDK 36 和 Gradle 8.14.3。在 PowerShell 7 中将以下变量设为本机 Unity.exe、Android SDK 目录和 gradle.bat 的路径，从仓库根目录执行。
+本地构建使用独立包名 `io.github.kivotos.studio.nativeplayer`，可与 RC 版共存。准备 Unity 6000.3.27f2（含 Android Build Support、SDK、NDK 和 OpenJDK）、Android SDK 36 和 Gradle 8.14.3。在 PowerShell 7 中将以下变量设为本机 Unity.exe、Android SDK 目录和 gradle.bat 的路径，从仓库根目录执行。
 
 ```powershell
 pwsh -NoProfile -File .\unity-native\tools\android.ps1 -Editor $EditorPath -Sdk $SdkPath -Gradle $GradlePath
 ```
 
-ARM64 本地测试包生成在 `unity-native/builds/Android/`。首次构建完成后，仅修改 Kotlin 或索引时可加 `-Step Host`。
+ARM64 本地测试包生成在 `unity-native/builds/Android/`。加 `-Abi universal` 可同时构建 ARM64 和 x86_64。首次构建完成后，仅修改 Kotlin 或索引时可加 `-Step Host`。
 
-### RC 工作台
+### 旧版工作台（至 0.5-rc.3）
 
 [Android 工作台](android/app/src/main) · [Unity 宿主](android/app/src/unity) · [Unity 播放器](unity-player/Assets) · [验收工具](android/tools)
 
@@ -156,7 +156,7 @@ python android/tools/source-manifest.py
 
 在仅供测试的独立 ANDROID_USER_HOME 下，用 `-I qa/ch0069/repair.gradle` 构建已混淆的 Release，签名只取该目录的测试签名，应用 ID 固定为 `io.github.kivotos.studio.repair1216.validation`，不会替换原先的 Studio。必须同时提供与当前 C# 源码匹配的本地 Unity 0.5 AAR 和 SHA-256。以 `--validation-slot repair1216 --qa-tag Repair1216` 运行独立包校验。不作为正式发布签名或发布目标。
 
-组织通过 [Android RC](https://github.com/KivotosRigStudio/android/actions/workflows/release.yml) 发布。推送 `v主版本.次版本-rc.序号` 标签触发三种架构的构建。三份 APK 全部通过签名、ABI、JNI 和离线资源检查后，工作流才会创建预发布。Unity 工程变更需要先更新匹配的播放器依赖。自行构建请使用自己的签名。
+组织通过 [Android RC](https://github.com/KivotosRigStudio/android/actions/workflows/release.yml) 发布原生工作台。推送 `v主版本.次版本-rc.序号` 标签触发三种架构的构建。三份 APK 全部通过签名、ABI、JNI、权限和内置索引检查后，工作流才会创建预发布。Unity 工程变更需要先更新匹配的播放器依赖。自行构建请使用自己的签名。
 
 </details>
 

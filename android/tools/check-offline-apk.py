@@ -48,14 +48,19 @@ def validation_identity(slot):
     return package, scheme
 
 
-def main_apk(path, validation_slot=None):
+def main_apk(path, validation_slot=None, native_workbench=False):
     xml=aapt("xmltree",path,"AndroidManifest.xml")
     package,=fields(xml,"package")
     isolated,scheme=validation_identity(validation_slot)
     allowed=(BASE,QA) if validation_slot is None else (isolated,)
     expect(package in allowed,"Unexpected target "+package)
     grants=re.findall(r"uses-permission(?:-sdk-\d+)?: name='([^']+)'",aapt("permissions",path))
-    expect(set(grants)=={SHIZUKU,package+RECEIVER}, "Wrong final permission list: "+str(grants))
+    allowed_permissions = {SHIZUKU, package+RECEIVER}
+    if native_workbench:
+        allowed_permissions.update("android.permission." + name for name in (
+            "INTERNET", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            "POST_NOTIFICATIONS", "WAKE_LOCK"))
+    expect(set(grants)==allowed_permissions, "Wrong final permission list: "+str(grants))
     expect(not fields(xml,"android:sharedUserId"), "Shared UID")
     expect(re.search(r'android:usesCleartextTraffic\(.*?\)=\(type 0x12\)0x0\b',xml),"Cleartext not disabled")
     expected=scheme if package==isolated else "kivotosrig"
@@ -64,8 +69,13 @@ def main_apk(path, validation_slot=None):
         expect(version == "0.5-Repair1216" or re.fullmatch(r"\d+\.\d+-rc\.[1-9]\d*", version), "Unexpected repair version")
     if validation_slot=="scopedr7":
         expect(fields(xml,"android:versionName") in (["0.5"],["0.5-ScopedR7"]),"Unexpected R7 version")
-    expect(fields(xml,"android:scheme")==[expected] and fields(xml,"android:host")==["studio"],
-           "Only the private studio URI syntax may be registered")
+    if native_workbench:
+        expected = None
+        expect(not fields(xml,"android:scheme") and not fields(xml,"android:host"), "Unexpected deep link")
+        expect(BASE+".MusicPlaybackService" in fields(xml,"android:name"), "Missing music service")
+    else:
+        expect(fields(xml,"android:scheme")==[expected] and fields(xml,"android:host")==["studio"],
+               "Only the private studio URI syntax may be registered")
     expect(set(fields(xml,"android:authorities"))=={package+".shizuku",package+".androidx-startup"},
            "Unrecognized provider")
     expect("androidx.emoji2.text.EmojiCompatInitializer" not in fields(xml,"android:name"),

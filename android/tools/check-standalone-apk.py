@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Audit one offline APK, never install or grant permissions.
+"""Audit a studio APK, never install or grant permissions.
 
 Requires Python 3.11+, Android build-tools 35+ on PATH and the same 0.5 Unity
 AAR and CutInPlayer.cs used at build time. Signed APKs are mandatory except
 when explicitly checking an unsigned production release before signing.
 """
 import argparse
+import gzip
 import hashlib
 import json
 import re
@@ -92,7 +93,13 @@ def check(args):
     require(fields(xml, "package") == [package], "Incorrect package")
     require(fields(xml, "android:versionName") == [args.rc_version or "0.5" + ("-" + args.qa_tag if args.qa_tag else "")],
             "Wrong version or Unity fallback")
-    require("launchable-activity: name='" + BASE + ".MainActivity'" in badging, "Wrong launcher")
+    launcher = ".StudioActivity" if args.native_workbench else ".MainActivity"
+    require("launchable-activity: name='" + BASE + launcher + "'" in badging, "Wrong launcher")
+    if args.native_workbench:
+        require(args.rc_version and args.local_guide and not args.debug, "Expected native workbench RC")
+        major, minor, build = map(int, re.fullmatch(r"(\d+)\.(\d+)-rc\.(\d+)", args.rc_version).groups())
+        code = major * 1000000 + minor * 1000 + build
+        require(f"versionCode='{code}'" in badging, "Wrong RC version code")
     require(not fields(xml, "split") and not fields(xml, "android:splitName")
             and "E: uses-split " not in xml and "android:isSplitRequired" not in xml, "Split dependency")
     def flag(name):
@@ -108,6 +115,13 @@ def check(args):
     excluded = fixtures(args.local_guide)
     src = ANDROID / "app/src/main/assets"
     app_files = {p.relative_to(src).as_posix(): p for p in src.rglob("*") if p.is_file()}
+    required, libraries = REQUIRED, NATIVE
+    if args.native_workbench:
+        assets = ANDROID.parent / "unity-native/Android/src/main/assets"
+        app_files.update({p.relative_to(assets).as_posix(): p for p in assets.rglob("*") if p.is_file()})
+        required = {"com.unity3d.player.UnityPlayer", "rikka.shizuku.ShizukuProvider",
+                    BASE+".StudioActivity", BASE+".MusicPlaybackService", BASE+".GameFileService"}
+        libraries = NATIVE - {"libstudio_astc.so"}
     require({"jpEx.json", "story-models.json", "local-keys.json"} <= app_files.keys(), "Missing runtime assets")
     if "exCamera.json" not in excluded:
         require("exCamera.json" in app_files, "Missing runtime camera data")
@@ -125,7 +139,14 @@ def check(args):
             require(not any("assets/" + n in names for n in excluded), "Release contains an excluded fixture")
         if args.local_guide:
             require(not any(n.startswith("assets/guide/") for n in names), "Static guide still packaged")
-        expected_libs = {f"lib/{abi}/{lib}" for abi in abis for lib in NATIVE}
+        if args.native_workbench:
+            index = ANDROID.parent / "index"
+            require(z.read("assets/manifest.json") == (index/"manifest.json").read_bytes(), "Index manifest mismatch")
+            for region in ("jp", "cn"):
+                path = region + "/index.json"
+                require(z.read("assets/" + path) == gzip.decompress((index/(path + ".gz")).read_bytes()),
+                        "Bundled regional index mismatch: " + region)
+        expected_libs = {f"lib/{abi}/{lib}" for abi in abis for lib in libraries}
         require({n for n in names if n.startswith("lib/") and n.endswith(".so")} == expected_libs,
                 "Different native library set")
         for name in sorted(expected_libs):
@@ -158,21 +179,22 @@ def check(args):
             classes.update(descriptors)
             dex[name] = {"raw": info.file_size, "zip": info.compress_size,
                          "classes": len(descriptors), "sha256": hashlib.sha256(raw).hexdigest()}
-        for typ in REQUIRED:
+        for typ in required:
             require(("L" + typ.replace(".", "/") + ";").encode() in classes, "Missing class: " + typ)
     elf = native["audit"](apk)
     require(not elf["failed"] and set(elf["libraries"]) == set(libs), "Unaligned native library")
-    jni = unity["check"](Path(shutil.which("dexdump") or "dexdump"), apk, args.player)
+    jni = unity["check"](Path(shutil.which("dexdump") or "dexdump"), apk, args.player, args.native_workbench)
     return {"file": apk.name, "apkBytes": apk.stat().st_size, "sha256": elf["sha256"],
             "abi": args.abi, "packaging": args.packaging, "package": package, "debug": args.debug,
             "signer": signer, "zipalign16KiB": True, "storedLibrariesPageChecked": not compact,
             "elf16KiB": len(libs), "extractNativeLibs": compact, "nativeBytes": native_bytes,
-            "libraryDigests": libs, "dex": dex, "classes": len(classes), "entryClasses": len(REQUIRED),
+            "libraryDigests": libs, "dex": dex, "classes": len(classes), "entryClasses": len(required),
             "unityAarSha256": digest(args.unity_aar), "unityLibrariesIdentical": len(aar_libs),
             "unityAssetsIdentical": len(aar_assets), "unityBridge": jni,
             "excludedFixtures": 0 if args.debug else len(excluded),
             "staticGuideOmitted": args.local_guide, "localAssetsIdentical": len(app_files) - len(omissions),
-            "offline": offline["main_apk"](apk,args.validation_slot), "sources": offline["sources"](ANDROID),
+            ("manifestAndAssets" if args.native_workbench else "offline"): offline["main_apk"](apk,args.validation_slot,args.native_workbench),
+            "sources": offline["sources"](ANDROID),
             "scope": "Static APK checks only; not installed or measured on a device."}
 
 
@@ -184,6 +206,7 @@ if __name__ == "__main__":
     p.add_argument("--unity-aar", required=True, type=Path)
     p.add_argument("--player", type=Path, default=ANDROID.parent / "unity-player/Assets/CutInPlayer.cs")
     p.add_argument("--local-guide", action="store_true", help="Expect the native guide instead of guide/ images")
+    p.add_argument("--native-workbench", action="store_true", help="Verify mobile StudioActivity and native player")
     p.add_argument("--debug", action="store_true", help="Expect debug code and test fixtures")
     p.add_argument("--qa-tag", help="Expect validation application ID and exact QA version tag")
     p.add_argument("--rc-version", help="Expected release candidate version from the Git tag")

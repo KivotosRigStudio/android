@@ -8,10 +8,15 @@ plugins {
 
 val legacy = file("../../android/app/src/main")
 val abi = providers.gradleProperty("studioAbi").getOrElse("arm64-v8a")
+val supported = setOf("arm64-v8a", "x86_64")
+val abis = if (abi == "universal") supported else setOf(abi.also { require(it in supported) })
+val rc = providers.gradleProperty("studioRcVersion").orNull
 val player = file("../builds/Android/UnityExport/host-maven/io/github/kivotos/player/unity-player/0.5/unity-player-0.5.aar")
 check(player.isFile) { "请先运行 tools/android.ps1 -Step Player" }
 ZipFile(player).use {
-    check(it.getEntry("jni/$abi/libil2cpp.so") != null) { "Unity Library 不含 $abi，请重新构建播放器" }
+    for (arch in abis) {
+        check(it.getEntry("jni/$arch/libil2cpp.so") != null) { "Unity Library 不含 $arch，请重新构建播放器" }
+    }
 }
 
 android {
@@ -19,12 +24,17 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "io.github.kivotos.studio.nativeplayer"
+        applicationId = if (rc == null) "io.github.kivotos.studio.nativeplayer" else "io.github.kivotos.studio.repair1216.validation"
+        manifestPlaceholders["studioAppLabel"] = if (rc == null) "Kivotos Rig Studio" else "Kivotos Rig Studio RC"
         minSdk = 30
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0-local"
-        ndk { abiFilters += abi }
+        versionName = rc ?: "1.0-local"
+        versionCode = if (rc == null) 1 else {
+            val match = requireNotNull(Regex("""(0|[1-9]\d{0,2})\.(0|[1-9]\d{0,2})-rc\.([1-9]\d{0,2})""").matchEntire(rc))
+            val (major, minor, build) = match.destructured
+            major.toInt() * 1000000 + minor.toInt() * 1000 + build.toInt()
+        }
+        ndk { abiFilters += abis }
         buildConfigField("boolean","HAS_UNITY_PLAYER","true")
         buildConfigField("String","STUDIO_URI_SCHEME","\"kivotosnative\"")
     }
@@ -41,10 +51,13 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    packaging { jniLibs.useLegacyPackaging = true }
+    packaging {
+        jniLibs.useLegacyPackaging = true
+        if (rc != null) dex.useLegacyPackaging = true
+    }
     buildTypes {
         release {
-            signingConfig = signingConfigs.getByName("debug")
+            if (rc == null) signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"),"proguard-rules.pro")

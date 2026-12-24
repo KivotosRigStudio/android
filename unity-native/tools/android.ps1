@@ -1,7 +1,7 @@
 #requires -Version 7.0
 param(
     [ValidateSet('All','Player','Host','Prepare')][string]$Step='All',
-    [ValidateSet('arm64-v8a','x86_64')][string]$Abi='arm64-v8a',
+    [ValidateSet('arm64-v8a','x86_64','universal')][string]$Abi='arm64-v8a',
     [Parameter(Mandatory)][string]$Editor,
     [Parameter(Mandatory)][string]$Sdk,
     [string]$Gradle,

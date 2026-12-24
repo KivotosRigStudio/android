@@ -18,21 +18,25 @@ jobs:
         abi: [arm64-v8a, x86_64, universal]
     env:
       ABI: ${{ matrix.abi }}
-      UNITY_SHA256: 7694689c05f962ddfc12533082d7c48c4304bb4f04997d87b0df066f4b05bc0a
+      PLAYER_REPO: unity-native/builds/Android/UnityExport/host-maven
+      UNITY_SHA256: df39c7cbbc9c2a377a1cddbaab7f4278f63b1d3b88fe6856d8439c1599a876a2
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Verify release inputs
         run: |
-          # Validate workflow edits on main before the first tag. Only tags publish.
-          version=0.5-rc.3
+          # Validate workflow edits on main. Only tags publish.
+          version=0.5-rc.4
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then version="${GITHUB_REF_NAME#v}"; fi
           [[ "$version" =~ ^(0|[1-9][0-9]{0,2})\.(0|[1-9][0-9]{0,2})-rc\.([1-9][0-9]{0,2})$ ]]
           echo "VERSION=$version" >> "$GITHUB_ENV"
           python3 android/tools/source-manifest.py
           python3 android/tools/test-acceptance-tools.py
-          if [[ "$(git rev-parse HEAD:unity-player)" != 27278887c93dc1a81e8bcee744edf893b2aed058 ]]; then
+          if [[ "$(git rev-parse HEAD:unity-native/Android/Unity)" != d7d081d8cc017d10ae201bdc5a9bf4c17b870c45 ||
+                "$(git rev-parse HEAD:unity-native/KivotosNative)" != cf4ea03e916868721a19dbcd7897feb3be644ba7 ||
+                "$(git rev-parse HEAD:unity-player/Assets/link.xml)" != 421be363765fab85d3225dfd6f5883b98f947c26 ||
+                "$(git rev-parse HEAD:unity-native/tools/android.ps1)" != 5c1af0be04b980eee1838cfeb7f52f572769f93f ]]; then
             echo "::error::Refresh the private player and its source and AAR pins before releasing."
             exit 1
           fi
@@ -58,16 +62,17 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: KivotosRigStudio/android-runtime
-          ref: 7dd39aa9e85244c1b03f4205d0ce24d30c0b63cb
+          ref: c5eb54d3d323207d9ac3e56d34895872917fc2a8
           token: ${{ steps.player.outputs.token }}
-          path: android/unity-export/host-maven
+          path: ${{ env.PLAYER_REPO }}
           persist-credentials: false
-      - name: Test and build unsigned APK
+      - name: Verify native runtime, run tests and build unsigned APK
         run: |
-          gradle --no-daemon -p android -I "$GITHUB_WORKSPACE/qa/ch0069/repair.gradle" \
-            -PstudioRcVersion="$VERSION" -PstudioAbi="$ABI" -PstudioPackaging=compact \
-            -PunityRepo="$GITHUB_WORKSPACE/android/unity-export/host-maven" -PstudioUnitySha256="$UNITY_SHA256" \
-            :app:testDebugUnitTest :app:assembleRelease
+          aar="$PLAYER_REPO/io/github/kivotos/player/unity-player/0.5/unity-player-0.5.aar"
+          echo "$UNITY_SHA256  $aar" | sha256sum --check -
+          echo "PLAYER_AAR=$aar" >> "$GITHUB_ENV"
+          gradle --no-daemon -p android -PstudioAbi="$ABI" :app:testDebugUnitTest
+          gradle --no-daemon -p unity-native/Android -PstudioRcVersion="$VERSION" -PstudioAbi="$ABI" assembleRelease
           echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
           echo "APK=Kivotos-Rig-Studio-$VERSION-$ABI.apk" >> "$GITHUB_ENV"
       - name: Sign the release candidate
@@ -81,12 +86,12 @@ jobs:
           printf '%s' "$KEYSTORE" | base64 --decode > "$store"
           apksigner sign --ks "$store" --ks-type PKCS12 --ks-key-alias studio \
             --ks-pass env:PASSWORD --key-pass env:PASSWORD --out "$APK" \
-            android/app/build/outputs/apk/release/app-release-unsigned.apk
-      - name: Verify signature, Unity, ABI, offline policy and JNI
+            unity-native/Android/build/outputs/apk/release/Studio-release-unsigned.apk
+      - name: Verify signature, native player, ABI, permissions, indexes and JNI
         run: |
           python3 android/tools/check-standalone-apk.py "$APK" \
             --abi "$ABI" --packaging compact --local-guide --validation-slot repair1216 \
-            --rc-version "$VERSION" --unity-aar android/unity-export/host-maven/io/github/kivotos/player/unity-player/0.5/unity-player-0.5.aar
+            --native-workbench --rc-version "$VERSION" --unity-aar "$PLAYER_AAR"
       - uses: actions/upload-artifact@v4
         if: github.ref_type == 'tag'
         with:
@@ -122,7 +127,10 @@ jobs:
           > [!WARNING]
           > 本应用通过 Shizuku 读取本机游戏资源，可能导致账号限制或封号，风险由使用者承担。本项目是非官方粉丝作品，原作权利归各自权利人所有。
 
-          **Android 11+ · 早期测试版 · 内含 Unity EX 播放器**
+          **Android 11+ · Unity 原生工作台 · 早期测试版**
+
+          在竖屏工作台选择模型 A 与动作 B，点席位即可换人。支持高级调整、撤销、后台播放和 GPU 视频导出。
+          内置日服与国服索引，可在「资源与设置」中联网更新索引。模型和音乐从本机游戏资源读取。
 
           | 文件后缀 | 适用设备 |
           | --- | --- |

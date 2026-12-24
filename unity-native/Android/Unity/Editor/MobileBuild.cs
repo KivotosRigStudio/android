@@ -85,8 +85,12 @@ public static class MobileBuild
         PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
         PlayerSettings.Android.applicationEntry = AndroidApplicationEntry.Activity;
         PlayerSettings.Android.optimizedFramePacing = true;
-        PlayerSettings.Android.targetArchitectures = Environment.GetEnvironmentVariable("KIVOTOS_ABI")=="x86_64"
-            ? AndroidArchitecture.X86_64 : AndroidArchitecture.ARM64;
+        PlayerSettings.Android.targetArchitectures = Environment.GetEnvironmentVariable("KIVOTOS_ABI") switch
+        {
+            "universal" => AndroidArchitecture.ARM64 | AndroidArchitecture.X86_64,
+            "x86_64" => AndroidArchitecture.X86_64,
+            _ => AndroidArchitecture.ARM64
+        };
         PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel30;
         PlayerSettings.Android.targetSdkVersion = (AndroidSdkVersions)36;
         PlayerSettings.productName = "Kivotos Rig Studio";
