@@ -20,7 +20,8 @@ using UnityEngine.Timeline;
 public sealed partial class StudioPlayer
 {
     readonly List<StudioPlayer> ensemble=new();
-    bool secondary;
+    bool secondary,afterEx;
+    bool UsesExRig=>mode==StudioMode.EX || afterEx;
     JointPose[] boundRest;
     DeviceSlot slot;
     SkinnedMeshRenderer[] driverBodies;
@@ -116,6 +117,7 @@ public sealed partial class StudioPlayer
         lead.clip=take.battle;
         battle=NewSeat(lead,false);
         lead.clip=original;
+        battle.afterEx=true;
         battle.Open();
         battle.root.SetActive(false);
         battleStart=Duration;
@@ -144,7 +146,7 @@ public sealed partial class StudioPlayer
                 BindSquad(role,seat,targets);
                 continue;
             }
-            bool original=role.body==seat.actor && role.head==0 && role.weapon==0 && role.halo==0 && role.mouth<0 && role.prop==0 &&
+            bool original=role.body==seat.actor && role.head==0 && (role.weapon==0 || role.weapon==role.body) && role.halo==0 && role.mouth<0 && role.prop==0 &&
                 role.eyeSource==0 && role.mouthSource==0 &&
                 !role.hideWeapon && !role.hideHalo && role.hidden.Length==0 && (role.shown?.Length??0)==0 && role.tune?.Edited!=true;
             if(original && mode!=StudioMode.EX)continue;
@@ -181,13 +183,16 @@ public sealed partial class StudioPlayer
                 if(original)
                 {
                     if(!driver.GetComponent<MouthAtlas>())RestoreMouths(driver);
-                    BindFaceTracks(director,driver,driver.GetComponents<MouthAtlas>());
+                    var receivers=driver.GetComponents<MouthAtlas>();
+                    if(receivers.Length>0)role.mouthGrid=receivers[0].Grid;
+                    BindFaceTracks(director,driver,receivers);
                 }
                 else
                 {
                     var child=NewSeat(role,true);
                     if(mode==StudioMode.EX)child.mode=StudioMode.EX;
                     child.BindSeat(driver,seat);
+                    Warnings.AddRange(child.Warnings);
                     BindFaceTracks(director,driver,child.mouths);
                     Debug.Log($"Studio seat {i+1} {node.name} → {child.Actor.code} bones {child.Retarget.Count}");
                 }
@@ -203,7 +208,14 @@ public sealed partial class StudioPlayer
 
     void BindFaceTracks(PlayableDirector director,GameObject driver,MouthAtlas[] receivers)
     {
-        if(!director || director.playableAsset is not TimelineAsset timeline || receivers.Length==0)return;
+        if(!director || director.playableAsset is not TimelineAsset timeline)return;
+        // Masked replacements still need the source costume's renderer events.
+        if(receivers.Length==0)
+        {
+            if(!driver.GetComponent<MouthAtlas>())RestoreMouths(driver);
+            receivers=driver.GetComponents<MouthAtlas>();
+            if(receivers.Length==0)return;
+        }
         void AddClips(AnimationTrack track)
         {
             if(track.mutedInHierarchy)return;
@@ -242,6 +254,9 @@ public sealed partial class StudioPlayer
         slot=spec;
         boundRest=BindPose(actor,null);
         PrepareCast();
+        // The first Timeline evaluation recreates the cut-in's halo particles under this anchor.
+        if(mode==StudioMode.EX && actor.transform.Find("HaloRoot") is Transform originalHalo)
+            originalHalo.gameObject.SetActive(false);
         if(!string.IsNullOrEmpty(spec.branch))
         {
             foreach(var r in actor.GetComponentInParent<Animator>(true).GetComponentsInChildren<Renderer>(true))
@@ -265,6 +280,7 @@ public sealed partial class StudioPlayer
         {
             if(active)
             {
+                foreach(var mouth in battle.mouths)mouth.ResetPose();
                 covered.AddRange(root.GetComponentsInChildren<Renderer>(true).Where(x=>!x.forceRenderingOff));
                 shaded.AddRange(root.GetComponentsInChildren<Light>(true).Where(l=>l.enabled));
                 foreach(var r in covered)r.forceRenderingOff=true;
@@ -296,16 +312,17 @@ public sealed partial class StudioPlayer
             if(!driver.activeInHierarchy)continue;
             double local=director.time;
             if(span==null)NativeMotion.Face(receivers,events,(float)local);
-            else if(local>=span.start && local<span.end)
+            // Some cuts write the last expression exactly at the end, before a gap.
+            else if(local+1e-5>=span.start && local<=span.end+1e-5)
                 NativeMotion.Face(receivers,events,(float)span.ToLocalTime(local));
         }
-        if(!secondary && driverBodies!=null && Cast.activeSelf!=DriverVisible)
+        if(!secondary && driverBodies!=null)
         {
             bool visible=DriverVisible;
-            Cast.SetActive(visible);
-            if(HeadDonor)HeadDonor.SetActive(visible);
-            if(gunOwner)gunOwner.SetActive(visible);
-            if(haloOwner)haloOwner.SetActive(visible);
+            if(Cast!=Origin && Cast.activeSelf!=visible)Cast.SetActive(visible);
+            if(HeadDonor && HeadDonor.activeSelf!=visible)HeadDonor.SetActive(visible);
+            if(gunOwner && gunOwner.activeSelf!=visible)gunOwner.SetActive(visible);
+            if(haloOwner && haloOwner.activeSelf!=visible)haloOwner.SetActive(visible);
         }
         foreach(var child in ensemble)
         {

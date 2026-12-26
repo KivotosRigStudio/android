@@ -41,8 +41,7 @@ internal data class RigTune(val grip:Boolean=true,val arm:Float=0f,val locked:Bo
 
 internal fun PhoneStudio.adjust(next:RigTune,continuous:Boolean=false) {
     if(!ready || next==role.tune || loading && (!continuous || tuningSeat!=seat))return
-    val embedded=stage!=null || cut!=null && seat>0
-    val needsSeat=embedded && role==CastRole(role.source,role.source,role.clip) && bones.isEmpty()
+    val needsSeat=(stage!=null || cut!=null) && bones.isEmpty()
     editRole(role.copy(tune=next),continuous)
     if(loading)return
     if(needsSeat){

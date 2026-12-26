@@ -395,7 +395,7 @@ internal class PhoneStudio(val activity: StudioActivity) {
             "光环"->role.copy(halo=id,hideHalo=false)
             else->if(role.source==0 && !hasSeats)CastRole(id,id,idle) else role.copy(body=id)
         }
-        val chosen=if(side=="身体" && cut!=null && seat==0)exWeapon(next) else next
+        val chosen=if(side=="身体")exWeapon(next,before) else next
         if(before.body==0)role=chosen else editRole(chosen)
         if(pickingPart){browse("换件");left=false;right=true;look.panel=false}
         open(if(role.source==before.source)now else 0f)
@@ -484,10 +484,16 @@ internal class PhoneStudio(val activity: StudioActivity) {
         afterEx=false
         skill=0
     }
-    private fun exWeapon(r:CastRole):CastRole {
-        if(r.weapon!=0 || r.body==r.source || r.hideWeapon)return r
+    private fun exWeapon(r:CastRole,previous:CastRole):CastRole {
+        if(cut==null)return r
+        val weapon=when {
+            "武器" in locks->previous.weapon.takeIf {it!=0}?:previous.body
+            r.weapon==previous.source->0
+            else->r.weapon
+        }
+        if(weapon!=0 || r.body==r.source || r.hideWeapon)return r.copy(weapon=weapon)
         val rig=index?.actors?.get(r.source)?.optString("rig").orEmpty()
-        return if(rig.contains("\"part\":\"weapon\""))r.copy(weapon=r.source) else r
+        return r.copy(weapon=if(rig.contains("\"part\":\"weapon\""))r.source else 0)
     }
 
     fun openCut(ex:JSONObject,reset:Boolean=false,carry:CastRole?=null){
@@ -512,11 +518,7 @@ internal class PhoneStudio(val activity: StudioActivity) {
         }
         if(reset)editCast(actors) else cast=actors
         seat=0
-        if(carry!=null){
-            val next=carry.at(role)
-            val follow=carry.weapon==carry.source && "武器" !in locks
-            role=exWeapon(if(follow)next.copy(weapon=0) else next)
-        }
+        if(carry!=null)role=exWeapon(carry.at(role),carry)
         right=cast.size>1
         look.panel=false
         if(right)left=false
@@ -549,7 +551,7 @@ internal class PhoneStudio(val activity: StudioActivity) {
     fun randomSeats(){
         val pool=randomPool()
         if(pool.isEmpty()||loading)return
-        editCast(cast.mapIndexed {i,item->if(i in lockedSeats)item else CastRole(body=pool.random().id()).at(item)})
+        editCast(cast.mapIndexed {i,item->if(i in lockedSeats)item else exWeapon(CastRole(body=pool.random().id()).at(item),item)})
         open()
     }
 
@@ -557,7 +559,7 @@ internal class PhoneStudio(val activity: StudioActivity) {
         if(loading || seat in lockedSeats || other in lockedSeats)return
         val a=role
         val b=cast[other]
-        editCast(cast.toMutableList().also { it[seat]=b.at(a);it[other]=a.at(b) })
+        editCast(cast.toMutableList().also { it[seat]=exWeapon(b.at(a),b);it[other]=exWeapon(a.at(b),a) })
         open()
     }
 
@@ -688,9 +690,10 @@ internal class PhoneStudio(val activity: StudioActivity) {
             val part=when(name){"武器"->"weapon";"光环"->"halo";else->"body"}
             return all.filter {it.getString("rig").contains("\"part\":\"$part\"")}.randomOrNull()?.id()?:id
         }
-        editRole(role.copy(body=pick("身体",role.body),head=pick("头部",role.head),
-            weapon=pick("武器",role.weapon),halo=pick("光环",role.halo),
-            eyeSource=pick("眼睛",role.eyeSource),mouthSource=pick("口型",role.mouthSource)))
+        val head=role.head.takeIf {it!=0}?:role.body
+        editRole(role.copy(body=pick("身体",role.body),head=pick("头部",head),
+            weapon=pick("武器",role.weapon.takeIf {it!=0}?:role.body),halo=pick("光环",role.halo.takeIf {it!=0}?:role.body),
+            eyeSource=pick("眼睛",role.eyeSource.takeIf {it!=0}?:head),mouthSource=pick("口型",role.mouthSource.takeIf {it!=0}?:head)))
         open()
     }
 

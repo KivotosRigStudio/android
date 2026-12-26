@@ -37,6 +37,7 @@ using UnityEngine;
 }
 [Serializable] public class CastRole
 {
+    [NonSerialized] public Vector2Int mouthGrid;
     public int body,source,clip,next,head,weapon,halo,mouth;
     public int eyeSource,mouthSource;
     public int seat;
@@ -109,6 +110,9 @@ public sealed partial class StudioPlayer
         RestoreMouths(actor);
     }
 
+    // Stars and eye highlights can use the face shader but have only their own accessory bones.
+    static bool FaceSkin(SkinnedMeshRenderer skin)=>skin.bones.Any(b=>b && b.name=="Bip001 Head");
+
     static void RestoreMouths(GameObject actor)
     {
         foreach(var skin in actor.GetComponentsInChildren<SkinnedMeshRenderer>(true))
@@ -118,7 +122,7 @@ public sealed partial class StudioPlayer
             {
                 var mat=materials[i];
                 if(mat && mat.HasProperty("_MouthTileTex") && mat.GetTexture("_MouthTileTex")
-                    && (!mat.HasProperty("_KMode") || mat.GetFloat("_KMode")==3))
+                    && (!mat.HasProperty("_KMode") || mat.GetFloat("_KMode")==3) && FaceSkin(skin))
                 {
                     var mouth=actor.AddComponent<MouthAtlas>();
                     mouth.MouthRenderer=skin;
@@ -174,9 +178,9 @@ public sealed partial class StudioPlayer
     void SetFaceTexture(int id,string key,string tint)
     {
         var face=HeadDonor?HeadDonor:Cast;
-        if(id==0 && (mode!=StudioMode.EX || key!="_MouthTileTex" || Origin==face || FaceOverride>=0))return;
+        if(id==0 && (!UsesExRig || key!="_MouthTileTex" || Origin==face || FaceOverride>=0))return;
         var prefab=id==0?Origin:library.actors[ActorIndex(id)].prefab;
-        var sourceMat=prefab.GetComponentsInChildren<SkinnedMeshRenderer>(true)
+        var sourceMat=prefab.GetComponentsInChildren<SkinnedMeshRenderer>(true).Where(FaceSkin)
             .SelectMany(r=>r.sharedMaterials).FirstOrDefault(m=>m && m.shader &&
                 (m.shader.name=="MX/C-EyesMouth" || m.HasProperty("_KMode") && m.GetFloat("_KMode")==3) && m.GetTexture(key));
         var targets=face.GetComponents<MouthAtlas>();
@@ -204,7 +208,7 @@ public sealed partial class StudioPlayer
 
     static bool Named(string name,string token)=>name.IndexOf(token,StringComparison.OrdinalIgnoreCase)>=0;
 
-    static bool FullCostume(SkinnedMeshRenderer skin)
+    internal static bool FullCostume(SkinnedMeshRenderer skin)
     {
         var bones=skin.bones;
         return bones.Any(b=>b && b.name=="Bip001 Pelvis") && bones.Any(b=>b && b.name=="Bip001 Head");
@@ -220,6 +224,12 @@ public sealed partial class StudioPlayer
         var rule=parts?.FirstOrDefault(p=>p.path==path) ??
             parts?.FirstOrDefault(p=>p.path==r.name || p.path.EndsWith("/"+r.name,StringComparison.Ordinal));
         if(rule?.part is "body" or "head" or "hair" or "face" or "halo" or "weapon" or "shield")return true;
+        if(rule?.part is "other" or "accessory" && r is SkinnedMeshRenderer accessory && !Named(r.name,"prop"))
+        {
+            var bones=accessory.bones;
+            var head=RigCast.Find(owner,"Bip001 Head");
+            if(head && bones.Length>0 && bones.All(b=>b && b.IsChildOf(head)))return true;
+        }
         // Some costumes have separate sleeves, arms, hands or legs tagged as "other".
         // Check the joints too: HandGrenade and Handgun are props.
         if(rule?.part=="other" && r is SkinnedMeshRenderer skin)
@@ -243,7 +253,12 @@ public sealed partial class StudioPlayer
         Cast.GetComponent<MouthAtlas>()?.BindDriver(Origin.transform);
         if(HeadDonor)HeadDonor.GetComponent<MouthAtlas>()?.BindDriver(Origin.transform);
         SetFaceTexture(currentRole.eyeSource,"_MainTex","_EyeTint");
-        SetFaceTexture(currentRole.mouthSource,"_MouthTileTex","_MouthTint");
+        if(currentRole.mouthSource!=0)SetFaceTexture(currentRole.mouthSource,"_MouthTileTex","_MouthTint");
+        var mouth=(HeadDonor?HeadDonor:Cast).GetComponent<MouthAtlas>();
+        var grid=currentRole.mouthGrid=mouth?mouth.Grid:Vector2Int.zero;
+        if(FaceOverride>=0 && (FaceOverride%100>=grid.x || FaceOverride/100>=grid.y))
+            currentRole.mouth=FaceOverride=-1;
+        if(mouth && !mouth.selectedMouth)SetFaceTexture(0,"_MouthTileTex","_MouthTint");
         bool borrowedWeapon=currentRole.prop!=0 && currentRole.meshes.Any(name=>name.IndexOf("Weapon",StringComparison.OrdinalIgnoreCase)>=0);
         foreach(var r in root.GetComponentsInChildren<Renderer>(true))
         {

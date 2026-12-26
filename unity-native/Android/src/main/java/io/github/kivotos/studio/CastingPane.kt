@@ -558,6 +558,9 @@ private fun motionTitle(clip:JSONObject,type:String):String {
     val labels=LocalLabels.current
     val portrait=LocalPortrait.current
     val head=r.head.takeIf {it!=0}?:r.body
+    val face=s.seatParts.getOrNull(s.seat)
+    val rows=face?.optInt("mouthRows")?:0
+    val cols=face?.optInt("mouthCols")?:0
     val parts=listOf("身体" to r.body,"头部" to head,"武器" to r.weapon,"光环" to r.halo,
         "眼睛" to (r.eyeSource.takeIf {it!=0}?:head),"口型" to (r.mouthSource.takeIf {it!=0}?:head))
     fun change(role:CastRole){if(!s.loading){s.editRole(role);s.open()}}
@@ -615,25 +618,25 @@ private fun motionTitle(clip:JSONObject,type:String):String {
                 Chip("动作来源",{s.browse("角色","动作来源")})
             }}
             if(r.prop!=0)item {Chip("卸下道具 · "+s.actorName(r.prop),s::unmount,enabled=!s.loading,modifier=Modifier.padding(horizontal=12.dp))}
-            item {
-                var row by rememberSaveable(r.body,r.head){mutableIntStateOf(maxOf(0,r.mouth/100))}
+            if(rows>0 && cols>0)item {
+                var row by rememberSaveable(r.body,r.head,r.mouthSource,rows){mutableIntStateOf((r.mouth/100).coerceIn(0,rows-1))}
                 Column(Modifier.padding(horizontal=12.dp),verticalArrangement=Arrangement.spacedBy(7.dp)){
                     Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalAlignment=Alignment.CenterVertically){
                         Label("表情",Modifier.weight(1f),style=studioType.titleSmall)
                         Chip("自动",{change(r.copy(mouth=-1))},r.mouth<0)
                         Row(Modifier.background(c.surface,CircleShape),verticalAlignment=Alignment.CenterVertically){
-                            IconButton({row=(row+7)%8},Modifier.size(40.dp).semantics {contentDescription=labels.text("上一组表情")}){
+                            IconButton({row=(row+rows-1)%rows},Modifier.size(40.dp).semantics {contentDescription=labels.text("上一组表情")}){
                                 Box(Modifier.scale(-1f,1f)){Glyph(Mark.NEXT,c.primary,17.dp)}
                             }
-                            Text("${row+1}/8",style=studioType.labelLarge,color=c.onSurface)
-                            IconButton({row=(row+1)%8},Modifier.size(40.dp).semantics {contentDescription=labels.text("下一组表情")}){
+                            Text("${row+1}/$rows",style=studioType.labelLarge,color=c.onSurface)
+                            IconButton({row=(row+1)%rows},Modifier.size(40.dp).semantics {contentDescription=labels.text("下一组表情")}){
                                 Glyph(Mark.NEXT,c.primary,17.dp)
                             }
                         }
                     }
-                    repeat(2){y->
+                    repeat((cols+3)/4){y->
                         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(6.dp)){
-                            repeat(4){x->
+                            repeat(minOf(4,cols-y*4)){x->
                                 val tile=row*100+y*4+x
                                 Chip(tile.toString(),{change(r.copy(mouth=tile))},r.mouth==tile,
                                     enabled=!s.loading,modifier=Modifier.weight(1f).height(48.dp))

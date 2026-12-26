@@ -23,6 +23,7 @@ using UnityEngine.Scripting;
 [Serializable] public class DeviceParts
 {
     public string[] renderers,defaultHidden,bones,drivers;
+    public int mouthCols,mouthRows,mouth;
 }
 [Serializable] public class DevicePartsList { public DeviceParts[] slots; }
 
@@ -97,6 +98,17 @@ public sealed partial class StudioPlayer
     {
         if(!Cast || currentRole==null)return;
         FindJoints(Cast,joints);
+        if(HeadDonor)
+        {
+            foreach(var node in ownHead.GetComponentsInChildren<Transform>(true))joints.Remove(node.name);
+            foreach(var node in otherHead.GetComponentsInChildren<Transform>(true))
+                if(!node.TryGetComponent<Renderer>(out _))joints.TryAdd(node.name,node);
+            foreach(var entry in library.actors[head].rest)
+            {
+                var node=HeadDonor.transform.Find(entry.path);
+                if(node && node.IsChildOf(otherHead))resting[node]=entry;
+            }
+        }
         FindJoints(Origin,driverJoints);
         foreach(var node in joints.Values)idlePose[node]=new LocalState(node);
         foreach(var entry in Actor.rest)
@@ -109,10 +121,12 @@ public sealed partial class StudioPlayer
         var gunModel=gunOwner?gunOwner:Cast;
         var haloModel=haloOwner?haloOwner:Cast;
         var gunRig=rules[weapon>=0?library.actors[weapon].id:Actor.id];
-        var link=gunRig.grips?.FirstOrDefault();
+        var link=UsesExRig?gunRig.grips?.FirstOrDefault(g=>g.bone.EndsWith("/Bip001_Weapon_R",StringComparison.Ordinal)):null;
+        link??=gunRig.grips?.FirstOrDefault();
         if(link!=null)gun=gunModel.transform.Find(link.bone);
         if(!gun)gun=RigCast.Find(gunModel,"Bip001_Weapon")??RigCast.Find(gunModel,"Bip001 Weapon");
-        originalGun=RigCast.Find(Origin,"Bip001_Weapon")??RigCast.Find(Origin,"Bip001 Weapon");
+        originalGun=UsesExRig?RigCast.MainWeapon(driverJoints):
+            RigCast.Find(Origin,"Bip001_Weapon")??RigCast.Find(Origin,"Bip001 Weapon");
         if(gunModel!=Origin && !currentRole.hideWeapon)
         {
             sourceWeapons=Origin.GetComponentsInChildren<Renderer>(true)
@@ -216,11 +230,15 @@ public sealed partial class StudioPlayer
         var list=new DevicePartsList{slots=new DeviceParts[count]};
         for(int i=0;i<count;i++)
         {
-            var actor=Cast && currentRole?.seat==i?this:ensemble.FirstOrDefault(a=>a.currentRole?.seat==i && a.Cast);
+            var actor=Cast && currentRole?.seat==i?this:ensemble.FirstOrDefault(a=>a!=battle && a.currentRole?.seat==i && a.Cast);
             if(!actor)list.slots[i]=new DeviceParts{renderers=Array.Empty<string>(),bones=Array.Empty<string>(),drivers=Array.Empty<string>()};
             else list.slots[i]=new DeviceParts{renderers=actor.pieces.Select(r=>r.name).Distinct().ToArray(),
                 defaultHidden=actor.defaultHidden.ToArray(),bones=actor.joints.Keys.ToArray(),
                 drivers=actor.driverJoints.Keys.ToArray()};
+            var role=currentTake.roles[i];
+            list.slots[i].mouthCols=role.mouthGrid.x;
+            list.slots[i].mouthRows=role.mouthGrid.y;
+            list.slots[i].mouth=role.mouth;
         }
         return JsonUtility.ToJson(list);
     }
@@ -249,7 +267,14 @@ public sealed partial class StudioPlayer
         if(sourceWeapons!=null && (sourceWeapons.Length>0 || followShot))
         {
             bool visible=!string.IsNullOrEmpty(tune.anchor) || sourceWeapons.Any(r=>r.enabled && r.gameObject.activeInHierarchy);
-            foreach(var r in targetWeapons)r.forceRenderingOff=!visible || !PieceVisible(r.name);
+            foreach(var r in targetWeapons)
+            {
+                bool shown=visible;
+                if(visible && UsesExRig && currentRole.weapon==currentRole.source && string.IsNullOrEmpty(tune.anchor))
+                    foreach(var piece in sourceWeapons)
+                        if(piece.name==r.name){shown=piece.enabled && piece.gameObject.activeInHierarchy;break;}
+                r.forceRenderingOff=!shown || !PieceVisible(r.name);
+            }
             if(!visible)return;
         }
         if(!gun || currentRole.hideWeapon || !gun.gameObject.activeInHierarchy)return;
@@ -263,7 +288,7 @@ public sealed partial class StudioPlayer
         }
         if(!tune.grip || (Retarget==null && !gunOwner) || !originalGun || !originalGun.gameObject.activeInHierarchy ||
             gun.lossyScale.sqrMagnitude<1e-6f || originalGun.lossyScale.sqrMagnitude<1e-6f)return;
-        if(mode==StudioMode.EX)
+        if(UsesExRig)
         {
             // EXs can switch hands or holster the weapon. Follow the closest animated hand.
             float nearest=.18f;
@@ -301,6 +326,9 @@ public sealed partial class StudioPlayer
     {
         var tune=currentRole?.tune;
         if(!bodyNode || tune==null)return;
+        bool moveHead=HeadDonor && (tune.locked || tune.adjustments.Length>0);
+        var headPosition=moveHead?ownHead.position:Vector3.zero;
+        var headRotation=moveHead?ownHead.rotation:Quaternion.identity;
         if(tune.locked && idlePose.TryGetValue(bodyNode,out var initial))
         {
             Remember(bodyNode);
@@ -345,6 +373,13 @@ public sealed partial class StudioPlayer
             node.position+=delta;
             node.localRotation*=Quaternion.Euler(edit.pitch,edit.yaw,edit.roll);
             node.localScale=edit.muted?Vector3.one*.001f:Vector3.Scale(node.localScale,new Vector3(edit.sx,edit.sy,edit.sz));
+        }
+        if(moveHead)
+        {
+            // Carry the neck's change to the head root, preserving edits on the donor's own joints.
+            var tr=HeadDonor.transform;
+            var turn=ownHead.rotation*Quaternion.Inverse(headRotation);
+            tr.SetPositionAndRotation(ownHead.position+turn*(tr.position-headPosition),turn*tr.rotation);
         }
     }
 

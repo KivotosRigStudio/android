@@ -108,7 +108,19 @@ internal fun MobileIndex.take(roles:List<CastRole>,cut:JSONObject?,battle:Int,st
     val cast=active.map { (id,motions)->
         val person=actors.getValue(id)
         val rig=JSONObject(person.optString("rig","{}"))
-        if(id in split)for(part in rig.items("parts"))if(part.optInt("mesh")!=0)use(part.getInt("mesh"))
+        if(id in split)for(part in rig.items("parts")){
+            val path=part.getString("path")
+            // Some field NPCs wrap a complete character prefab with its own skin index.
+            if(part.optInt("mesh")==0 && part.optString("part")=="body" && '/' in path){
+                val child=people.values.firstOrNull {it.getString("code")==path.substringBefore('/')}
+                if(child!=null){
+                    val skin=JSONObject(child.getString("rig")).items("parts")
+                        .firstOrNull {it.getString("path")==path.substringAfter('/')}
+                    if(skin!=null)part.put("mesh",skin.optInt("mesh"))
+                }
+            }
+            if(part.optInt("mesh")!=0)use(part.getInt("mesh"))
+        }
         JSONObject().put("id",id).put("code",person.getString("code")).put("rig",rig).put("clips",JSONArray(motions))
     }
     if(group!=null){

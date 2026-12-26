@@ -13,14 +13,16 @@ public sealed partial class StudioPlayer
         foreach(var skin in actor.GetComponentsInChildren<SkinnedMeshRenderer>(true))
         {
             var original=skin.sharedMesh;
-            if(!original || original.isReadable || RigCast.IsWeapon(skin)) continue;
+            if(!original || original.isReadable || RigCast.IsWeapon(skin) || RigCast.IsHalo(skin)) continue;
             var isHead=skin.bones.Select(b=>b && b.IsChildOf(bone)).ToArray();
             if(!isHead.Any(x=>x) || isHead.All(x=>x)) continue;
             var path=RigCast.Path(skin.transform,actor.transform);
             var part=rules[person.id].parts?.FirstOrDefault(p=>p.path==path && p.mesh!=0);
             var entry=part==null?null:bundles.Entry(part.mesh);
             if(entry==null) throw new InvalidOperationException("缺少头部划分参数 · "+path);
-            var data=host.Call<sbyte[]>("readStudioSkin",entry.owner,original.name);
+            // Effect and model meshes can share a name. An FBX, in turn, has several named submeshes.
+            var key=entry.path.EndsWith(".mesh",StringComparison.OrdinalIgnoreCase)?entry.path:original.name;
+            var data=host.Call<sbyte[]>("readStudioSkin",entry.owner,key);
             using var reader=new BinaryReader(new MemoryStream((byte[])(object)data));
             T[] Read<T>(int count,Func<T> read)
             {

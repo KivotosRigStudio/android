@@ -30,8 +30,17 @@ public sealed class MouthAtlas : MonoBehaviour
     }
     internal Material selectedMouth,motionMouth;
     Atlas preferred;
+    internal Vector2Int Grid
+    {
+        get
+        {
+            var mat=selectedMouth?selectedMouth:MouthRenderer.sharedMaterials[MouthMaterialIndex];
+            return new Vector2Int(Mathf.RoundToInt(mat.GetFloat("_MouthTileCols")),Mathf.RoundToInt(mat.GetFloat("_MouthTileRows")));
+        }
+    }
     Transform driver;
     SkinnedMeshRenderer faceShape;
+    MouthAtlas[] shapeMouths;
     Transform upperL,lowerL,upperR,lowerR;
     SkinnedMeshRenderer[] sourceFaces,targetFaces;
     public bool Applied { get; private set; }
@@ -53,6 +62,7 @@ public sealed class MouthAtlas : MonoBehaviour
         faceShape=source.Find("CH0069_Cutin_Face_Outline")?.GetComponent<SkinnedMeshRenderer>();
         if(faceShape)
         {
+            shapeMouths=GetComponents<MouthAtlas>();
             upperL=RigCast.Find(gameObject,"Bip001 eye_L");
             lowerL=RigCast.Find(gameObject,"Bip001 bone_eye_D_L");
             upperR=RigCast.Find(gameObject,"Bip001 eye_R");
@@ -70,7 +80,8 @@ public sealed class MouthAtlas : MonoBehaviour
         // Mika's cut-in animates eyelids and lips with two mesh shapes instead of the standard rig.
         if(faceShape)
         {
-            float blink=faceShape.GetBlendShapeWeight(0)*.01f;
+            // The eyelash meshes meet before their upper and lower joint centers coincide.
+            float blink=faceShape.GetBlendShapeWeight(0)*.008f;
             void CloseLids(Transform upper,Transform lower)
             {
                 if(!upper || !lower)return;
@@ -81,13 +92,32 @@ public sealed class MouthAtlas : MonoBehaviour
             CloseLids(upperL,lowerL);
             CloseLids(upperR,lowerR);
             float open=faceShape.GetBlendShapeWeight(1);
-            if(motionMouth)SetMouthTile(open>65?3:open>30?402:401);
+            foreach(var mouth in shapeMouths)
+                if(mouth.motionMouth || mouth.selectedMouth)mouth.ApplyLipShape(open);
         }
         if(sourceFaces==null)return;
         // A cut can animate Renderer.enabled, the face GameObject, or both.
         int slot=System.Array.FindIndex(sourceFaces,r=>r.enabled && r.gameObject.activeSelf);
         if(slot<0 || slot>=targetFaces.Length)slot=0;
         for(int i=0;i<targetFaces.Length;i++)targetFaces[i].enabled=i==slot;
+    }
+
+    void ApplyLipShape(float open)
+    {
+        // Equal-sized sheets can have different tile orders.
+        var (closed,parted,smile)=preferred.texture.name switch
+        {
+            "Character_Mouth_Black" or "Character_Mouth_Decagramaton"=>(401,402,405),
+            "Character_Mouth_High"=>(700,603,506),
+            "Character_Mouth_2"=>(500,605,700),
+            "Hina_Mouth"=>(300,301,201),
+            "Izuna_Mouth"=>(100,103,302),
+            "Tsurugi_Mouth"=>(201,300,301),
+            "CH0107_Mouth"=>(101,203,201),
+            "CH0079_Mouth" or "CH0344_Mouth"=>(202,301,302),
+            _=>(401,402,3)
+        };
+        SetMouthTile(open>65?smile:open>30?parted:closed);
     }
 
     public void SetFaceMesh(int sibling,bool show)
@@ -115,14 +145,8 @@ public sealed class MouthAtlas : MonoBehaviour
             if (MouthMaterialIndex < 0 || MouthMaterialIndex >= materials.Length) return;
             var mat = materials[MouthMaterialIndex];
             if (!mat || !mat.HasProperty("_MouthTileTex")) return;
-            preferred=new Atlas(selectedMouth?selectedMouth:mat);
-            if(motionMouth)
-            {
-                // Use the EX's resting expression too, including shots with no mouth events.
-                var motion=new Atlas(motionMouth);
-                if(motion.columns==preferred.columns && motion.rows==preferred.rows)preferred.uv=motion.uv;
-                else preferred=motion;
-            }
+            // EX tile indices and the resting offset belong to the same sheet.
+            preferred=new Atlas(selectedMouth?selectedMouth:motionMouth?motionMouth:mat);
             block = new MaterialPropertyBlock();
         }
         Tile=0;

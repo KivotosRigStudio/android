@@ -128,6 +128,9 @@ class StudioActivity : ComponentActivity(), IUnityPlayerLifecycleEvents, IUnityP
         desk.renderedPerformance=desk.cut!=null || desk.stage!=null
         desk.camera=view
         desk.seatParts=org.json.JSONObject(nodes).items("slots")
+        desk.cast=desk.cast.mapIndexed {i,r->
+            if(r.mouth<0)r else r.copy(mouth=desk.seatParts[i].optInt("mouth",-1))
+        }
         desk.loading=false
         desk.ready=true
         desk.status=note

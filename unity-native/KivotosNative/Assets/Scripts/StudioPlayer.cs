@@ -310,6 +310,9 @@ public sealed partial class StudioPlayer : MonoBehaviour
     {
         Cast=Origin;
 #if KRS_MOBILE
+        if(mode==StudioMode.EX && (model!=source || boundRest!=null || head>=0 || weapon>=0 || halo>=0))
+            driverBodies=Origin.GetComponentsInChildren<SkinnedMeshRenderer>(true)
+                .Where(r=>r.transform.parent==Origin.transform && FullCostume(r)).ToArray();
         if(model!=source || boundRest!=null)
 #else
         if(model!=source)
@@ -317,11 +320,8 @@ public sealed partial class StudioPlayer : MonoBehaviour
         {
             Cast=SpawnActor(Actor,root.transform,false);
 #if KRS_MOBILE
-            if(mode==StudioMode.EX)
-                driverBodies=Origin.GetComponentsInChildren<SkinnedMeshRenderer>(true)
-                    .Where(r=>r.transform.parent==Origin.transform && FullCostume(r)).ToArray();
             Retarget=new RigCast(Origin,boundRest??Source.rest,Cast,Actor,
-                boundRest!=null && (!localDriver || lockPlacement),mode==StudioMode.EX);
+                boundRest!=null && (!localDriver || lockPlacement),UsesExRig);
 #else
             Retarget=new RigCast(Origin,Source.rest,Cast,Actor);
 #endif
@@ -355,7 +355,7 @@ public sealed partial class StudioPlayer : MonoBehaviour
     {
 #if KRS_MOBILE
         // The replacement body may lack a mouth bone or use different weapon sockets.
-        if(mode==StudioMode.EX)
+        if(UsesExRig)
         {
             gear.Add(followSource
                 ?new RigCast(Origin,boundRest??Source.rest,donor,library.actors[index],boundRest!=null,true)

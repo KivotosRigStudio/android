@@ -7,11 +7,13 @@ import kotlin.math.sqrt
 
 // The player can draw a non-readable skin but cannot split its triangles.
 // Read only this skin from the same installed mesh bundle used by Unity.
-internal fun PhoneStudio.readSkin(path:String,name:String):ByteArray {
+internal fun PhoneStudio.readSkin(path:String,key:String):ByteArray {
     val stream=ParcelFileDescriptor.AutoCloseInputStream(ParcelFileDescriptor.adoptFd(openAsset(path)))
     val lib=UnityLibrary(listOf(UnityArchive(path.substringAfterLast('/'),stream.use {it.readBytes()})))
-    val obj=lib.assets.values.firstNotNullOfOrNull { a->a.objects.values.find { it.classId==43 && it.name==name } }
-    val data=requireNotNull(obj){"找不到蒙皮 · $name"}.fields()
+    val obj=if(key.endsWith(".mesh",true)){
+        lib.containers().firstOrNull { (asset,mesh)->mesh.classId==43 && asset.equals(key,true) }?.second
+    }else lib.assets.values.firstNotNullOfOrNull { a->a.objects.values.find { it.classId==43 && it.name==key } }
+    val data=requireNotNull(obj){"找不到蒙皮 · $key"}.fields()
     val (xyz,uv,colors,weights,joints,faces,raw)=unityGeometry(data,lib)
     val poses=data["m_BindPose"].rows()
     val n=xyz.size/3
