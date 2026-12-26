@@ -6,7 +6,7 @@
 
 在手机上预览《蔚蓝档案》的 3D 动作，替换 EX 演员，调整镜头并导出片段。
 
-**Android 11+**　·　**ARM64 / x86_64 / 通用包**　·　**RC 早期测试版**
+**Android 11+**　·　**ARM64 / x86_64 通用包**　·　**早期测试版**
 
 </div>
 
@@ -16,7 +16,7 @@
 > **非官方粉丝同人作品**　本项目与游戏开发商、发行商及各地区运营方无隶属或合作关系。原作角色、模型、美术、动画、音乐及商标等权利归各自权利人所有。公开源码及 APK 不附带游戏资源。分享作品前请确认相关使用规则。
 
 > [!IMPORTANT]
-> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。云端构建通过不代表已在你的设备上验证。
+> **AI Slop · 早期测试**　大量代码由 AI 生成，代码质量不高，仍有很多 Bug。换人可能出现掉手、穿模、配件错位或贴图丢失，部分设备会卡顿或导出失败。
 
 <div align="center">
 
@@ -24,20 +24,9 @@
 
 </div>
 
-## 选择安装包
+## 首次安装
 
-打开 [Releases](https://github.com/KivotosRigStudio/android/releases)，找到最新的预发布版本，展开 **Assets**，下载一个以 `.apk` 结尾的文件。三个包都包含 Unity EX 播放器。
-
-| 文件后缀 | 适用设备 |
-| --- | --- |
-| `arm64-v8a.apk` | 主流 64 位 ARM 手机和平板 |
-| `x86_64.apk` | 支持 x86_64 的安卓模拟器 |
-| `universal.apk` | 同时包含以上两种架构，体积较大，适合不确定设备架构时使用 |
-
-仅支持 32 位 ARM 或 x86 的设备无法安装。Actions 中标注 `debug-no-unity` 的调试包用于测试工作台，日常使用请选择 Release 附件。
-
-> [!IMPORTANT]
-> **从 RC.1 或 RC.2 升级**　自 0.5-rc.3 起改用独立发布签名，包名不变。请先将作品和希望保留的数据保存到应用目录之外，再卸载旧版 Studio，安装新版。卸载会清除应用本地数据。无需卸载游戏。此后同签名的更高版本可直接升级。
+在 [Releases](https://github.com/KivotosRigStudio/android/releases) 的 **Assets** 中下载 `KivotosRigStudio-Android-universal.apk`，打开文件，按系统提示安装。通用包内含 Unity EX 播放器，适用于 Android 11 及以上的 ARM64 手机、平板和 x86_64 模拟器。
 
 ## 先选资源来源
 
@@ -108,7 +97,7 @@
 
 [竖屏工作台](unity-native/Android/src/main) · [Unity 渲染与换件](unity-native/Android/Unity) · [日服和国服索引](index)
 
-本地构建使用独立包名 `io.github.kivotos.studio.nativeplayer`，可与 RC 版共存。准备 Unity 6000.3.27f2（含 Android Build Support、SDK、NDK 和 OpenJDK）、Android SDK 36 和 Gradle 8.14.3。在 PowerShell 7 中将以下变量设为本机 Unity.exe、Android SDK 目录和 gradle.bat 的路径，从仓库根目录执行。
+准备 Unity 6000.3.27f2（含 Android Build Support、SDK、NDK 和 OpenJDK）、Android SDK 36 和 Gradle 8.14.3。在 PowerShell 7 中将以下变量设为本机 Unity.exe、Android SDK 目录和 gradle.bat 的路径，从仓库根目录执行。
 
 ```powershell
 pwsh -NoProfile -File .\unity-native\tools\android.ps1 -Editor $EditorPath -Sdk $SdkPath -Gradle $GradlePath
