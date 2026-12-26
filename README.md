@@ -20,13 +20,13 @@
 
 <div align="center">
 
-**[下载最新测试版 APK](https://github.com/KivotosRigStudio/android/releases)**　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)　·　[网页版](https://kivotosrigstudio.github.io/web/)
+**[下载 Android 通用 APK](https://github.com/KivotosRigStudio/android/releases/latest/download/KivotosRigStudio-Android-universal.apk)**　·　[发布页](https://github.com/KivotosRigStudio/android/releases/latest)　·　[Hugging Face](https://huggingface.co/spaces/8Cx4SQBvJJYvLt/Kivotos-Rig-Studio-Android)　·　[网页版](https://kivotosrigstudio.github.io/web/)　·　[报告问题](https://github.com/KivotosRigStudio/android/issues)
 
 </div>
 
 ## 首次安装
 
-在 [Releases](https://github.com/KivotosRigStudio/android/releases) 的 **Assets** 中下载 `KivotosRigStudio-Android-universal.apk`，打开文件，按系统提示安装。通用包内含 Unity EX 播放器，适用于 Android 11 及以上的 ARM64 手机、平板和 x86_64 模拟器。
+打开下载的 `KivotosRigStudio-Android-universal.apk`，按系统提示安装。通用包内含 Unity EX 播放器，适用于 Android 11 及以上的 ARM64 手机、平板和 x86_64 模拟器。
 
 ## 先选资源来源
 
@@ -40,8 +40,8 @@
 
 1. **启动 Shizuku。** 从 [官方 Releases](https://github.com/RikkaApps/Shizuku/releases) 安装，按[中文使用指南](https://shizuku.rikka.app/zh-hans/guide/setup/)完成启动。确认服务显示正在运行。
 2. **读取目录。** 在原生工作台打开「更多」→「资源与设置」，连接 Shizuku。核对授权请求来自本应用，允许后等待扫描完成。日服和国服各有内置索引，可在此联网检查 GitHub 上的索引更新。
-3. **换演员。** 先试播一个普通动作。角色 A 决定谁出镜，动作 B 决定播放谁的动作。若要看 EX，在 EX 面板选择演出和一名出演角色。同一角色跨分镜沿用这次选择。
-4. **检查画面。** 拖动时间轴，看看手部、光环和随身道具是否跟得上动作。普通动作可调整自由镜头，带原镜头的 EX 则跟随演出。乐队爱理的背包可在调整面板恢复。
+3. **换演员。** 在「EX 演出」选一段演出，再选出演角色。角色 A 决定谁出镜，动作 B 决定播放谁的动作。点「换人」可分别选择身体、头部、武器和光环。同一角色在不同分镜中沿用这次选择。
+4. **检查画面。** 暂停并拖动时间轴，检查眨眼、口型、手部动作和配件位置。支持「EX 连播」的演出还可以接续战斗动作。乐队爱理的背包可在调整面板恢复。
 5. **导出短片。** 先截取 3 秒，选 MP4、长边 720 和 30 FPS，确认宽高后导出。选“保存到本机下载”可在 `Download/KivotosStudio` 查找成品，也可以自行选择保存位置。
 
 ### 选哪种格式
