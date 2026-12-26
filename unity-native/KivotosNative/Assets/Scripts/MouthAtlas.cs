@@ -1,3 +1,4 @@
+using System.Linq;
 using UnityEngine;
 
 public sealed class MouthAtlas : MonoBehaviour
@@ -8,28 +9,105 @@ public sealed class MouthAtlas : MonoBehaviour
     public int Tile { get; private set; }
     public Vector4 UV { get; private set; }
     MaterialPropertyBlock block;
-    Vector2 scale, step;
-    Vector4 original;
+    struct Atlas
+    {
+        public Texture texture;
+        public Vector4 uv;
+        public int columns,rows;
+        public Atlas(Material mat)
+        {
+            texture=mat.GetTexture("_MouthTileTex");
+            var scale=mat.GetTextureScale("_MouthTileTex");
+            var offset=mat.GetTextureOffset("_MouthTileTex");
+            // Several presets address a tile on a repeated copy of the sheet.
+            if(offset.x<0 || offset.x>1)offset.x=Mathf.Repeat(offset.x,1);
+            if(offset.y<0 || offset.y>1)offset.y=Mathf.Repeat(offset.y,1);
+            uv=new Vector4(scale.x,scale.y,offset.x,offset.y);
+            columns=Mathf.RoundToInt(mat.GetFloat("_MouthTileCols"));
+            rows=Mathf.RoundToInt(mat.GetFloat("_MouthTileRows"));
+        }
+        public bool Contains(int n)=>n%100<columns && n/100<rows;
+    }
+    internal Material selectedMouth,motionMouth;
+    Atlas preferred;
+    Transform driver;
+    SkinnedMeshRenderer faceShape;
+    Transform upperL,lowerL,upperR,lowerR;
+    SkinnedMeshRenderer[] sourceFaces,targetFaces;
     public bool Applied { get; private set; }
     readonly System.Collections.Generic.Dictionary<Renderer,bool> faceDefaults=new System.Collections.Generic.Dictionary<Renderer,bool>();
 
     public void SetMouthTile(int tile) => Apply(tile, tile < 0);
     public void SetHorizontallyFlippedMouthTile(int tile) => Apply(tile, true);
 
+    static SkinnedMeshRenderer[] Faces(Transform actor) => actor.Cast<Transform>()
+        .Where(t=>t.name.Contains("_Face") && !t.name.Contains("_Face00_"))
+        .Select(t=>t.GetComponent<SkinnedMeshRenderer>()).Where(r=>r)
+        .OrderByDescending(r=>r.name.EndsWith("_Face_Outline",System.StringComparison.Ordinal))
+        .ThenBy(r=>r.name,System.StringComparer.Ordinal).ToArray();
+
+    internal void BindDriver(Transform source)
+    {
+        if(source==transform)return;
+        driver=source;
+        faceShape=source.Find("CH0069_Cutin_Face_Outline")?.GetComponent<SkinnedMeshRenderer>();
+        if(faceShape)
+        {
+            upperL=RigCast.Find(gameObject,"Bip001 eye_L");
+            lowerL=RigCast.Find(gameObject,"Bip001 bone_eye_D_L");
+            upperR=RigCast.Find(gameObject,"Bip001 eye_R");
+            lowerR=RigCast.Find(gameObject,"Bip001 bone_eye_D_R");
+        }
+        targetFaces=Faces(transform);
+        if(targetFaces.Length<2)return;
+        sourceFaces=Faces(driver);
+        foreach(var face in targetFaces)face.gameObject.SetActive(true);
+        FollowFace();
+    }
+
+    internal void FollowFace()
+    {
+        // Mika's cut-in animates eyelids and lips with two mesh shapes instead of the standard rig.
+        if(faceShape)
+        {
+            float blink=faceShape.GetBlendShapeWeight(0)*.01f;
+            void CloseLids(Transform upper,Transform lower)
+            {
+                if(!upper || !lower)return;
+                var delta=Vector3.right*((lower.localPosition.x-upper.localPosition.x)*blink);
+                upper.localPosition+=delta*.85f;
+                lower.localPosition-=delta*.15f;
+            }
+            CloseLids(upperL,lowerL);
+            CloseLids(upperR,lowerR);
+            float open=faceShape.GetBlendShapeWeight(1);
+            if(motionMouth)SetMouthTile(open>65?3:open>30?402:401);
+        }
+        if(sourceFaces==null)return;
+        // A cut can animate Renderer.enabled, the face GameObject, or both.
+        int slot=System.Array.FindIndex(sourceFaces,r=>r.enabled && r.gameObject.activeSelf);
+        if(slot<0 || slot>=targetFaces.Length)slot=0;
+        for(int i=0;i<targetFaces.Length;i++)targetFaces[i].enabled=i==slot;
+    }
+
     public void SetFaceMesh(int sibling,bool show)
     {
-        if(sibling<0 || sibling>=transform.childCount) return;
-        var child=transform.GetChild(sibling);
-        if(child.name.Contains("_Face") && child.TryGetComponent<Renderer>(out var face))
-        {
-            if(!faceDefaults.ContainsKey(face)) faceDefaults.Add(face,face.enabled);
-            face.enabled=show;
-        }
+        // Sibling indices refer only to the animated prefab. A different model can have an arm at that index.
+        var actor=driver?driver:transform;
+        if(sibling<0 || sibling>=actor.childCount ||
+            !actor.GetChild(sibling).TryGetComponent<SkinnedMeshRenderer>(out var child))return;
+        faceDefaults.TryAdd(child,child.enabled);
+        child.enabled=show;
     }
 
     public void ResetPose()
     {
         foreach(var pair in faceDefaults) pair.Key.enabled=pair.Value;
+        SetMouthTileToDefault();
+    }
+
+    public void SetMouthTileToDefault()
+    {
         if (!MouthRenderer) return;
         if (block == null)
         {
@@ -37,33 +115,40 @@ public sealed class MouthAtlas : MonoBehaviour
             if (MouthMaterialIndex < 0 || MouthMaterialIndex >= materials.Length) return;
             var mat = materials[MouthMaterialIndex];
             if (!mat || !mat.HasProperty("_MouthTileTex")) return;
-            scale = mat.GetTextureScale("_MouthTileTex");
-            var offset=mat.GetTextureOffset("_MouthTileTex");
-            original=new Vector4(scale.x,scale.y,offset.x,offset.y);
-            step = new Vector2(1f / mat.GetFloat("_MouthTileCols"), 1f / mat.GetFloat("_MouthTileRows"));
+            preferred=new Atlas(selectedMouth?selectedMouth:mat);
+            if(motionMouth)
+            {
+                // Use the EX's resting expression too, including shots with no mouth events.
+                var motion=new Atlas(motionMouth);
+                if(motion.columns==preferred.columns && motion.rows==preferred.rows)preferred.uv=motion.uv;
+                else preferred=motion;
+            }
             block = new MaterialPropertyBlock();
         }
         Tile=0;
-        UV=original;
-        if(Applied)
-        {
-            MouthRenderer.GetPropertyBlock(block,MouthMaterialIndex);
-            block.SetVector("_MouthTileTex_ST",UV);
-            MouthRenderer.SetPropertyBlock(block,MouthMaterialIndex);
-            Applied=false;
-        }
+        UV=preferred.uv;
+        if(Applied || selectedMouth || motionMouth)Write(preferred);
+        Applied=false;
     }
 
     void Apply(int tile, bool flip)
     {
-        if(block==null) ResetPose();
+        if(block==null) SetMouthTileToDefault();
         if(block==null) return;
+        int n = Mathf.Abs(tile);
+        var atlas=preferred;
+        if(!atlas.Contains(n)){SetMouthTileToDefault();return;}
         Applied=true;
         Tile = tile;
-        int n = Mathf.Abs(tile);
-        UV = new Vector4((flip ? -1 : 1) * Mathf.Abs(scale.x), scale.y,
-            (n % 100 + (flip ? 1 : 0)) * step.x, (n / 100) * step.y);
+        UV = new Vector4((flip ? -1 : 1) * Mathf.Abs(atlas.uv.x), atlas.uv.y,
+            (n % 100 + (flip ? 1f : 0f)) / atlas.columns, (float)(n / 100) / atlas.rows);
+        Write(atlas);
+    }
+
+    void Write(Atlas atlas)
+    {
         MouthRenderer.GetPropertyBlock(block, MouthMaterialIndex);
+        if(motionMouth || selectedMouth)block.SetTexture("_MouthTileTex",atlas.texture);
         block.SetVector("_MouthTileTex_ST", UV);
         MouthRenderer.SetPropertyBlock(block, MouthMaterialIndex);
     }

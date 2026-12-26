@@ -62,7 +62,12 @@ public sealed partial class StudioPlayer
             string path=RigCast.Path(t,actor.transform);
             poses.TryAdd(path,new JointPose{ path=path,t=t.localPosition,q=t.localRotation,s=t.localScale });
         }
-        if(rig?.rest!=null) foreach(var pose in rig.rest) poses[pose.path]=pose;
+        if(rig?.rest!=null) foreach(var pose in rig.rest)
+        {
+            // CH0176's Avatar has a posed shoulder. Its prefab matches the actual skin bind pose.
+            if(actor.name=="CH0176" && pose.path.EndsWith("/Bip001 L UpperArm",StringComparison.Ordinal))continue;
+            poses[pose.path]=pose;
+        }
         return poses.Values.ToArray();
     }
 
@@ -168,11 +173,18 @@ public sealed partial class StudioPlayer
 
     void SetFaceTexture(int id,string key,string tint)
     {
-        if(id==0)return;
-        var prefab=library.actors[ActorIndex(id)].prefab;
+        var face=HeadDonor?HeadDonor:Cast;
+        if(id==0 && (mode!=StudioMode.EX || key!="_MouthTileTex" || Origin==face || FaceOverride>=0))return;
+        var prefab=id==0?Origin:library.actors[ActorIndex(id)].prefab;
         var sourceMat=prefab.GetComponentsInChildren<SkinnedMeshRenderer>(true)
-            .SelectMany(r=>r.sharedMaterials).FirstOrDefault(m=>m && m.shader && m.shader.name=="MX/C-EyesMouth" && m.GetTexture(key));
-        var targets=(HeadDonor?HeadDonor:Cast).GetComponents<MouthAtlas>();
+            .SelectMany(r=>r.sharedMaterials).FirstOrDefault(m=>m && m.shader &&
+                (m.shader.name=="MX/C-EyesMouth" || m.HasProperty("_KMode") && m.GetFloat("_KMode")==3) && m.GetTexture(key));
+        var targets=face.GetComponents<MouthAtlas>();
+        if(id==0)
+        {
+            foreach(var mouth in targets)mouth.motionMouth=sourceMat;
+            return;
+        }
         if(!sourceMat || targets.Length==0)
         {
             Warnings.Add(key=="_MainTex"?"角色没有兼容的眼睛贴图":"角色没有兼容的口型贴图");
@@ -181,6 +193,7 @@ public sealed partial class StudioPlayer
         var block=new MaterialPropertyBlock();
         foreach(var mouth in targets)
         {
+            if(key=="_MouthTileTex")mouth.selectedMouth=sourceMat;
             var mesh=mouth.MouthRenderer;
             mesh.GetPropertyBlock(block,mouth.MouthMaterialIndex);
             block.SetTexture(key,sourceMat.GetTexture(key));
@@ -190,6 +203,12 @@ public sealed partial class StudioPlayer
     }
 
     static bool Named(string name,string token)=>name.IndexOf(token,StringComparison.OrdinalIgnoreCase)>=0;
+
+    static bool FullCostume(SkinnedMeshRenderer skin)
+    {
+        var bones=skin.bones;
+        return bones.Any(b=>b && b.name=="Bip001 Pelvis") && bones.Any(b=>b && b.name=="Bip001 Head");
+    }
 
     bool IsCorePart(GameObject owner,int actorId,Renderer r)
     {
@@ -201,6 +220,16 @@ public sealed partial class StudioPlayer
         var rule=parts?.FirstOrDefault(p=>p.path==path) ??
             parts?.FirstOrDefault(p=>p.path==r.name || p.path.EndsWith("/"+r.name,StringComparison.Ordinal));
         if(rule?.part is "body" or "head" or "hair" or "face" or "halo" or "weapon" or "shield")return true;
+        // Some costumes have separate sleeves, arms, hands or legs tagged as "other".
+        // Check the joints too: HandGrenade and Handgun are props.
+        if(rule?.part=="other" && r is SkinnedMeshRenderer skin)
+        {
+            if(FullCostume(skin))return true;
+            if((Named(r.name,"_Arm") || Named(r.name,"_Hand") || Named(r.name,"_Leg") ||
+                Named(r.name,"_Jacket") || Named(r.name,"_Shirt")) &&
+                skin.bones.Any(b=>b && (Named(b.name,"Forearm") || Named(b.name,"Calf"))))
+                return true;
+        }
         if(Named(r.name,"prop") || Named(r.name,"hanky") || (Named(r.name,"box") && !Named(r.name,"boxcat")))return false;
         // A standalone drone or Boxcat is itself the selected model, even when classified as a prop.
         if(owner==Cast && parts?.Length==1 && rule?.part is "prop" or "other")return true;
@@ -211,6 +240,8 @@ public sealed partial class StudioPlayer
 
     void PartsVisibility()
     {
+        Cast.GetComponent<MouthAtlas>()?.BindDriver(Origin.transform);
+        if(HeadDonor)HeadDonor.GetComponent<MouthAtlas>()?.BindDriver(Origin.transform);
         SetFaceTexture(currentRole.eyeSource,"_MainTex","_EyeTint");
         SetFaceTexture(currentRole.mouthSource,"_MouthTileTex","_MouthTint");
         bool borrowedWeapon=currentRole.prop!=0 && currentRole.meshes.Any(name=>name.IndexOf("Weapon",StringComparison.OrdinalIgnoreCase)>=0);

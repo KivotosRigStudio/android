@@ -512,7 +512,11 @@ internal class PhoneStudio(val activity: StudioActivity) {
         }
         if(reset)editCast(actors) else cast=actors
         seat=0
-        if(carry!=null)role=exWeapon(carry.at(role))
+        if(carry!=null){
+            val next=carry.at(role)
+            val follow=carry.weapon==carry.source && "武器" !in locks
+            role=exWeapon(if(follow)next.copy(weapon=0) else next)
+        }
         right=cast.size>1
         look.panel=false
         if(right)left=false

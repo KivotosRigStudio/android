@@ -245,10 +245,12 @@ public sealed partial class StudioPlayer
 
     void AlignHands(DeviceTuning tune)
     {
-        if(sourceWeapons?.Length>0)
+        bool followShot=mode==StudioMode.EX && slot!=null && (currentRole.weapon==0 || currentRole.weapon==currentRole.source);
+        if(sourceWeapons!=null && (sourceWeapons.Length>0 || followShot))
         {
             bool visible=!string.IsNullOrEmpty(tune.anchor) || sourceWeapons.Any(r=>r.enabled && r.gameObject.activeInHierarchy);
             foreach(var r in targetWeapons)r.forceRenderingOff=!visible || !PieceVisible(r.name);
+            if(!visible)return;
         }
         if(!gun || currentRole.hideWeapon || !gun.gameObject.activeInHierarchy)return;
         if(!string.IsNullOrEmpty(tune.anchor) && joints.TryGetValue(tune.anchor,out var mount))
@@ -261,6 +263,20 @@ public sealed partial class StudioPlayer
         }
         if(!tune.grip || (Retarget==null && !gunOwner) || !originalGun || !originalGun.gameObject.activeInHierarchy ||
             gun.lossyScale.sqrMagnitude<1e-6f || originalGun.lossyScale.sqrMagnitude<1e-6f)return;
+        if(mode==StudioMode.EX)
+        {
+            // EXs can switch hands or holster the weapon. Follow the closest animated hand.
+            float nearest=.18f;
+            foreach(var hand in hands)
+            {
+                float distance=Vector3.Distance(hand.other.position,originalGun.position);
+                if(distance>=nearest)continue;
+                nearest=distance;
+                Remember(gun);
+                gun.position=originalGun.position+(hand.wrist.position-hand.other.position);
+            }
+            return;
+        }
         foreach(var hand in hands)
         {
             if(hand.wrist.name!="Bip001 R Hand" || !hand.other)continue;

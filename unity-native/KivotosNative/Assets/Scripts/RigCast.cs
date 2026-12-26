@@ -11,13 +11,13 @@ public sealed class RigCast
         public Transform from, to;
         public Quaternion rotation;
         public Vector3 start, target, scale;
-        public bool translate, stretch;
+        public bool translate, stretch, face;
     }
     readonly List<Binding> links = new List<Binding>();
     readonly Transform source, recipient;
 #if KRS_MOBILE
     readonly Transform turretRig;
-    readonly bool staged;
+    readonly bool staged,exSpace;
 #endif
     readonly float ratio;
     public int Count => links.Count;
@@ -25,7 +25,7 @@ public sealed class RigCast
     static float Leg(JointPose[] rest) => rest.Where(p=>p.path.EndsWith("/Bip001 L Calf") ||
         p.path.EndsWith("/Bip001 L Foot")).Sum(p=>p.t.magnitude);
 
-    public RigCast(GameObject from,JointPose[] origin,GameObject to,Performer actor,bool stageSpace=false)
+    public RigCast(GameObject from,JointPose[] origin,GameObject to,Performer actor,bool stageSpace=false,bool exSpace=false)
     {
         source=from.transform; recipient=to.transform;
         // Some prefabs were serialized mid-pose. Their Avatar retains the neutral local transforms.
@@ -33,12 +33,13 @@ public sealed class RigCast
         var targetBind=actor.rest.ToDictionary(p=>p.path);
         float length=Leg(origin);
         ratio=length>0 ? Leg(actor.rest)/length : 1;
-        var sourceBones=source.GetComponentsInChildren<Transform>(true);
+        var sourceBones=(source.Find("bone_root")??source).GetComponentsInChildren<Transform>(true);
         var rigRoot=recipient.Find("bone_root");
         var unique=sourceBones.GroupBy(t=>t.name).Where(g=>g.Count()==1).ToDictionary(g=>g.Key,g=>g.First());
 #if KRS_MOBILE
         // A vehicle animates the driver's hips relative to a moving turret.
         staged=stageSpace || (unique.TryGetValue("Bip001",out var hips) && hips.parent.name=="character_root");
+        this.exSpace=exSpace;
         if(source.name=="CH0242_root" || source.name=="CH0243_root")turretRig=rigRoot;
         if(source.name=="CH0243_root")
             foreach(var bone in sourceBones)
@@ -50,20 +51,39 @@ public sealed class RigCast
             if (dst==recipient || (rigRoot && !dst.IsChildOf(rigRoot))) continue;
             var path=Path(dst,recipient);
             var src=source.Find(path);
+            bool mouth=dst.name.Equals("bone_mouth",StringComparison.OrdinalIgnoreCase);
+            if(!src && mouth)src=sourceBones.FirstOrDefault(t=>t.name.Equals(dst.name,StringComparison.OrdinalIgnoreCase));
             if (!src && !unique.TryGetValue(dst.name,out src)) continue;
             if (path.Contains("bone_prop/") && !source.Find(path)) continue;
             if(!sourceBind.TryGetValue(Path(src,source),out var a) || !targetBind.TryGetValue(path,out var b)) continue;
-            bool face=path.Contains("Bip001 Head/") && (path.ToLowerInvariant().Contains("eye") || path.Contains("Xtra"));
+            bool face=path.Contains("Bip001 Head/") && (mouth || path.Contains("eye",StringComparison.OrdinalIgnoreCase) || path.Contains("Xtra"));
             bool gear=path.Contains("bone_prop/")||path.Contains("Weapon");
-            links.Add(new Binding {from=src,to=dst,rotation=b.q*Quaternion.Inverse(a.q),
+            links.Add(new Binding {from=src,to=dst,face=face,rotation=b.q*Quaternion.Inverse(a.q),
                 start=a.t,target=b.t,scale=new Vector3(
                     Mathf.Abs(a.s.x)>1e-5f?b.s.x/a.s.x:b.s.x,Mathf.Abs(a.s.y)>1e-5f?b.s.y/a.s.y:b.s.y,
                     Mathf.Abs(a.s.z)>1e-5f?b.s.z/a.s.z:b.s.z),
-                translate=dst.name=="bone_root" || dst.name=="Bip001" || dst.name=="Bip001 Pelvis" || face || gear,
-                stretch=face || gear});
+                translate=dst.name=="bone_root" || dst.name=="Bip001" || dst.name=="Bip001 Pelvis" ||
+                    exSpace && dst.name=="Bip001 Spine" || face || gear,
+                stretch=face || gear || exSpace && dst.name is "Bip001 Head" or
+                    "Bip001 L Calf" or "Bip001 R Calf" or "Bip001 L Foot" or "Bip001 R Foot"});
         }
         // An unkeyed phone or bag starts at the recipient's own idle pose.
-        if(actor.actions.Length>0) actor.actions[0].animation.SampleAnimation(to,0);
+        if(actor.actions.Length>0)
+        {
+            var idle=actor.actions[0].animation;
+            idle.SampleAnimation(to,0);
+#if KRS_MOBILE
+            // SampleAnimation evaluates curves only. The idle events select mutually exclusive skins.
+            foreach(var e in idle.events)
+            {
+                if(e.time>1e-5f)break;
+                if(e.functionName is not ("AniEvt_EnableChildRenderer" or "AniEvt_DisableChildRenderer"))continue;
+                if(e.intParameter>=0 && e.intParameter<recipient.childCount &&
+                    recipient.GetChild(e.intParameter).TryGetComponent<SkinnedMeshRenderer>(out var skin))
+                    skin.enabled=e.functionName=="AniEvt_EnableChildRenderer";
+            }
+#endif
+        }
     }
 
     public static string Path(Transform t,Transform root)
@@ -77,6 +97,8 @@ public sealed class RigCast
     {
         recipient.SetPositionAndRotation(source.position,source.rotation);
 #if KRS_MOBILE
+        // A nested shot can scale the entire actor, including the halo and unskinned attachments.
+        if(exSpace)recipient.localScale=source.lossyScale;
         // Each gunner's branch is already in bone_root space.
         if(turretRig)
         {
@@ -96,11 +118,24 @@ public sealed class RigCast
                 item.to.localPosition=item.from.localPosition*ratio;
                 item.to.localRotation=item.from.localRotation;
             }
-            if(staged && item.to.name.StartsWith("Bip001",StringComparison.Ordinal))
+            // EX camera paths are in stage units. Extra parents above the hips can carry an entire shot.
+            if((staged || exSpace) && item.to.name=="Bip001")
             {
-                // Scene prefabs may already be positioned metres away along their authored tracks.
-                if(item.to.name=="Bip001")item.to.SetPositionAndRotation(item.from.position,item.from.rotation);
-                else item.to.localRotation=item.from.localRotation;
+                item.to.SetPositionAndRotation(item.from.position,item.from.rotation);
+                if(exSpace)
+                {
+                    // Vehicle idle clips shrink the chassis and apply the inverse scale to the rider.
+                    var scale=item.from.lossyScale;
+                    var parent=item.to.parent.lossyScale;
+                    if(parent.x!=0 && parent.y!=0 && parent.z!=0)
+                        item.to.localScale=new Vector3(scale.x/parent.x,scale.y/parent.y,scale.z/parent.z);
+                }
+                continue;
+            }
+            // Eye joints can have opposite bind axes even when the body uses the same stage rig.
+            if(staged && !(exSpace && item.face) && item.to.name.StartsWith("Bip001",StringComparison.Ordinal))
+            {
+                item.to.localRotation=item.from.localRotation;
                 if(item.to.name.Contains("Weapon"))item.to.localPosition=item.from.localPosition;
             }
 #endif
@@ -123,13 +158,17 @@ public sealed class RigCast
         // The clip can animate Renderer.enabled. Keep evaluating it while excluding the original costume.
 #if KRS_MOBILE
         var ex=root.transform.Find("Ex_Root") ?? root.transform.Find("EX_Root");
+        var rig=root.transform.Find("bone_root");
 #endif
         foreach(var r in root.GetComponentsInChildren<Renderer>(true))
         {
+            if(!IsActorPart(r))continue;
 #if KRS_MOBILE
-            if(ex && r.transform.IsChildOf(ex))continue;
+            // FX_CH0331_Body shares the lead skeleton. Background actors have their own rigs.
+            if(ex && r.transform.IsChildOf(ex) && (!rig || r is not SkinnedMeshRenderer skin ||
+                !skin.bones.Any(b=>b && b.name=="Bip001 Head" && b.IsChildOf(rig))))continue;
 #endif
-            if(IsActorPart(r)) r.forceRenderingOff=true;
+            r.forceRenderingOff=true;
         }
     }
 

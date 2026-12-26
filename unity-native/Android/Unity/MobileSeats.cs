@@ -23,8 +23,10 @@ public sealed partial class StudioPlayer
     bool secondary;
     JointPose[] boundRest;
     DeviceSlot slot;
-    PlayableDirector localDirector;
-    AnimationTrack faceTrack;
+    SkinnedMeshRenderer[] driverBodies;
+    bool DriverVisible=>driverBodies==null || driverBodies.Length==0 ||
+        Array.Exists(driverBodies,r=>r.enabled && r.gameObject.activeInHierarchy);
+    readonly List<(PlayableDirector director,GameObject driver,TimelineClip span,AnimationEvent[] events,MouthAtlas[] mouths)> faceTracks=new();
     StudioPlayer battle;
     float battleStart;
     readonly List<Renderer> covered=new();
@@ -32,6 +34,8 @@ public sealed partial class StudioPlayer
 
     void CloseSeats()
     {
+        faceTracks.Clear();
+        driverBodies=null;
         covered.Clear();
         shaded.Clear();
         foreach(var actor in ensemble)
@@ -130,7 +134,8 @@ public sealed partial class StudioPlayer
     void BindGuests(GameObject container,DeviceTake take)
     {
         var targets=StageRoots(container).SelectMany(g=>g.GetComponentsInChildren<Transform>(true)).ToArray();
-        for(int i=mode==StudioMode.EX?1:0;i<take.roles.Length;i++)
+        var leadPrefix=container.name+"_";
+        for(int i=0;i<take.roles.Length;i++)
         {
             var role=take.roles[i];
             var seat=take.slots[i];
@@ -139,19 +144,53 @@ public sealed partial class StudioPlayer
                 BindSquad(role,seat,targets);
                 continue;
             }
-            if(role.body==seat.actor && role.head==0 && role.weapon==0 && role.halo==0 && role.mouth<0 && role.prop==0 &&
+            bool original=role.body==seat.actor && role.head==0 && role.weapon==0 && role.halo==0 && role.mouth<0 && role.prop==0 &&
                 role.eyeSource==0 && role.mouthSource==0 &&
-                !role.hideWeapon && !role.hideHalo && role.hidden.Length==0 && (role.shown?.Length??0)==0 && role.tune?.Edited!=true)continue;
-            bool found=false;
+                !role.hideWeapon && !role.hideHalo && role.hidden.Length==0 && (role.shown?.Length??0)==0 && role.tune?.Edited!=true;
+            if(original && mode!=StudioMode.EX)continue;
+            bool lead=mode==StudioMode.EX && Cast && i==0;
+            bool found=lead;
             foreach(var node in targets)
             {
-                if(!seat.targets.Contains(node.name.Replace(" [Timeline]","")))continue;
-                var source=node.Find("bone_root") || !string.IsNullOrEmpty(seat.branch)?node:node.GetComponentsInChildren<Transform>(true)
-                    .FirstOrDefault(x=>x.name=="bone_root")?.parent;
+                Transform source;
+                if(lead)
+                {
+                    // Some shots animate a second full costume in a nested timeline. Ignore outline-only FX.
+                    if(node.parent==Origin.transform || !node.name.StartsWith(leadPrefix,StringComparison.Ordinal) ||
+                        !node.TryGetComponent<SkinnedMeshRenderer>(out var skin) || !FullCostume(skin) ||
+                        !skin.sharedMaterials.Any(m=>m && m.name.StartsWith(leadPrefix+"Face",StringComparison.Ordinal)))continue;
+                    source=node.parent;
+                }
+                else
+                {
+                    if(!seat.targets.Contains(node.name.Replace(" [Timeline]","")))continue;
+                    source=node.Find("bone_root") || !string.IsNullOrEmpty(seat.branch)?node:node.GetComponentsInChildren<Transform>(true)
+                        .FirstOrDefault(x=>x.name=="bone_root")?.parent;
+                }
                 if(!source)continue;
-                var child=NewSeat(role,true);
-                child.BindSeat(source.gameObject,seat);
-                Debug.Log($"Studio seat {i+1} {node.name} → {child.Actor.code} bones {child.Retarget.Count}");
+                // Timeline instantiates these animators after Spawn. Hidden drivers must keep writing bones.
+                var animator=source.GetComponentInParent<Animator>(true);
+                if(animator)
+                {
+                    animator.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+                    animator.fireEvents=false;
+                }
+                var driver=source.gameObject;
+                var director=source.GetComponentInParent<PlayableDirector>(true);
+                if(mode==StudioMode.EX)MapMaterials(driver);
+                if(original)
+                {
+                    if(!driver.GetComponent<MouthAtlas>())RestoreMouths(driver);
+                    BindFaceTracks(director,driver,driver.GetComponents<MouthAtlas>());
+                }
+                else
+                {
+                    var child=NewSeat(role,true);
+                    if(mode==StudioMode.EX)child.mode=StudioMode.EX;
+                    child.BindSeat(driver,seat);
+                    BindFaceTracks(director,driver,child.mouths);
+                    Debug.Log($"Studio seat {i+1} {node.name} → {child.Actor.code} bones {child.Retarget.Count}");
+                }
                 found=true;
             }
             if(!found)
@@ -160,6 +199,31 @@ public sealed partial class StudioPlayer
                 Debug.LogWarning("Studio seat roots: "+string.Join(", ",targets.Where(x=>x.name=="bone_root" && x.parent).Select(x=>x.parent.name)));
             }
         }
+    }
+
+    void BindFaceTracks(PlayableDirector director,GameObject driver,MouthAtlas[] receivers)
+    {
+        if(!director || director.playableAsset is not TimelineAsset timeline || receivers.Length==0)return;
+        void AddClips(AnimationTrack track)
+        {
+            if(track.mutedInHierarchy)return;
+            if(track.infiniteClip && track.infiniteClip.events is { Length: >0 } recorded)
+                faceTracks.Add((director,driver,null,recorded,receivers));
+            foreach(var span in track.GetClips())
+            {
+                if(span.asset is not AnimationPlayableAsset asset || !asset.clip)continue;
+                var events=asset.clip.events.Where(e=>e.time+1e-5f>=span.clipIn).ToArray();
+                // The cut-in preset enables the normal and alternate costumes before their renderer cues.
+                if(events.Any(e=>e.functionName=="LoadPresetIndex"))
+                    foreach(var skin in driver.GetComponentsInChildren<SkinnedMeshRenderer>(true))
+                        if(skin.transform.parent==driver.transform && FullCostume(skin))skin.gameObject.SetActive(true);
+                if(events.Length>0)faceTracks.Add((director,driver,span,events,receivers));
+            }
+            // Override tracks inherit the parent animator and have no output of their own.
+            foreach(var child in track.GetChildTracks().OfType<AnimationTrack>())AddClips(child);
+        }
+        foreach(var track in timeline.GetOutputTracks().OfType<AnimationTrack>())
+            if(director.GetGenericBinding(track) is Animator a && a.gameObject==driver)AddClips(track);
     }
 
     IEnumerable<GameObject> StageRoots(GameObject container)
@@ -184,14 +248,13 @@ public sealed partial class StudioPlayer
                 if(r.name.StartsWith(spec.branch+"_") && r is not ParticleSystemRenderer)r.forceRenderingOff=true;
         }
         foreach(var part in actor.GetComponentsInChildren<SkinnedMeshRenderer>(true))
-            if(!part.name.Contains("GamePad") && !part.name.Contains("Phone") && !part.name.Contains("Bag"))
+            if(mode==StudioMode.EX ? part.bones.Any(b=>b && b.name is "Bip001 Head" or "Bip001 Pelvis" or
+                "Bip001 L Forearm" or "Bip001 R Forearm" or "Bip001 L Calf" or "Bip001 R Calf") :
+                !part.name.Contains("GamePad") && !part.name.Contains("Phone") && !part.name.Contains("Bag"))
                 part.forceRenderingOff=true;
         foreach(var part in root.GetComponentsInChildren<Renderer>(true))part.gameObject.layer=24;
-        localDirector=actor.GetComponentInParent<PlayableDirector>(true);
-        if(localDirector && localDirector.playableAsset is TimelineAsset tl)
-            faceTrack=tl.GetOutputTracks().OfType<AnimationTrack>().FirstOrDefault(x=>
-                localDirector.GetGenericBinding(x) is Animator a && a.gameObject==actor);
         CollectRig();
+        foreach(var mouth in mouths)mouth.ResetPose();
     }
 
     bool SampleBattle(float t,bool reset)
@@ -227,23 +290,33 @@ public sealed partial class StudioPlayer
 
     void SampleSeats(float t,bool reset)
     {
+        if(reset)foreach(var entry in faceTracks)foreach(var mouth in entry.mouths)mouth.ResetPose();
+        foreach(var (director,driver,span,events,receivers) in faceTracks)
+        {
+            if(!driver.activeInHierarchy)continue;
+            double local=director.time;
+            if(span==null)NativeMotion.Face(receivers,events,(float)local);
+            else if(local>=span.start && local<span.end)
+                NativeMotion.Face(receivers,events,(float)span.ToLocalTime(local));
+        }
+        if(!secondary && driverBodies!=null && Cast.activeSelf!=DriverVisible)
+        {
+            bool visible=DriverVisible;
+            Cast.SetActive(visible);
+            if(HeadDonor)HeadDonor.SetActive(visible);
+            if(gunOwner)gunOwner.SetActive(visible);
+            if(haloOwner)haloOwner.SetActive(visible);
+        }
         foreach(var child in ensemble)
         {
             if(child==battle)continue;
             if(child.squadAnchor){child.SampleSquad(t+stageOffset,reset);continue;}
             if(child.slot==null){child.Sample(t,reset);continue;}
-            bool visible=child.Origin && child.Origin.activeInHierarchy &&
+            bool visible=child.Origin && child.Origin.activeInHierarchy && child.DriverVisible &&
                 (child.slot.windows.Length==0 || Array.Exists(child.slot.windows,w=>t>=w.start && t<w.end));
             bool entered=!child.root.activeSelf;
             if(visible!=child.root.activeSelf)child.root.SetActive(visible);
             if(!visible)continue;
-            if(child.faceTrack && child.localDirector)
-            {
-                double local=child.localDirector.time;
-                foreach(var c in child.faceTrack.GetClips())
-                    if(local>=c.start && local<c.end && c.asset is AnimationPlayableAsset a && a.clip)
-                        NativeMotion.Face(child.mouths,a.clip,(float)c.ToLocalTime(local));
-            }
             child.Sample(t,reset || entered);
         }
     }

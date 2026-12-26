@@ -49,16 +49,24 @@ public sealed class NativeMotion : IDisposable
 
     public static void Face(MouthAtlas[] receivers,AnimationClip clip,float time)
     {
-        if (receivers.Length==0) return;
-        foreach(var e in clip.events)
+        if(receivers.Length>0)Face(receivers,clip.events,time);
+    }
+
+    public static void Face(MouthAtlas[] receivers,AnimationEvent[] events,float time)
+    {
+        foreach(var e in events)
         {
             if (e.time>time+1e-5f) break;
+            if(e.functionName is "AniEvt_DisableChildRenderer" or "AniEvt_EnableChildRenderer")
+            {
+                receivers[0].SetFaceMesh(e.intParameter,e.functionName=="AniEvt_EnableChildRenderer");
+                continue;
+            }
             foreach (var mouth in receivers)
             {
                 if (e.functionName=="SetMouthTile") mouth.SetMouthTile(e.intParameter);
                 if (e.functionName=="SetHorizontallyFlippedMouthTile") mouth.SetHorizontallyFlippedMouthTile(e.intParameter);
-                if (e.functionName=="AniEvt_DisableChildRenderer") mouth.SetFaceMesh(e.intParameter,false);
-                if (e.functionName=="AniEvt_EnableChildRenderer") mouth.SetFaceMesh(e.intParameter,true);
+                if (e.functionName=="SetMouthTileToDefault") mouth.SetMouthTileToDefault();
             }
         }
     }

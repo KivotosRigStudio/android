@@ -29,6 +29,8 @@ public sealed partial class StudioPlayer
         bool alpha=shader.Contains("Transparent") || shader.Contains("Halo/Unlit");
         bool opaque=!(alpha || variant==3);
         var mat=new Material(src){shader=Shader.Find("Kivotos/Character"),renderQueue=src.renderQueue};
+        // The eye/mouth decals blend over the opaque face and also write depth.
+        if(variant==3)mat.renderQueue=Math.Max(mat.renderQueue,(int)RenderQueue.Geometry+1);
         mat.SetFloat("_KMode",variant);
         mat.SetFloat("_KClip",src.IsKeywordEnabled("_ALPHATEST_ON")||src.IsKeywordEnabled("_CHAR_CUTOUT_MODE")?1:0);
         mat.SetFloat("_KSrc",opaque?1:5);

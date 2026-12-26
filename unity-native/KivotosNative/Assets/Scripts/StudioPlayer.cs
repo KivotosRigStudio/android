@@ -255,6 +255,7 @@ public sealed partial class StudioPlayer : MonoBehaviour
         }
         CollectRig();
 #if KRS_MOBILE
+        if(mode==StudioMode.EX && Cast)BindFaceTracks(Director,Origin,mouths);
         if(!secondary)
 #endif
         CameraView();
@@ -316,7 +317,11 @@ public sealed partial class StudioPlayer : MonoBehaviour
         {
             Cast=SpawnActor(Actor,root.transform,false);
 #if KRS_MOBILE
-            Retarget=new RigCast(Origin,boundRest??Source.rest,Cast,Actor,boundRest!=null && (!localDriver || lockPlacement));
+            if(mode==StudioMode.EX)
+                driverBodies=Origin.GetComponentsInChildren<SkinnedMeshRenderer>(true)
+                    .Where(r=>r.transform.parent==Origin.transform && FullCostume(r)).ToArray();
+            Retarget=new RigCast(Origin,boundRest??Source.rest,Cast,Actor,
+                boundRest!=null && (!localDriver || lockPlacement),mode==StudioMode.EX);
 #else
             Retarget=new RigCast(Origin,Source.rest,Cast,Actor);
 #endif
@@ -326,7 +331,7 @@ public sealed partial class StudioPlayer : MonoBehaviour
         {
             HeadDonor=SpawnActor(library.actors[head],root.transform,false);
             HeadDonor.name+=" [Head]";
-            gear.Add(new RigCast(Cast,Actor.rest,HeadDonor,library.actors[head]));
+            BindAttachment(HeadDonor,head,true);
 #if KRS_MOBILE
             ReadSkins(Cast,Actor);
             ReadSkins(HeadDonor,library.actors[head]);
@@ -346,6 +351,21 @@ public sealed partial class StudioPlayer : MonoBehaviour
 #endif
     }
 
+    void BindAttachment(GameObject donor,int index,bool followSource)
+    {
+#if KRS_MOBILE
+        // The replacement body may lack a mouth bone or use different weapon sockets.
+        if(mode==StudioMode.EX)
+        {
+            gear.Add(followSource
+                ?new RigCast(Origin,boundRest??Source.rest,donor,library.actors[index],boundRest!=null,true)
+                :new RigCast(Cast,Actor.rest,donor,library.actors[index],exSpace:true));
+            return;
+        }
+#endif
+        gear.Add(new RigCast(Cast,Actor.rest,donor,library.actors[index]));
+    }
+
     void Attach(int index,bool gun)
     {
         var donor=SpawnActor(library.actors[index],root.transform,false);
@@ -353,7 +373,7 @@ public sealed partial class StudioPlayer : MonoBehaviour
 #if KRS_MOBILE
         if(gun)gunOwner=donor;else haloOwner=donor;
 #endif
-        gear.Add(new RigCast(Cast,Actor.rest,donor,library.actors[index]));
+        BindAttachment(donor,index,gun);
         foreach(var r in donor.GetComponentsInChildren<Renderer>(true))
             r.forceRenderingOff=gun?!RigCast.IsWeapon(r):!RigCast.IsHalo(r);
         foreach(var r in Cast.GetComponentsInChildren<Renderer>(true))
@@ -366,10 +386,19 @@ public sealed partial class StudioPlayer : MonoBehaviour
         var ex=Source.cutin;
         Origin=SpawnActor(Source,root.transform,true);
         Subject=Origin;
+#if KRS_MOBILE
+        // Some EXs spawn the lead inside one or more Control clips. The outer battle rig never moves.
+        if(!currentTake.slots[0].targets.Contains(Origin.name))
+        {
+            RigCast.HideSource(Origin);
+            foreach(var skin in Origin.GetComponentsInChildren<SkinnedMeshRenderer>(true))
+                if(skin.transform.parent==Origin.transform)skin.forceRenderingOff=true;
+        }
+        else
+#endif
         PrepareCast();
         var host=Origin.transform.Find(ex.directorPath);
 #if KRS_MOBILE
-        faceTrack=null;
         if(!host) throw new InvalidOperationException("缺少 EX 导演节点 · "+ex.directorPath);
         Director=host.GetComponent<PlayableDirector>()??host.gameObject.AddComponent<PlayableDirector>();
 #else
@@ -378,20 +407,37 @@ public sealed partial class StudioPlayer : MonoBehaviour
         Director.playableAsset=ex.timeline;
         Duration=(float)ex.duration;
         var tracks=ex.timeline.GetOutputTracks().ToArray();
+#if KRS_MOBILE
+        int nextTrack=0,omitted=0;
+#endif
         foreach(var b in ex.bindings)
         {
             var node=b.path==""?Origin.transform:Origin.transform.Find(b.path);
-            if (!node || b.ordinal>=tracks.Length || tracks[b.ordinal].name!=b.name)
+            int index=b.ordinal;
+#if KRS_MOBILE
+            // Unity omits unavailable custom tracks. Preserve authored order for repeated track names.
+            bool Matches(TrackAsset t)=>t.name==b.name && t.GetType().Name==b.kind;
+            index-=omitted;
+            if(index>=tracks.Length || !Matches(tracks[index]))
+                index=Array.FindIndex(tracks,nextTrack,Matches);
+            if(index>=0)
+            {
+                nextTrack=index+1;
+                omitted=b.ordinal-index;
+            }
+#endif
+            if (!node || index<0 || index>=tracks.Length || tracks[index].name!=b.name)
             {
                 Warnings.Add($"Track {b.name} target {b.path}");
                 continue;
             }
-            var track=tracks[b.ordinal];
-#if KRS_MOBILE
-            if(!faceTrack && b.path=="" && track is AnimationTrack face)faceTrack=face;
-#endif
+            var track=tracks[index];
             UnityEngine.Object target=b.kind=="AnimationTrack"?(UnityEngine.Object)node.GetComponent<Animator>():node.gameObject;
             if(!target) Warnings.Add("No target: "+b.name);
+#if KRS_MOBILE
+            if(target is Animator animator && animator.runtimeAnimatorController && animator.GetComponentInChildren<Camera>(true))
+                animator.runtimeAnimatorController=null;
+#endif
             Director.SetGenericBinding(track,target);
         }
 #if KRS_MOBILE
@@ -656,23 +702,19 @@ public sealed partial class StudioPlayer : MonoBehaviour
 #endif
             Director.Evaluate();
             foreach(var tint in tints) tint.Apply();
+#if !KRS_MOBILE
             if(mode==StudioMode.EX)
             {
-#if KRS_MOBILE
-                var timeline=faceTrack;
-                if(timeline)
-                {
-#else
                 var track=Source.cutin.bindings.FirstOrDefault(b=>b.kind=="AnimationTrack" && b.path=="");
                 if(track!=null)
                 {
                     var timeline=Source.cutin.timeline.GetOutputTracks().ElementAt(track.ordinal);
-#endif
                     foreach(var c in timeline.GetClips())
                         if(t>=c.start && t<c.end && c.asset is AnimationPlayableAsset asset && asset.clip)
                             NativeMotion.Face(mouths,asset.clip,(float)c.ToLocalTime(t));
                 }
             }
+#endif
         }
         if(mode==StudioMode.Particle || Day)
             foreach(var ps in Emitters) if(ps.gameObject.activeInHierarchy) Simulate(ps,dt,reset);
@@ -701,6 +743,9 @@ public sealed partial class StudioPlayer : MonoBehaviour
         }
         if(Motion!=null && (Retarget!=null || HeadDonor))
             Motion.SampleFace(mouths,t);
+#if KRS_MOBILE
+        foreach(var m in mouths)m.FollowFace();
+#endif
         if(FaceOverride>=0) foreach(var m in mouths) m.SetMouthTile(FaceOverride);
         if(dynamics) foreach(var strand in Strands) strand.Sample(reset);
         foreach(var follower in Followers) follower.Sample(reset);
